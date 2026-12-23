@@ -700,6 +700,7 @@ module Whois
         whois.nic.xn--i1b6b1a6a2e
         whois.nic.xn--j1aef
         whois.nic.xn--kcrx77d1x4a
+        whois.nic.xn--kput3i
         whois.nic.xn--mgba7c0bbn0a
         whois.nic.xn--mgbab2bd
         whois.nic.xn--mxtq1m

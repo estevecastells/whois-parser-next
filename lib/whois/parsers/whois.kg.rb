@@ -53,13 +53,13 @@ module Whois
       end
 
       property_supported :updated_on do
-        if content_for_scanner =~ /Record last updated on (.+?)\n/
+        if content_for_scanner =~ /Record last updated on:?[ \t]+(.+?)\n/
           parse_time(::Regexp.last_match(1))
         end
       end
 
       property_supported :expires_on do
-        if content_for_scanner =~ /Record expires on (.+?)\n/
+        if content_for_scanner =~ /Record expires on:?[ \t]+(.+?)\n/
           parse_time(::Regexp.last_match(1))
         end
       end

@@ -63,8 +63,9 @@ module Whois
 
       property_supported :nameservers do
         if content_for_scanner =~ /Domain servers in listed order:\n((.+\n)+)\n/
-          ::Regexp.last_match(1).split("\n").map do |name|
-            Parser::Nameserver.new(:name => name.strip.chomp("."))
+          # The empty places of the list are filled with `not.defined.`.
+          ::Regexp.last_match(1).split("\n").map { |name| name.strip.chomp(".") }.grep_v(/\Anot\.defined\z/i).map do |name|
+            Parser::Nameserver.new(:name => name)
           end
         end
       end

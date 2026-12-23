@@ -12,6 +12,8 @@ module Whois
         content_for_scanner[/^Domain:\.*\s*(\S+)\s*$/i, 1]
       end
 
+      property_matched :registrar, /^Registrar:\.*[ \t]*(\S.*)$/
+
       property_supported :status do
         if content_for_scanner.match?(/^NO OBJECT FOUND!\s*$/i)
           :available
@@ -40,7 +42,7 @@ module Whois
       end
 
       property_supported :nameservers do
-        content_for_scanner.scan(/^Name Server \(DB\):\.*\s*(\S+)\s*$/i).flatten.map do |name|
+        content_for_scanner.scan(/^Name Server \(DB\):\.*\s*(\S+)\s*$/i).flatten.uniq.map do |name|
           Parser::Nameserver.new(name: name.downcase)
         end
       end

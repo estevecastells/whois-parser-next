@@ -45,7 +45,12 @@ module Whois
       end
 
       property_not_supported :updated_on
-      property_not_supported :registrar
+      property_supported :registrar do
+        block = content_for_scanner[/^\*\* Registrar:\n((?:.+\n)+)/, 1].to_s
+        if (name = block[/^Organization Name[ \t]*:[ \t]*(\S.*)$/, 1])
+          Parser::Registrar.new(id: block[/^NIC Handle[ \t]*:[ \t]*(\S+)/, 1], name: name, organization: name)
+        end
+      end
 
       # The "** Registrant:" block runs until the first blank line. A fully
       # published block has eight lines: name, two address lines, "city,",

@@ -57,14 +57,15 @@ module Whois
 
 
       property_supported :created_on do
-        if content_for_scanner =~ /Created:\s+(.+)\n/
-          parse_time(::Regexp.last_match(1))
-        end
+        parse_time(content_for_scanner[/^(?:Created|Date de création):[ \t]+(\S.*)$/, 1])
       end
 
-      property_not_supported :updated_on
+      # The contacts have their own date, below the one of the domain.
+      property_supported :updated_on do
+        parse_time(content_for_scanner[/^Dernière modification:[ \t]+(\S.*)$/, 1]) if content_for_scanner.match?(/^Nom de domaine:/)
+      end
 
-      property_not_supported :expires_on
+      property_matched :expires_on, /^Date d'expiration:[ \t]+(\S.*)$/
 
 
       property_supported :registrar do
@@ -97,7 +98,7 @@ module Whois
 
 
       property_supported :nameservers do
-        content_for_scanner.scan(/Nameserver:\s+(.+)\n/).flatten.map do |name|
+        content_for_scanner.scan(/^(?:Nameserver|Serveur de noms):[ \t]+(\S+)/).flatten.map do |name|
           Parser::Nameserver.new(:name => name)
         end
       end

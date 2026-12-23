@@ -27,6 +27,10 @@
 #   conflict     the parser and the other source report opposite states
 #   no_parser    the host has no parser
 #
+# fields_empty has the fields that the parser doesn't read and that the other
+# source doesn't give either, so the comparison can't tell whether the reply has
+# them. Look at these replies by hand.
+#
 # Exits with 1 if there is any error, or a registration reported for a domain
 # that isn't registered.
 
@@ -41,7 +45,7 @@ require 'whois-parser'
 Encoding.default_external = Encoding::UTF_8
 
 module LiveValidation
-  HEADERS = %w[tld domain whois_host parser outcome registered_elsewhere fields_compared fields_differing observed_on].freeze
+  HEADERS = %w[tld domain whois_host parser outcome registered_elsewhere fields_compared fields_differing fields_empty observed_on].freeze
   DATES = { created_on: 'created_date', updated_on: 'updated_date', expires_on: 'expiry_date' }.freeze
   # Sources differ in the time zone and in the update of the record.
   TOLERANCE = 2 * 86_400
@@ -97,10 +101,19 @@ module LiveValidation
       end
       check.call(name, time) { |value| value && (value - time).abs <= TOLERANCE }
     end
-    nameservers = Array(reply['nameservers']).map { |name| name.to_s.downcase.chomp('.') }.sort
+    nameservers = Array(reply['nameservers']).map { |name| name.to_s.downcase.chomp('.') }.uniq.sort
     check.call(:nameservers, nameservers) { |value| Array(value).map { |ns| ns.name.to_s.downcase.chomp('.') }.sort == nameservers }
     check.call(:registrar, reply['registrar']) { |value| value && (value.name || value.id) }
     [compared, differing]
+  end
+
+  def empty_fields(parser)
+    [:domain, *DATES.keys, :nameservers, :registrar].select do |name|
+      value = parser.public_send(name)
+      value.nil? || value == []
+    rescue *Unsupported
+      true
+    end
   end
 
   # Every property must return a value or one of the documented exceptions.
@@ -119,10 +132,10 @@ module LiveValidation
     domain = reply.fetch('domain').downcase
     raw = reply['raw_whois'].to_s
     base = [domain.split('.').last, domain, host]
-    return [*base, nil, 'no_reply', reply['registered'], nil, nil, date] if raw.strip.empty?
+    return [*base, nil, 'no_reply', reply['registered'], nil, nil, nil, date] if raw.strip.empty?
 
     parser = parser_for(host, raw)
-    return [*base, nil, 'no_parser', reply['registered'], nil, nil, date] unless parser
+    return [*base, nil, 'no_parser', reply['registered'], nil, nil, nil, date] unless parser
 
     outcome = outcome(parser, reply['registered'])
     if (exception = unexpected_exception(parser))
@@ -130,7 +143,8 @@ module LiveValidation
       outcome = 'error'
     end
     compared, differing = outcome == 'record' ? compare(parser, reply) : [[], []]
-    [*base, parser.class.name.split('::').last, outcome, reply['registered'], compared.join(' '), differing.join(' '), date]
+    empty = outcome == 'record' ? empty_fields(parser) - compared : []
+    [*base, parser.class.name.split('::').last, outcome, reply['registered'], compared.join(' '), differing.join(' '), empty.join(' '), date]
   end
 end
 

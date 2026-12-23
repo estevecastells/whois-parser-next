@@ -24,10 +24,10 @@
   %s %TIME{2008-05-08 17:59:38}
 
 #updated_on
-  %s %ERROR{AttributeNotSupported}
+  %s == nil
 
 #expires_on
-  %s %ERROR{AttributeNotSupported}
+  %s == nil
 
 
 #registrar

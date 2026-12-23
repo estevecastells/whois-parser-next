@@ -104,6 +104,13 @@ hosts that differ from the default `whois` 6.0.3 mappings, and `.sr` has no
 default mapping. These host-keyed parsers require separately verified routing
 before an application can count them as effective coverage.
 
+The [2026-12-23 audit](docs/audits/iana-whois-coverage-2026-12-23.md) compares the
+parsers with the whole root zone. Every WHOIS host that IANA published on that
+date has a parser, and 555 of the 822 TLDs with a host returned a real record that
+the parser read as registered. The other 613 TLDs have no published WHOIS host.
+The audit lists the TLDs that could not be observed, and doesn't change the
+baseline above.
+
 Start with the [source verification report](docs/audits/top-1000-source-verification-2026-09-19.md),
 the [Top 20 review](docs/audits/top-20-tlds-2026-09-19.md), and the [Top 100
 audit](docs/audits/top-100-tlds-2026-09-19.md). The same directory contains
