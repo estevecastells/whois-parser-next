@@ -43,6 +43,8 @@ module Whois
           :registered
         when list.any? { |value| value.match?(/\Aactive(?:\s|\z)/) }
           :registered
+        when icann_record&.sufficient?
+          :registered
         else
           :unknown
         end

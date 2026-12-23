@@ -26,6 +26,8 @@ module Whois
     class WhoisWebsiteWs < Base
       include RegistryResponseSafety
 
+      property_matched :registrar, /^\s*Registrar:[ \t]*(\S.*)$/
+
       property_supported :domain do
         content_for_scanner[/^[ \t]*Domain Name:[ \t]*(\S+)[ \t]*\r?$/i, 1]&.downcase
       end

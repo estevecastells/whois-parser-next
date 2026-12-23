@@ -64,7 +64,7 @@ describe Whois::Parsers::WhoisNicFo, "status_registered.expected" do
   end
   describe "#registrar" do
     it do
-      expect { subject.registrar }.to raise_error(Whois::AttributeNotSupported)
+      expect(subject.registrar).to eq(nil)
     end
   end
   describe "#registrant_contacts" do

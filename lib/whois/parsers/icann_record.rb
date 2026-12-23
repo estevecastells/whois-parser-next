@@ -78,7 +78,9 @@ module Whois
       # nothing that contradicts it. {Base} doesn't revise the verdict of the
       # host parser with anything less than that.
       def conclusive?
-        ["Domain Name", "Registry Domain ID", "Creation Date", "Registrar"].all? { |key| @values.fetch(key.downcase, []).size == 1 } &&
+        [["Domain Name"], ["Registry Domain ID"], ["Creation Date"], ["Registrar", "Sponsoring Registrar"]].all? do |keys|
+          keys.sum { |key| @values.fetch(key.downcase, []).size } == 1
+        end &&
           !created_on.nil? && created_on <= Time.now + 86_400 &&
           known_statuses? && !@head.match?(CONTRADICTION) && !@prose.match?(CONTRADICTION)
       end

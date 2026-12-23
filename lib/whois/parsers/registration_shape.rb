@@ -12,6 +12,9 @@ module Whois
       # `[Name Server] ns1.example.jp` or `created.....: 2001-01-01`.
       RECORD_FIELD = /^[ \t]*(?:[^\s:%#;*<>][^:\n]{0,60}:[ \t]*\S|\[[^\]\n]+\][ \t]*\S|[^\s.%#;*<>\n][^.\n]{0,40}\.{2,}:?[ \t]*\S)/
       STATUS_FIELD = /^[ \t]*(?:domain[ \t]+)?status:[ \t]*\S/i
+      # CoCCA registries echo the domain with the reason why it can't be looked up
+      # or registered.
+      NOT_A_RECORD = /^[ \t]*(?:>>>[ \t]*)?(?:this name is not available for registration|tld (?:is )?not supported)\b/i
       RECORD_LINE = /^[ \t]*[^\s%;]/
       DOMAIN_NAME = /(?<![\w.@\/-])(?:[a-z0-9][a-z0-9-]*\.)+[a-z][a-z0-9-]+\b/i
 
@@ -45,7 +48,7 @@ module Whois
 
         text = content_for_scanner.scrub
         fields = text.scan(RECORD_FIELD).size
-        @registration_shape = !text.lstrip.start_with?("<") && (
+        @registration_shape = !text.lstrip.start_with?("<") && !text.match?(NOT_A_RECORD) && (
           fields >= 2 || text.match?(STATUS_FIELD) ||
           (text.match?(DOMAIN_NAME) && (fields == 1 || text.lines.grep(RECORD_LINE).size >= 4)) ||
           (respond_to?(:reserved?) && !!reserved?)

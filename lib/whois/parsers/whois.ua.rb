@@ -203,7 +203,13 @@ module Whois
       end
 
 
-      property_not_supported :registrar
+      property_supported :registrar do
+        section = content_for_scanner[/^% Registrar:.*\n%[ =]*\n((?:\S.*\n)+)/, 1].to_s
+        if (id = section[/^registrar:[ \t]*(\S.*)$/, 1])
+          organization = section[/^organization:[ \t]*(\S.*)$/, 1]
+          Parser::Registrar.new(id: id, name: organization || id, organization: organization, url: section[/^url:[ \t]*(\S+)/, 1])
+        end
+      end
 
       property_supported :registrant_contacts do
         subparser.build_contact("registrant", Parser::Contact::TYPE_ADMINISTRATIVE)

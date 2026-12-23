@@ -29,7 +29,8 @@
 
 
 #registrar
-  %s %ERROR{AttributeNotSupported}
+  %s %CLASS{registrar}
+  %s.name == "\"Internet Invest\" Ltd"
 
 #registrant_contacts
   %s %CLASS{array}
