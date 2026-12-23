@@ -44,7 +44,7 @@ module Whois
       end
 
       property_supported :available? do
-        !!(content_for_scanner =~ /^No records matching/)
+        !!(content_for_scanner =~ /^(?:No records matching|Domain Status:[ \t]*No Object Found)/)
       end
 
       property_supported :registered? do

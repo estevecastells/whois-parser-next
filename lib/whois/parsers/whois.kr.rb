@@ -32,6 +32,8 @@ module Whois
       property_supported :status do
         if available?
           :available
+        elsif restricted?
+          :reserved
         else
           :registered
         end
@@ -42,7 +44,7 @@ module Whois
       end
 
       property_supported :registered? do
-        !available?
+        !available? && !restricted?
       end
 
 
@@ -72,6 +74,13 @@ module Whois
             Parser::Nameserver.new(name: name, ipv4: entry[/^\s*IP Address\s+:\s+(\S+)/, 1])
           end
         end
+      end
+
+      private
+
+      # A name that only some registrants can ask for.
+      def restricted?
+        content_for_scanner.match?(/^This request domain name is restricted to specifically qualified registrants\b/)
       end
 
     end

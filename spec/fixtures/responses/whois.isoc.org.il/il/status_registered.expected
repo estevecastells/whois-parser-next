@@ -9,14 +9,14 @@
 
 
 #created_on
-  %s %ERROR{AttributeNotSupported}
+  %s == nil
 
 #updated_on
   %s %CLASS{time}
   %s %TIME{2014-01-16}
 
 #expires_on
-  %s %ERROR{AttributeNotSupported}
+  %s == nil
 
 
 #nameservers

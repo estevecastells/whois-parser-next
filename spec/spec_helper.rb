@@ -11,6 +11,10 @@ end
 Encoding.default_external = Encoding::UTF_8
 Encoding.default_internal = Encoding::UTF_8
 
+# The dates without a time zone are read as local time, and the fixtures expect
+# them in UTC.
+ENV["TZ"] = "UTC"
+
 # Requires supporting ruby files with custom matchers and macros, etc,
 # in spec/support/ and its subdirectories.
 Dir[File.join(SPEC_ROOT, "support/**/*.rb")].each { |f| require f }

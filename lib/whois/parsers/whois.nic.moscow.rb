@@ -1,8 +1,9 @@
 require_relative 'base_identity_digital'
+require_relative 'registry_absence'
 module Whois
   class Parsers
     class WhoisNicMoscow < BaseIdentityDigital
-      self.scanner = Scanners::BaseIcannCompliant, { pattern_available: /^Domain not found\.\s*$/i }
+      include RegistryAbsence
     end
   end
 end

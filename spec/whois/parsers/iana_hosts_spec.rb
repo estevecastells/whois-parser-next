@@ -8,7 +8,7 @@ require 'whois/parsers/icann_hosts'
 describe Whois::Parsers::IcannHosts do
   root = File.expand_path("../../..", __dir__)
   hosts_csv = File.join(root, "docs/audits/data/iana-whois-hosts-2026-12-23.csv")
-  observations_csv = File.join(root, "docs/audits/data/live-whois-observations-2026-12-23.csv")
+  observations_csv = File.join(root, "docs/audits/data/live-whois-observations-2026-12-23-port43.csv")
 
   let(:observations) { CSV.read(observations_csv, headers: true) }
 

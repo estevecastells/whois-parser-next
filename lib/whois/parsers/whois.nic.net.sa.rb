@@ -79,12 +79,12 @@ module Whois
       end
 
       def registered_domain_names
-        content_for_scanner.scan(/^[ \t]*Domain Name:[ \t]*([^\s]+\.sa)[ \t]*$/i).flatten.map(&:downcase).uniq
+        content_for_scanner.scan(/^[ \t]*Domain Name:[ \t]*([^\s]+\.(?:sa|xn--mgberp4a5d4ar))[ \t]*$/i).flatten.map(&:downcase).uniq
       end
 
       def absence_domain_names
         content_for_scanner.scan(
-          /^[ \t]*No Match for (?:domain:[ \t]*)?([^\s]+\.sa)[ \t]*$/i
+          /^[ \t]*No Match for (?:domain:[ \t]*)?([^\s]+\.(?:sa|xn--mgberp4a5d4ar))[ \t]*$/i
         ).flatten.map(&:downcase).uniq
       end
 

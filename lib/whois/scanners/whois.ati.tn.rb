@@ -16,7 +16,7 @@ module Whois
 
 
       tokenizer :scan_available do
-        if @input.skip(/^Domain (.+) not found/)
+        if @input.skip(/^(?:Domain (.+) not found|NO OBJECT FOUND!)/)
           @ast["status:available"] = true
         end
       end

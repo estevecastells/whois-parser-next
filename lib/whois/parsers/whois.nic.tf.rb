@@ -19,9 +19,9 @@ module Whois
     #   The Example parser for the list of all available methods.
     #
     class WhoisNicTf < BaseNicFr
-      # This server answers `%% NOT FOUND` for registered domains too, such as
-      # nic.tf or amazon.tf (observed on 2026-12-23), so its replies can't prove
-      # that a domain is available.
+      # A lookup of registered domains such as nic.tf returned `%% NOT FOUND`
+      # (observed on 2026-12-23), so this text can't prove that a domain is
+      # available.
       property_supported :available? do
         false
       end

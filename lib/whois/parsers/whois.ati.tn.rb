@@ -45,7 +45,7 @@ module Whois
         elsif content_for_scanner.match?(/^Domain(?:\s+name)?\s*\.*\s*:/i)
           :registered
         else
-          Whois::Parser.bug!(ParserError, "Unable to parse .tn response status.")
+          :unknown
         end
       end
 

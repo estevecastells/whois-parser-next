@@ -1,4 +1,5 @@
 require_relative 'base_cocca2'
+require_relative 'registry_absence'
 
 module Whois
   class Parsers
@@ -6,6 +7,7 @@ module Whois
     # left as unknown by BaseCocca2 instead of being inferred as registration
     # or availability.
     class WhoisNicNetBw < BaseCocca2
+      include RegistryAbsence
     end
   end
 end

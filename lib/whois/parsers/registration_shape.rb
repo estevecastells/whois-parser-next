@@ -14,7 +14,7 @@ module Whois
       STATUS_FIELD = /^[ \t]*(?:domain[ \t]+)?status:[ \t]*\S/i
       # CoCCA registries echo the domain with the reason why it can't be looked up
       # or registered.
-      NOT_A_RECORD = /^[ \t]*(?:>>>[ \t]*)?(?:this name is not available for registration|tld (?:is )?not supported)\b/i
+      NOT_A_RECORD = /^[ \t]*(?:>>>[ \t]*)?(?:this name is not available for registration|tld (?:is )?not supported|domain status:[ \t]*no object found)\b/i
       RECORD_LINE = /^[ \t]*[^\s%;]/
       DOMAIN_NAME = /(?<![\w.@\/-])(?:[a-z0-9][a-z0-9-]*\.)+[a-z][a-z0-9-]+\b/i
 

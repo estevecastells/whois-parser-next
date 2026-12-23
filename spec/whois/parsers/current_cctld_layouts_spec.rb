@@ -300,13 +300,13 @@ describe Whois::Parsers, "current ccTLD layouts" do
     expect([parser.status, parser.available?, parser.registered?]).to eq([:available, true, false])
   end
 
-  # nic.tf and amazon.tf are registered, and the server answers this.
+  # A lookup of nic.tf and google.tf, both registered, returned this.
   it "doesn't take the absence text of .tf as available" do
     parser = parse("whois.nic.tf", "%%\n%% NOT FOUND\n")
     expect([parser.status, parser.available?, parser.registered?]).to eq([:unknown, false, false])
   end
 
-  # nic.rugby and world.rugby are registered, and the server answers this.
+  # A lookup of world.rugby, which is registered, returned this.
   it "doesn't take the absence text of .rugby as available" do
     parser = parse("whois.nic.rugby", "The queried object does not exist: DOMAIN NOT FOUND\n")
     expect([parser.status, parser.available?, parser.registered?]).to eq([:unknown, false, false])

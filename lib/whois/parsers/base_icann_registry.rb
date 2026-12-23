@@ -19,8 +19,14 @@ module Whois
         no[ ]data[ ]found\.? |
         no[ ]matching[ ]record\.? |
         not[ ]found:[ ]\S+\.\S+ |
+        %%[ ]not[ ]found |
         no[ ]match[ ]for[ ](?:domain[ ])?"[^"\s]+"\.? |
         this[ ]domain[ ]name[ ]has[ ]not[ ]been[ ]registered\.? |
+        the[ ]domain[ ]has[ ]not[ ]been[ ]registered\.? |
+        domain[ ]status:[ ]free |
+        available[ \t]*\n\s*no[ ]information[ ]was[ ]found[ ]matching[ ]that[ ]query\. |
+        the[ ]queried[ ]object[ ]does[ ]not[ ]exist |
+        the[ ]queried[ ]object[ ]does[ ]not[ ]exist:[ ](?:\(search[ ]type\)[ ]domain[ ]\(search[ ]keyword\)[ ])?\S+\.\S+(?:[ ]\(no[ ]matching[ ]record\.\))? |
         the[ ]queried[ ]object[ ]does[ ]not[ ]exist:[ ]*(?:domain[ ]not[ ]found|no[ ]object[ ]found|no[ ]matching[ ]objects[ ]found) |
         >>>[ ]domain[ ]\S+[ ]is[ ]available[ ]for[ ]registration
       )[ \t]*$/ix
