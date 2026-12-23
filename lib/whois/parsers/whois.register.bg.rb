@@ -24,6 +24,9 @@ module Whois
     #
     class WhoisRegisterBg < Base
 
+      property_matched :domain, /^DOMAIN NAME:[ \t]*(\S+)/i
+      property_matched :nameservers, /^NAME SERVER INFORMATION:[ \t]*\n((?:[ \t]*\S.*\n)+)/
+
       property_supported :status do
         if content_for_scanner =~ /registration status:\s+(.+?)\n/i
           case ::Regexp.last_match(1).strip.downcase
@@ -67,18 +70,6 @@ module Whois
         end
       end
 
-
-      property_supported :nameservers do
-        if content_for_scanner =~ /NAME SERVER INFORMATION:\n((.+\n)+)\s+\n/
-          ::Regexp.last_match(1).split("\n").map do |line|
-            if line =~ /(.+) \((.+)\)/
-              Parser::Nameserver.new(:name => ::Regexp.last_match(1), :ipv4 => ::Regexp.last_match(2))
-            else
-              Parser::Nameserver.new(:name => line.strip)
-            end
-          end
-        end
-      end
 
     end
 

@@ -13,6 +13,8 @@ module Whois
           :skip_comment,
           :skip_no_object,
           :skip_footer,
+          :skip_verdict,
+          :scan_multiline_address,
           :scan_keyvalue,
       ]
 
@@ -47,6 +49,19 @@ module Whois
 
       tokenizer :skip_no_object do
         @input.skip(/^The queried object does not exist: No Object Found\n/i)
+      end
+
+      # Verdicts that some registries print on their own line. The parsers
+      # read them from the response.
+      tokenizer :skip_verdict do
+        @input.skip(/^(?:NOT FOUND|RESTRICTED - [^\n]+|>>> This name [^\n]+)(?:\n|\z)/)
+      end
+
+      # An address can continue on the lines that follow its key.
+      tokenizer :scan_multiline_address do
+        if @input.scan(/([^:\n]*Address):([^\n]*)\n((?:(?!>>>)[^:\n]*[^:\s][^:\n]*\n)+)/)
+          @ast[@input[1].strip] = [@input[2], *@input[3].lines].map(&:strip).join("\n")
+        end
       end
 
       tokenizer :skip_footer do

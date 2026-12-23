@@ -26,6 +26,13 @@ module Whois
     class WhoisDnsLu < Base
       include RegistryResponseSafety
 
+      property_matched :domain, /^domainname:[ \t]*(\S+)/
+      property_supported :registrar do
+        if (name = value_for_key('registrar-name'))
+          Parser::Registrar.new(name: name, url: value_for_key('registrar-url'))
+        end
+      end
+
       property_supported :status do
         if response_unavailable? || response_throttled? || (lu_record? && lu_absence?)
           :unknown
@@ -58,15 +65,6 @@ module Whois
 
       property_not_supported :expires_on
 
-
-      property_supported :registrar do
-        if name = value_for_key('registrar-name')
-          Parser::Registrar.new(
-              name:         name,
-              url:          value_for_key('registrar-url')
-          )
-        end
-      end
 
       property_supported :registrant_contacts do
         build_contact('org', Parser::Contact::TYPE_REGISTRANT)

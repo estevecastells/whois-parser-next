@@ -10,6 +10,7 @@ module Whois
           :skip_empty_line,
           :skip_comment,
           :scan_available,
+          :skip_restricted,
           :scan_keyvalue,
       ]
 
@@ -22,6 +23,11 @@ module Whois
         if @input.skip(/^not found.+\n/)
           @ast["status:available"] = true
         end
+      end
+
+      # The parsers read this verdict from the response.
+      tokenizer :skip_restricted do
+        @input.skip(/^RESTRICTED - [^\n]+(?:\n|\z)/)
       end
 
       tokenizer :scan_disclaimer do

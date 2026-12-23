@@ -26,6 +26,8 @@ module Whois
     #
     class WhoisIsnicIs < Base
 
+      property_matched :domain, /^domain:\s+(\S+)/
+
       property_supported :status do
         if available?
           :available

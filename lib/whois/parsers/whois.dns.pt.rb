@@ -24,6 +24,8 @@ module Whois
     #
     class WhoisDnsPt < Base
 
+      property_matched :domain, /^Domain:[ \t]*(\S+)/, /Domain Name:[ \t]*(\S+)/
+
       property_supported :status do
         if content_for_scanner =~ %r{^(?:Estado / Status|Domain Status):\s+(.+)$}i
           case ::Regexp.last_match(1).downcase

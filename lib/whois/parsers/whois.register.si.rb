@@ -24,6 +24,9 @@ module Whois
     #
     class WhoisRegisterSi < Base
 
+      property_matched :domain, /^domain:[ \t]*(\S+)/
+      property_matched :registrar, /^registrar:[ \t]*(\S.*)$/
+
       property_supported :status do
         if content_for_scanner =~ /status:\s+(.+)\n/
           statuses = ::Regexp.last_match(1).downcase.split(",").map(&:strip)

@@ -26,6 +26,13 @@ module Whois
     class WhoisAx < Base
       include RegistryResponseSafety
 
+      property_matched :domain, /^domain(?: name)?\.*:[ \t]*(\S+)/i
+      property_matched :created_on, /^Created\.*:[ \t]*(.+)$/i
+      property_matched :updated_on, /^modified\.+:[ \t]*(.+)$/
+      property_matched :expires_on, /^expires\.+:[ \t]*(.+)$/
+      property_matched :registrar, /^registrar\.+:[ \t]*(\S.*)$/
+      property_matched :nameservers, /^(?:Name Server \d|nserver\.+):[ \t]*(\S.*)$/
+
       property_supported :status do
         if contradictory_evidence?
           :unknown
@@ -47,23 +54,6 @@ module Whois
         status == :registered
       end
 
-
-      property_supported :created_on do
-        if content_for_scanner =~ /Created:\s+(.+)\n/
-          parse_time(::Regexp.last_match(1))
-        end
-      end
-
-      property_not_supported :updated_on
-
-      property_not_supported :expires_on
-
-
-      property_supported :nameservers do
-        content_for_scanner.scan(/Name Server \d:\s+(.+)\n/).flatten.map do |name|
-          Parser::Nameserver.new(:name => name)
-        end
-      end
 
       private
 

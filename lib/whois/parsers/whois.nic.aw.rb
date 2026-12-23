@@ -7,6 +7,11 @@ module Whois
     class WhoisNicAw < Base
       include RegistryResponseSafety
 
+      property_matched :registrar, /^Registrar:[ \t]*\n[ \t]*(\S.*)$/
+      property_matched :created_on, /^Creation Date:[ \t]*(.+)$/
+      property_matched :updated_on, /^Updated Date:[ \t]*(.+)$/
+      property_matched :nameservers, /^Domain nameservers:[ \t]*\n((?:[ \t]+\S.*\n)+)/
+
       property_supported :domain do
         content_for_scanner[/^Domain name:\s*(\S+)/i, 1]&.downcase
       end

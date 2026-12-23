@@ -26,6 +26,10 @@ module Whois
     #
     class WhoisDomregLt < Base
 
+      property_matched :domain, /^Domain:[ \t]*(\S+)/
+      property_matched :expires_on, /^Expires:[ \t]*(.+)$/
+      property_matched :registrar, /^Registrar:[ \t]*(\S.*)$/
+
       property_supported :status do
         if content_for_scanner =~ /Status:\s+(.*)\n/
           ::Regexp.last_match(1).to_sym
@@ -48,9 +52,6 @@ module Whois
       end
 
       property_not_supported :updated_on
-
-      property_not_supported :expires_on
-
 
       property_supported :nameservers do
         content_for_scanner.scan(/Nameserver:\s+(.+)\n/).flatten.map do |line|

@@ -53,6 +53,8 @@ module Whois
 
       property_not_supported :expires_on
 
+      icann_record_properties
+
       private
 
       def classify_status

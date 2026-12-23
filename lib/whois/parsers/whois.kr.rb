@@ -24,6 +24,9 @@ module Whois
     #
     class WhoisKr < Base
 
+      property_matched :domain, /^Domain Name\s+:[ \t]*(\S+)/
+      property_matched :registrar, /^Authorized Agency\s+:[ \t]*(.+?)[ \t]*(?:\(https?:.*\))?[ \t]*$/
+
       property_supported :status do
         if available?
           :available
@@ -59,16 +62,12 @@ module Whois
         end
       end
 
-
       property_supported :nameservers do
-        content_for_scanner.scan(/^\w+ Name Server\n((?:.+\n)+)\n/).flatten.map do |group|
-          Parser::Nameserver.new.tap do |nameserver|
-            if group =~ /\s+Host Name\s+:\s+(.+)\n/
-              nameserver.name = ::Regexp.last_match(1)
-            end
-            if group =~ /\s+IP Address\s+:\s+(.+)\n/
-              nameserver.ipv4 = ::Regexp.last_match(1)
-            end
+        content_for_scanner.scan(/^\w+ Name Server\n((?:.+\n)+)/).flatten.flat_map do |group|
+          group.split(/^(?=\s*Host Name\s+:)/).filter_map do |entry|
+            next unless (name = entry[/^\s*Host Name\s+:\s+(\S+)/, 1])
+
+            Parser::Nameserver.new(name: name, ipv4: entry[/^\s*IP Address\s+:\s+(\S+)/, 1])
           end
         end
       end

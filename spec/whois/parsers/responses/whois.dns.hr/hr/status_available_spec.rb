@@ -31,7 +31,7 @@ describe Whois::Parsers::WhoisDnsHr, "status_available.expected" do
   end
   describe "#domain_id" do
     it do
-      expect { subject.domain_id }.to raise_error(Whois::AttributeNotSupported)
+      expect(subject.domain_id).to eq(nil)
     end
   end
   describe "#status" do
@@ -51,12 +51,12 @@ describe Whois::Parsers::WhoisDnsHr, "status_available.expected" do
   end
   describe "#created_on" do
     it do
-      expect { subject.created_on }.to raise_error(Whois::AttributeNotSupported)
+      expect(subject.created_on).to eq(nil)
     end
   end
   describe "#updated_on" do
     it do
-      expect { subject.updated_on }.to raise_error(Whois::AttributeNotSupported)
+      expect(subject.updated_on).to eq(nil)
     end
   end
   describe "#expires_on" do
@@ -66,7 +66,7 @@ describe Whois::Parsers::WhoisDnsHr, "status_available.expected" do
   end
   describe "#registrar" do
     it do
-      expect { subject.registrar }.to raise_error(Whois::AttributeNotSupported)
+      expect(subject.registrar).to eq(nil)
     end
   end
   describe "#registrant_contacts" do
@@ -77,17 +77,20 @@ describe Whois::Parsers::WhoisDnsHr, "status_available.expected" do
   end
   describe "#admin_contacts" do
     it do
-      expect { subject.admin_contacts }.to raise_error(Whois::AttributeNotSupported)
+      expect(subject.admin_contacts).to be_a(Array)
+      expect(subject.admin_contacts.size).to eq(0)
     end
   end
   describe "#technical_contacts" do
     it do
-      expect { subject.technical_contacts }.to raise_error(Whois::AttributeNotSupported)
+      expect(subject.technical_contacts).to be_a(Array)
+      expect(subject.technical_contacts.size).to eq(0)
     end
   end
   describe "#nameservers" do
     it do
-      expect { subject.nameservers }.to raise_error(Whois::AttributeNotSupported)
+      expect(subject.nameservers).to be_a(Array)
+      expect(subject.nameservers.size).to eq(0)
     end
   end
 end

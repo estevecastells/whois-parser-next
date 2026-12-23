@@ -169,6 +169,50 @@ module Whois
         private :"_property_#{property}"
       end
 
+      # Registers a property with <tt>supported</tt> status whose value is the
+      # first capture of the first pattern found in the response. The text
+      # becomes a time, a registrar, the nameservers or a string depending on
+      # the property.
+      #
+      # @param  [Symbol] property
+      # @param  [Array<Regexp>] patterns
+      # @return [void]
+      #
+      # @example
+      #   property_matched :created_on, /^Registered On:[ \t]*(.+)$/
+      #
+      def self.property_matched(property, *patterns)
+        property_supported(property) do
+          pattern = patterns.find { |candidate| content_for_scanner.match?(candidate) }
+          case property
+          when :nameservers
+            pattern ? content_for_scanner.scan(pattern).flat_map { |(text)| build_nameservers(text) } : []
+          when :created_on, :updated_on, :expires_on
+            parse_time(content_for_scanner[pattern, 1]) if pattern
+          when :registrar
+            Parser::Registrar.new(name: content_for_scanner[pattern, 1].strip) if pattern
+          when :domain
+            content_for_scanner[pattern, 1].strip.downcase if pattern
+          else
+            content_for_scanner[pattern, 1].strip if pattern
+          end
+        end
+      end
+
+      # Supports the properties of {IcannRecord} that the class doesn't support
+      # yet. Use it at the end of the class when the host answers with ICANN
+      # records.
+      #
+      # @return [void]
+      #
+      def self.icann_record_properties
+        IcannRecord::PROPERTIES.each_key do |property|
+          next if property_state?(property, Whois::Parser::PROPERTY_STATE_SUPPORTED)
+
+          property_supported(property) { nil }
+        end
+      end
+
       # Checks if the <tt>property</tt> passed as symbol
       # is supported by the current parser.
       #
@@ -409,6 +453,22 @@ module Whois
         end
       end
 
+      # @param  [String] text One nameserver for each line, with or without
+      #         its IP addresses.
+      # @return [Array<Whois::Parser::Nameserver>]
+      def build_nameservers(text)
+        text.lines.filter_map do |line|
+          name, *ips = line.sub(/\A\s*-/, "").strip.split(/[\s,()\[\]]+/)
+          next unless name&.include?(".")
+
+          Parser::Nameserver.new(
+            name: name.downcase.chomp("."),
+            ipv4: ips.find { |ip| ip.match?(/\A\d+(?:\.\d+){3}\z/) },
+            ipv6: ips.find { |ip| ip.include?(":") }
+          )
+        end
+      end
+
       def parse_time(timestamp)
         self.class.parse_time(timestamp)
       end
@@ -439,7 +499,9 @@ module Whois
         rescue ParserError
           raise unless icann_record&.conclusive?
 
-          @unreadable = true
+          # Only the verdict properties count: the answer can't depend on which
+          # property was read first.
+          @unreadable = true if %i[status available? registered?].include?(property)
           nil
         end
         return value unless icann_record
@@ -452,10 +514,15 @@ module Whois
         when :status
           [nil, [], :unknown].include?(value) && registered_in_icann_record? ? :registered : value
         when *IcannRecord::PROPERTIES.keys
-          if (value.nil? || value == []) && registered?
-            icann_record.public_send(IcannRecord::PROPERTIES[property])
-          else
-            value
+          return value unless (value.nil? || value == []) && !@completing
+
+          # A host parser can use the property to tell whether the domain is
+          # registered, so don't ask for both at the same time.
+          @completing = true
+          begin
+            registered? ? icann_record.public_send(IcannRecord::PROPERTIES[property]) : value
+          ensure
+            @completing = false
           end
         else
           value

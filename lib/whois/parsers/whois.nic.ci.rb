@@ -74,6 +74,8 @@ module Whois
         end
       end
 
+      icann_record_properties
+
     end
 
   end

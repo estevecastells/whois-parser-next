@@ -106,6 +106,8 @@ module Whois
 
       property_not_supported :nameservers
 
+      icann_record_properties
+
       def response_unavailable?
         body = content_for_scanner
         !body.match?(/^%ERROR:\s*no entries found\s*$/i) &&

@@ -60,6 +60,8 @@ module Whois
         end
       end
 
+      icann_record_properties
+
       private
 
       def registered_evidence?

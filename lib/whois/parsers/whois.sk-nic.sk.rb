@@ -31,6 +31,12 @@ module Whois
       # @see https://www.sk-nic.sk/documents/stavy_domen.html
       # @see http://www.inwx.de/en/sk-domain.html
       #
+      property_matched :domain, /^Domain(?:-name)?:?[ \t]+(\S+)[ \t]*$/i
+      property_matched :created_on, /^Created:[ \t]+(.+)$/
+      property_matched :updated_on, /^(?:Last-update|Updated:)[ \t]+(.+)$/
+      property_matched :expires_on, /^(?:Valid-date|Valid Until:)[ \t]+(.+)$/
+      property_matched :registrar, /^Registrar:.*\nName:[ \t]+(.+)$/
+
       property_supported :status do
         if content_for_scanner =~ /^Domain(?:-|\s+)status:?\s+(.+)\n/i
           case ::Regexp.last_match(1).downcase
@@ -81,21 +87,6 @@ module Whois
 
       property_supported :registered? do
         [:registered, :redemption].include?(status)
-      end
-
-
-      property_not_supported :created_on
-
-      property_supported :updated_on do
-        if content_for_scanner =~ /^Last-update\s+(.+)\n/
-          parse_time(::Regexp.last_match(1))
-        end
-      end
-
-      property_supported :expires_on do
-        if content_for_scanner =~ /^Valid-date\s+(.+)\n/
-          parse_time(::Regexp.last_match(1))
-        end
       end
 
 

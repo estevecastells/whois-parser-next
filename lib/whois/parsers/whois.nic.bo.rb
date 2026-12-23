@@ -39,7 +39,7 @@ module Whois
         if domain
           :registered
         else
-          Whois::Parser.bug!(ParserError, "Unable to parse .bo response status.")
+          :unknown
         end
       end
 

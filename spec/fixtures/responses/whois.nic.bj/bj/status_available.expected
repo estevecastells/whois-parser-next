@@ -6,7 +6,7 @@
   %s == nil
 
 #domain_id
-  %s %ERROR{AttributeNotSupported}
+  %s == nil
 
 
 #status
@@ -26,11 +26,11 @@
   %s == nil
 
 #expires_on
-  %s %ERROR{AttributeNotSupported}
+  %s == nil
 
 
 #registrar
-  %s %ERROR{AttributeNotSupported}
+  %s == nil
 
 
 #registrant_contacts
@@ -38,10 +38,12 @@
   %s == []
 
 #admin_contacts
-  %s %ERROR{AttributeNotSupported}
+  %s %CLASS{array}
+  %s %SIZE{0}
 
 #technical_contacts
-  %s %ERROR{AttributeNotSupported}
+  %s %CLASS{array}
+  %s %SIZE{0}
 
 
 #nameservers

@@ -28,6 +28,8 @@ module Whois
       self.scanner = Scanners::WhoisCctldBy
 
 
+      property_matched :updated_on, /^Updated? Date:[ \t]*(.+)$/
+
       property_not_supported :disclaimer
 
 
@@ -59,10 +61,6 @@ module Whois
 
       property_supported :created_on do
         node("Creation Date") { |value| parse_time(value) }
-      end
-
-      property_supported :updated_on do
-        node("Updated Date") { |value| parse_time(value) }
       end
 
       property_supported :expires_on do

@@ -26,6 +26,9 @@ module Whois
     class WhoisNicNetSa < Base
       include RegistryResponseSafety
 
+      property_matched :domain, /^\s*Domain Name:[ \t]*(\S+)/i
+      property_matched :nameservers, /^[ \t]*Name Servers:[ \t]*\n((?:[ \t]*\S.*\n)+)/, /^Name Server:[ \t]*(\S.*)$/
+
       property_supported :status do
         classify_status
       end
@@ -53,14 +56,6 @@ module Whois
 
       property_not_supported :expires_on
 
-
-      property_supported :nameservers do
-        if content_for_scanner =~ /Name Servers:\n((.+\n)+)\n/
-          ::Regexp.last_match(1).split("\n").map do |name|
-            Parser::Nameserver.new(name: name.strip)
-          end
-        end
-      end
 
       private
 

@@ -88,6 +88,8 @@ module Whois
         end.compact
       end
 
+      icann_record_properties
+
 
       private
 

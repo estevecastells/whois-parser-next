@@ -24,6 +24,8 @@ module Whois
     #
     class WhoisNoridNo < Base
 
+      property_matched :domain, /^Domain Name\.*:[ \t]*(\S+)/
+
       property_supported :status do
         if available?
           :available

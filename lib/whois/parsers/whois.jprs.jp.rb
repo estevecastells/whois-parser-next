@@ -24,6 +24,8 @@ module Whois
     #
     class WhoisJprsJp < Base
 
+      property_matched :domain, /^(?:\w\.[ \t]*)?\[(?:Domain Name|ドメイン名)\][ \t]*(\S+)/
+
       property_supported :status do
         if content_for_scanner =~ /\[Status\]\s+(.+)\n/
           case ::Regexp.last_match(1).downcase

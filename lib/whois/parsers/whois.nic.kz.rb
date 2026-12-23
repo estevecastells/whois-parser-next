@@ -23,6 +23,10 @@ module Whois
     #   The Example parser for the list of all available methods.
     class WhoisNicKz < Base
 
+      property_matched :expires_on, /^Expiration date\.*:[ \t]*(\S.*)$/
+
+      property_matched :domain, /^Domain Name\.*:[ \t]*(\S+)/
+
       property_supported :status do
         if content_for_scanner =~ /Domain status : ((.+\n)+)\s+\n/
           ::Regexp.last_match(1).split("\n").map { |value| value.split("-").first.strip }
@@ -53,9 +57,6 @@ module Whois
           parse_time(value)
         end
       end
-
-      property_not_supported :expires_on
-
 
       property_supported :nameservers do
         content_for_scanner.scan(/^(?:\w+ server|Name Server)\.+:\s*(.*)\n/i).flatten.map do |name|

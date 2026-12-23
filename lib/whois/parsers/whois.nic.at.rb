@@ -24,6 +24,9 @@ module Whois
     #
     class WhoisNicAt < Base
 
+      property_matched :created_on, /^registered:[ \t]+(.+)$/
+      property_matched :registrar, /^registrar:[ \t]+(.+?)[ \t]*(?:\(.*\))?[ \t]*$/
+
       property_supported :domain do
         content_for_scanner.slice(/^domain:\s+(.+)\n/i, 1)
       end
@@ -44,8 +47,6 @@ module Whois
         !available?
       end
 
-
-      property_not_supported :created_on
 
       property_supported :updated_on do
         if content_for_scanner =~ /changed:\s+(.*)\n/

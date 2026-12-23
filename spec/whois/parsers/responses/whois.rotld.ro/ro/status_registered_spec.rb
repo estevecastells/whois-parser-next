@@ -36,7 +36,8 @@ describe Whois::Parsers::WhoisRotldRo, "status_registered.expected" do
   end
   describe "#created_on" do
     it do
-      expect { subject.created_on }.to raise_error(Whois::AttributeNotSupported)
+      expect(subject.created_on).to be_a(Time)
+      expect(subject.created_on).to eq(Time.parse("2000-07-17 00:00:00 UTC"))
     end
   end
   describe "#updated_on" do
@@ -46,7 +47,7 @@ describe Whois::Parsers::WhoisRotldRo, "status_registered.expected" do
   end
   describe "#expires_on" do
     it do
-      expect { subject.expires_on }.to raise_error(Whois::AttributeNotSupported)
+      expect(subject.expires_on).to eq(nil)
     end
   end
   describe "#nameservers" do

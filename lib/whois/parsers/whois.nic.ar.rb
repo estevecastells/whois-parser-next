@@ -10,6 +10,9 @@ module Whois
     # Parser for the compact port-43 response from NIC Argentina.
     class WhoisNicAr < Base
 
+      property_matched :registrar, /^registrar:[ \t]*(\S.*)$/
+      property_matched :nameservers, /^nserver:[ \t]*(\S.*)$/
+
       property_supported :domain do
         content_for_scanner[/^domain:\s+(.+)$/i, 1]&.strip
       end
@@ -42,10 +45,6 @@ module Whois
 
       property_supported :expires_on do
         parse_time(content_for_scanner[/^expire:\s+(.+)$/i, 1])
-      end
-
-      property_supported :nameservers do
-        []
       end
 
     end
