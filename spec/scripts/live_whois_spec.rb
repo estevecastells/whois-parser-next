@@ -68,6 +68,66 @@ describe LiveCollector do
     end
   end
 
+  describe "hosts that share an address" do
+    # Two names of the same local server, and one name for each.
+    let(:shared) do
+      [%w[a.test 127.0.0.1], %w[b.test localhost], %w[c.test 127.0.0.1], %w[d.test localhost]]
+        .map { |name, host| { domain: name, host: host, rdap: '' } }
+    end
+
+    before do
+      allow(Addrinfo).to receive(:getaddrinfo).and_call_original
+      allow(Addrinfo).to receive(:getaddrinfo).with('localhost', anything, nil, :STREAM).and_return([Addrinfo.tcp('127.0.0.1', 43)])
+    end
+
+    def run(output, port, **options)
+      described_class.new(output: output, port: port, timeout: 2, pause: 0, **options).run(shared)
+    end
+
+    it "asks them one at a time, with the pause between all the queries" do
+      active = 0
+      highest = 0
+      times = []
+      port, queries = serve do
+        times << Process.clock_gettime(Process::CLOCK_MONOTONIC)
+        highest = [highest, active += 1].max
+        active -= 1
+        "Domain not found.\n"
+      end
+      Dir.mktmpdir do |folder|
+        expect(run(File.join(folder, 'replies.ndjson'), port, pause: 0.1)).to eq({})
+      end
+      expect(queries).to match_array(%w[a.test b.test c.test d.test])
+      expect(highest).to eq(1)
+      expect(times.each_cons(2).map { |before, after| after - before }).to all(be >= 0.09)
+    end
+
+    it "stops all of them when one refuses" do
+      port, queries = serve { "Query rate limit exceeded\n" }
+      Dir.mktmpdir do |folder|
+        stopped = run(File.join(folder, 'replies.ndjson'), port)
+        expect(stopped).to eq('127.0.0.1' => 'refused or limited', 'localhost' => 'not asked, the server refused or limited')
+      end
+      expect(queries).to eq(%w[a.test])
+    end
+
+    it "shares the limit of queries" do
+      port, queries = serve { "Domain not found.\n" }
+      Dir.mktmpdir do |folder|
+        expect(run(File.join(folder, 'replies.ndjson'), port, limit: 3)).to eq('localhost' => 'stopped at 3 queries')
+      end
+      expect(queries.size).to eq(3)
+    end
+
+    it "joins the hosts related through another one, and keeps apart the rest" do
+      addresses = { 'one' => %w[192.0.2.1], 'two' => %w[192.0.2.2], 'both' => %w[192.0.2.1 192.0.2.2], 'other' => %w[192.0.2.3] }
+      collector = described_class.new(output: '/dev/null')
+      allow(collector).to receive(:addresses) { |host| addresses.fetch(host) }
+      groups = collector.send(:servers, addresses.keys.map { |host| { domain: "#{host}.test", host: host } })
+      expect(groups.map { |group| group.map { |item| item[:host] }.sort }).to contain_exactly(%w[both one two], %w[other])
+    end
+  end
+
   it "asks only for what the observations lack" do
     hosts = CSV.parse("tld,whois_host,rdap_server\naa,whois.nic.aa,\nbb,whois.nic.bb,\ncc,,\ndd,whois.nic.dd,\n", headers: true)
     observations = CSV.parse(<<~DATA, headers: true)

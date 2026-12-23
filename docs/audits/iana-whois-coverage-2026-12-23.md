@@ -71,8 +71,9 @@ hosts, and none of them was asked again:
 
 Of the 96 hosts that reset the connection, 94 resolve to only two addresses,
 which had answered for other TLDs earlier in the pass. That looks like a limit
-of a shared platform. The pause of the collector is for each host name, so it
-doesn't slow down the queries to hosts that share an address.
+of a shared platform. In this pass the pause was for each host name, so it
+didn't slow down the queries to hosts that share an address. The collector now
+applies the pause, the limit and the stop to each address.
 
 The replies showed these failures, which are fixed:
 

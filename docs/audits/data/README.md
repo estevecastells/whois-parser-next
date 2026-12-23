@@ -317,4 +317,5 @@ ruby scripts/build_icann_hosts.rb \
 ```
 
 Then point `spec/whois/parsers/iana_hosts_spec.rb` to the new file. The
-collector waits between queries to a host and stops when the host refuses them.
+collector waits between queries to a server and stops when the server refuses
+them. The hosts that share an IP address count as one server.
