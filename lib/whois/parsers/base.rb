@@ -12,6 +12,7 @@ require_relative '../parser/contact'
 require_relative '../parser/registrar'
 require_relative '../parser/nameserver'
 require_relative '../scanners/scannable'
+require_relative 'icann_record'
 
 
 module Whois
@@ -26,6 +27,21 @@ module Whois
     # @abstract
     #
     class Base
+
+      # Spanish and Portuguese month abbreviations that differ from the English
+      # ones understood by Time.parse, as published by e.g. whois.mx.
+      LOCALIZED_MONTHS = {
+        "ene" => "Jan", "fev" => "Feb", "abr" => "Apr", "mai" => "May",
+        "ago" => "Aug", "set" => "Sep", "out" => "Oct", "dic" => "Dec", "dez" => "Dec"
+      }.freeze
+
+      LOCALIZED_MONTH_PATTERN = /(?<=\d[-\/. ])(?:#{LOCALIZED_MONTHS.keys.join('|')})(?=[-\/. ]\d)/i
+
+      # Whether a conclusive {IcannRecord} proves the registration in the hosts
+      # of this parser. Enable it in parsers without a rule of their own to
+      # recognize a registered domain.
+      class_attribute :icann_record_verdict
+      self.icann_record_verdict = false
 
       class_attribute :_properties
       self._properties = {}
@@ -171,6 +187,14 @@ module Whois
       #
       def self.parse_time(timestamp)
         return unless timestamp.is_a?(String) && !timestamp.empty?
+
+        timestamp = timestamp.gsub(LOCALIZED_MONTH_PATTERN) do |month|
+          LOCALIZED_MONTHS.fetch(month.downcase)
+        end
+
+        # Time.parse silently replaces a year or a month it can't read with the
+        # current one, turning an unreadable date into a wrong one.
+        return unless Date._parse(timestamp).values_at(:year, :mon).all?
 
         Time.parse(timestamp).change(usec: 0)
       rescue ArgumentError
@@ -396,7 +420,7 @@ module Whois
 
         cached_properties_fetch(property) do
           validate!
-          value = send(:"_property_#{property}", *args)
+          value = property_value(property, *args)
 
           case property.to_s
           when /_contacts$/, "nameservers"
@@ -405,6 +429,49 @@ module Whois
             value
           end
         end
+      end
+
+      # Asks the parser of the host first. If the response is an ICANN record,
+      # that record answers what the host parser couldn't read in it.
+      def property_value(property, *args)
+        value = begin
+          send(:"_property_#{property}", *args)
+        rescue ParserError
+          raise unless icann_record&.conclusive?
+
+          @unreadable = true
+          nil
+        end
+        return value unless icann_record
+
+        case property
+        when :registered?
+          value || registered_in_icann_record?
+        when :available?
+          value.nil? && @unreadable ? false : value
+        when :status
+          [nil, [], :unknown].include?(value) && registered_in_icann_record? ? :registered : value
+        when *IcannRecord::PROPERTIES.keys
+          if (value.nil? || value == []) && registered?
+            icann_record.public_send(IcannRecord::PROPERTIES[property])
+          else
+            value
+          end
+        else
+          value
+        end
+      end
+
+      # The verdict of the host parser is final, unless it can't read the
+      # response or it has no way to recognize a registration at all.
+      def registered_in_icann_record?
+        (@unreadable || self.class.icann_record_verdict) && icann_record.conclusive?
+      end
+
+      def icann_record
+        return @icann_record if defined?(@icann_record)
+
+        @icann_record = IcannRecord.read(content_for_scanner)
       end
 
     end

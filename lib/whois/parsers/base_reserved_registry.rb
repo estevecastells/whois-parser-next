@@ -5,6 +5,10 @@ module Whois
     # A registry response that explicitly reserves or prohibits the queried
     # name. It is not evidence of either registration or availability.
     class BaseReservedRegistry < Base
+      # The registry may start to answer with records at any time.
+      self.icann_record_verdict = true
+      IcannRecord::PROPERTIES.each_key { |property| property_supported(property) { nil } }
+
       property_supported :status do
         :unknown
       end

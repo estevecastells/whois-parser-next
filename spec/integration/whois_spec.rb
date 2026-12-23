@@ -1,4 +1,5 @@
 require 'spec_helper'
+require 'whois/parser_extensions/whois_record'
 
 describe Whois do
 

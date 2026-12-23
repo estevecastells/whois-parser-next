@@ -4,6 +4,10 @@ module Whois
   class Parsers
     # WHOIS endpoints that have retired port-43 service in favour of RDAP.
     class BaseTop1000Retired < Base
+      # The registry may start to answer with records at any time.
+      self.icann_record_verdict = true
+      IcannRecord::PROPERTIES.each_key { |property| property_supported(property) { nil } }
+
       property_supported :status do
         :unknown
       end
