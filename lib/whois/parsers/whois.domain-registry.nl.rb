@@ -26,6 +26,8 @@ module Whois
     class WhoisDomainRegistryNl < Base
       include RegistrationShape
 
+      property_matched :registrar, /^Registrar:[ \t]*\n[ \t]+(\S.*)$/
+
       property_supported :domain do
         content_for_scanner.slice(/Domain name:\s+(.+?)\n/i, 1)
       end

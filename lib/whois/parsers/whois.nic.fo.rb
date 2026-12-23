@@ -20,9 +20,9 @@ module Whois
     #
     class WhoisNicFo < BaseWhoisd
 
-      property_not_supported :registrar
-
       # whois.nic.fo is using an old whoisd version.
+      property_matched :registrar, /^registrar:[ \t]*(\S.*)$/
+
       property_supported :technical_contacts do
         node('tech-c') do |value|
           build_contact(value, Parser::Contact::TYPE_TECHNICAL)
@@ -56,6 +56,7 @@ module Whois
           when 'updated date' then "changed: #{value}\n"
           when 'registry expiry date' then "expire: #{value}\n"
           when 'name server' then "nserver: #{value.downcase}\n"
+          when 'registrar' then "registrar: #{value}\n"
           when 'domain status' then "status: paid and in zone\n"
           end
         end

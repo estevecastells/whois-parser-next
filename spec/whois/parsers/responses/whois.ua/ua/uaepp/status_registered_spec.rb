@@ -64,7 +64,8 @@ describe Whois::Parsers::WhoisUa, "status_registered.expected" do
   end
   describe "#registrar" do
     it do
-      expect { subject.registrar }.to raise_error(Whois::AttributeNotSupported)
+      expect(subject.registrar).to be_a(Whois::Parser::Registrar)
+      expect(subject.registrar.name).to eq("\"Internet Invest\" Ltd")
     end
   end
   describe "#registrant_contacts" do

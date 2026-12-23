@@ -14,6 +14,8 @@ module Whois
       REGISTERED_EVIDENCE = /^(Registered|Expires|Registrar|Hostname):[ \t]*\S/im
       RECORD_EVIDENCE = /^(?:Domain|DNS|Registered|Expires|Registrar|Registration period|VID|DNSSEC|Status|Hostname):[ \t]*\S/im
 
+      property_matched :registrar, /^Registrar:[ \t]*(\S.*)$/
+
       property_supported :domain do
         content_for_scanner.scan(DOMAIN_LINE).flatten.first&.downcase
       end

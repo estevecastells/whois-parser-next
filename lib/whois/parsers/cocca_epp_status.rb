@@ -26,6 +26,9 @@ module Whois
           status.match?(/\A(?<token>ok|active|(?:client|server)(?:Delete|Renew|Transfer|Update)Prohibited)(?:[ \t]+https:\/\/icann\.org\/epp#\k<token>)?\z/i)
         end
         present = statuses.any? { |status| status.match?(/\A(?:ok|active)(?:[ \t]|\z)/i) }
+        # A registered domain with prohibitions doesn't always list `ok` or
+        # `active`, but it has its dates.
+        present ||= statuses.any? && text.match?(/^Creation Date:[ \t]*\d{4}-/i) && text.match?(/^Registry Expiry Date:[ \t]*\d{4}-/i)
         valid && present ? :registered : :unknown
       end
     end
