@@ -12,9 +12,11 @@
 #     --output tmp/whois-replies.ndjson
 #
 # A TLD is pending while the observations don't have both a record and an
-# absence. The queries to one host are sequential, with a pause between them,
-# and stop at the first refusal or rate limit, or after two failed connections.
-# Don't use it to get around the limits of a registry.
+# absence. Many hosts share the address of a registry platform, so the hosts with
+# an address in common are one server here: the queries to it are sequential,
+# with a pause between them, and stop at the first refusal or rate limit, or
+# after two failed connections in a row. Don't use it to get around the limits
+# of a registry.
 #
 # Run it again to continue: the names in the output are not asked for again.
 # Keep the output out of the repository, since it can have personal data.
@@ -70,18 +72,18 @@ class LiveCollector
     @rdap_stopped = {}
   end
 
-  # @return [Hash] the reason why the queries to a host stopped, by host.
+  # @return [Hash] the reason why the names of a host weren't all asked, by host.
   def run(items)
     done = File.exist?(@output) ? File.readlines(@output).map { |line| JSON.parse(line)['domain'] } : []
     queue = Queue.new
-    items.reject { |item| done.include?(item[:domain]) }.group_by { |item| item[:host] }.each { |group| queue << group }
+    servers(items.reject { |item| done.include?(item[:domain]) }).each { |group| queue << group }
     queue.close
     stopped = {}
     Array.new(@threads) do
       Thread.new do
-        while (host, group = queue.pop)
-          reason = collect(host, group)
-          @lock.synchronize { stopped[host] = reason } if reason
+        while (group = queue.pop)
+          reasons = collect(group)
+          @lock.synchronize { stopped.merge!(reasons) }
         end
       end
     end.each(&:join)
@@ -90,26 +92,56 @@ class LiveCollector
 
   private
 
-  def collect(host, items)
+  # @return [Array<Array>] the items of each server: the hosts that have any
+  #   address in common, directly or through another host.
+  def servers(items)
+    groups = []
+    items.group_by { |item| item[:host] }.each do |host, group|
+      keys = addresses(host)
+      shared, groups = groups.partition { |other, _| other.intersect?(keys) }
+      groups << [shared.flat_map(&:first) | keys, shared.flat_map(&:last) + group]
+    end
+    groups.map(&:last)
+  end
+
+  # A host that doesn't resolve is a server of its own.
+  def addresses(host)
+    Addrinfo.getaddrinfo(host, @port, nil, :STREAM).map(&:ip_address).uniq
+  rescue SocketError
+    [host]
+  end
+
+  # Asks one server for the names of all its hosts.
+  def collect(items)
+    reasons = {}
     failures = 0
-    items.first(@limit).each_with_index do |item, index|
+    items.each_with_index do |item, index|
+      host = item[:host]
+      return reasons.merge(skipped(items.drop(index), "stopped at #{@limit} queries")) if index == @limit
+
       sleep @pause if index.positive?
       begin
         raw = ask(host, item[:domain])
         failures = 0
       rescue SystemCallError, SocketError, IOError, Timeout::Error => e
         failures += 1
-        return "#{e.class}: #{e.message}"[0, 120] if failures == 2 || items.one?
+        reasons[host] = "#{e.class}: #{e.message}"[0, 120]
+        return skipped(items.drop(index + 1), 'not asked, the server failed twice').merge(reasons) if failures == 2
 
         next
       end
-      refused = refused?(host, raw)
       # A refusal is not saved, so that a later run asks for the name again.
-      return 'refused or limited' if refused
+      if refused?(host, raw)
+        return skipped(items.drop(index + 1), 'not asked, the server refused or limited').merge(reasons, host => 'refused or limited')
+      end
 
       save({ 'domain' => item[:domain], 'raw_whois' => raw }.merge(rdap(item)))
     end
-    items.size > @limit ? "stopped at #{@limit} queries" : nil
+    reasons
+  end
+
+  def skipped(items, reason)
+    items.to_h { |item| [item[:host], reason] }
   end
 
   def ask(host, domain)
@@ -193,8 +225,8 @@ if $PROGRAM_NAME == __FILE__
     parser.on('--hosts CSV') { |value| paths[:hosts] = value }
     parser.on('--observations CSV') { |value| paths[:observations] = value }
     parser.on('--output FILE') { |value| options[:output] = value }
-    parser.on('--pause SECONDS', Float, 'Between queries to one host (5, at least 2)') { |value| options[:pause] = [value, 2].max }
-    parser.on('--limit QUERIES', Integer, 'For each host in a run (60)') { |value| options[:limit] = value }
+    parser.on('--pause SECONDS', Float, 'Between queries to one server (5, at least 2)') { |value| options[:pause] = [value, 2].max }
+    parser.on('--limit QUERIES', Integer, 'For each server in a run (60)') { |value| options[:limit] = value }
     parser.on('--only TLDS', Array, 'Comma-separated TLDs') { |value| paths[:only] = value }
   end.parse!
 
@@ -204,5 +236,5 @@ if $PROGRAM_NAME == __FILE__
   warn "#{items.size} names in #{items.map { |item| item[:host] }.uniq.size} hosts"
   stopped = LiveCollector.new(**options).run(items)
   stopped.sort.each { |host, reason| warn "#{host}: #{reason}" }
-  warn "#{File.exist?(options[:output]) ? File.foreach(options[:output]).count : 0} replies in #{options[:output]}, #{stopped.size} hosts stopped early"
+  warn "#{File.exist?(options[:output]) ? File.foreach(options[:output]).count : 0} replies in #{options[:output]}, #{stopped.size} hosts not finished"
 end
