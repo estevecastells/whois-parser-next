@@ -32,6 +32,10 @@ module Whois
       NO_RECORD_MARKER = %r{^[ \t]*No_Se_Encontro_El_Objeto/Object_Not_Found[ \t]*$}i
       RECORD_EVIDENCE = /^[ \t]*(?:Created On|Expiration Date|Registrar|Name Servers|DNS):/i
 
+      property_matched :domain, /^\s*Domain Name:[ \t]*(\S+)/i
+      property_matched :updated_on, /^\s*Last Updated On:[ \t]*(.+)$/
+      property_matched :registrar, /^\s*Registrar:[ \t]*(\S.*)$/
+
       property_supported :status do
         classify_status
       end

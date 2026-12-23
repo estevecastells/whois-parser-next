@@ -35,7 +35,7 @@ module Whois
 
       property_supported :status do
         case s = node("Status").to_s.downcase
-        when /^ok/, /\bclient/
+        when /^ok/, /\bclient/, "active"
           :registered
         when "grace-period", "no-provider"
           :registered

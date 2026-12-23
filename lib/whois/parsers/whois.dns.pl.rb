@@ -20,6 +20,8 @@ module Whois
     #
     class WhoisDnsPl < Base
 
+      property_matched :nameservers, /^nameservers:[ \t]*((?:\S+\.\S+.*\n[ \t]*)+)/
+
       property_supported :domain do
         if content_for_scanner =~ /DOMAIN NAME:\s+(.+)\n/
           ::Regexp.last_match(1)
@@ -83,17 +85,6 @@ module Whois
         build_contact("TECHNICAL CONTACT", Parser::Contact::TYPE_TECHNICAL)
       end
 
-
-      property_supported :nameservers do
-        content_for_scanner.scan(/nameservers:\s+(.+)\n(.+)\n/).flatten.map do |line|
-          line.strip!
-          if line =~ /(.+) \[(.+)\]/
-            Parser::Nameserver.new(:name => ::Regexp.last_match(1).chomp("."), :ipv4 => ::Regexp.last_match(2))
-          else
-            Parser::Nameserver.new(:name => line.chomp("."))
-          end
-        end
-      end
 
       # Checks whether the response has been throttled.
       #

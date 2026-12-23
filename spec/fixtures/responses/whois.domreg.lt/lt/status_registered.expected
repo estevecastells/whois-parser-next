@@ -16,7 +16,7 @@
   %s %ERROR{AttributeNotSupported}
 
 #expires_on
-  %s %ERROR{AttributeNotSupported}
+  %s == nil
 
 
 #nameservers

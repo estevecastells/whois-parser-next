@@ -33,6 +33,13 @@ module Whois
         super || content_for_scanner.match?(/^BLACKLISTED:/i)
       end
 
+      property_matched :domain, /^\s*Domain Name:[ \t]*(\S+)/i
+      property_supported :registrar do
+        id   = field("Registrar ID")
+        name = field("Registrar Name")
+        Parser::Registrar.new(id: id, name: name) if id || name
+      end
+
       property_supported :status do
         if content_for_scanner =~ /Status:\s+(.+?)\n/
           case ::Regexp.last_match(1).strip.downcase
@@ -60,13 +67,6 @@ module Whois
       property_not_supported :updated_on
 
       property_not_supported :expires_on
-
-
-      property_supported :registrar do
-        id   = field("Registrar ID")
-        name = field("Registrar Name")
-        Parser::Registrar.new(id: id, name: name) if id || name
-      end
 
 
       property_supported :registrant_contacts do

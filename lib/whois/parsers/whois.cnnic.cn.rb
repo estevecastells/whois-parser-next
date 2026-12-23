@@ -29,7 +29,7 @@ module Whois
 
 
       property_supported :domain do
-        node("Domain Name", &:downcase)
+        Array.wrap(node("Domain Name")).first&.downcase
       end
 
       property_supported :domain_id do

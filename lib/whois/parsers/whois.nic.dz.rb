@@ -26,6 +26,10 @@ module Whois
     class WhoisNicDz < Base
       include RegistryResponseSafety
 
+      property_matched :created_on, /^Creation Date:[ \t]*(.+)$/, /^Date de cr[^#\n]*ation#[. \t]*(.+)$/
+      property_matched :expires_on, /^Expiry Date:[ \t]*(.+)$/
+      property_matched :registrar, /^Registrar:[ \t]*(\S.*)$/, /^Registrar#[. \t]*(\S.*)$/
+
       property_supported :domain do
         content_for_scanner[/^Domain Name:\s*(\S+)/i, 1]&.downcase
       end
@@ -52,12 +56,7 @@ module Whois
       end
 
 
-      property_not_supported :created_on
-
       property_not_supported :updated_on
-
-      property_not_supported :expires_on
-
 
       property_not_supported :nameservers
 

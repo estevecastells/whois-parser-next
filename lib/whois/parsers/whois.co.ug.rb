@@ -29,6 +29,10 @@ module Whois
     class WhoisCoUg < Base
       include RegistryResponseSafety
 
+      property_matched :created_on, /^Registered(?: On)?:[ \t]*(.+)$/
+      property_matched :updated_on, /^Updated:[ \t]*(.+)$/
+      property_matched :expires_on, /^(?:Expiry|Expires On):[ \t]*(.+)$/
+
       property_supported :domain do
         if content_for_scanner =~ /^\s*Domain name:\s+(.+)$/i
           ::Regexp.last_match(1).strip.downcase
@@ -59,25 +63,6 @@ module Whois
 
       property_supported :registered? do
         status == :registered
-      end
-
-
-      property_supported :created_on do
-        if content_for_scanner =~ /Registered:\s+(.+)$/
-          parse_time(::Regexp.last_match(1))
-        end
-      end
-
-      property_supported :updated_on do
-        if content_for_scanner =~ /Updated:\s+(.+)$/
-          DateTime.strptime(::Regexp.last_match(1), '%d/%m/%Y %H:%M:%S').to_time
-        end
-      end
-
-      property_supported :expires_on do
-        if content_for_scanner =~ /Expiry:\s(.+)$/
-          parse_time(::Regexp.last_match(1))
-        end
       end
 
 

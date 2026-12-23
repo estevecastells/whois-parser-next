@@ -13,7 +13,7 @@
   %s %TIME{2005-01-03 12:00:00}
 
 #updated_on
-  %s %ERROR{AttributeNotSupported}
+  %s == nil
 
 #expires_on
   %s %CLASS{time}

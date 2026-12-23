@@ -28,6 +28,8 @@ module Whois
     class WhoisNicIr < Base
       include RegistryResponseSafety
 
+      property_matched :domain, /^domain:\s+(\S+)/
+
       property_supported :status do
         if available?
           :available

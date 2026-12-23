@@ -23,8 +23,12 @@ module Whois
     class WhoisNicEc < BaseCocca
       include RegistryResponseSafety
 
+      self.icann_record_verdict = true
+
+      property_matched :domain, /^Query:[ \t]*(\S+)/, /^Domain Name:[ \t]*(\S+)/
+
       property_supported :status do
-        if content_for_scanner =~ /Status:\s+(.+?)\n/
+        if content_for_scanner.match?(/^Status:\s+\S/)
           super()
         elsif content_for_scanner.match?(/^The queried object does not exist:\s*No Object Found\s*$/i)
           :available
@@ -38,6 +42,8 @@ module Whois
       property_supported :registered? do
         status == :registered
       end
+
+      icann_record_properties
     end
 
   end

@@ -24,6 +24,9 @@ module Whois
     #
     class WhoisHkircHk < Base
 
+      property_matched :domain, /^\s*Domain Name:[ \t]*(\S+)/i
+      property_matched :registrar, /^Registrar Name:[ \t]*(\S.*)$/
+
       property_supported :status do
         if available?
           :available

@@ -24,6 +24,11 @@ module Whois
     #
     class WhoisRotldRo < Base
 
+      property_matched :domain, /^\s*Domain Name:[ \t]*(\S+)/i
+      property_matched :created_on, /^\s*Registered On:[ \t]*(\S.*)$/
+      property_matched :expires_on, /^\s*Expires On:[ \t]*(\S.*)$/
+      property_matched :registrar, /^\s*Registrar:[ \t]*(\S.*)$/
+
       property_supported :status do
         if content_for_scanner =~ /Domain Status:\s(.+?)\n/
           case ::Regexp.last_match(1).downcase
@@ -46,12 +51,7 @@ module Whois
       end
 
 
-      property_not_supported :created_on
-
       property_not_supported :updated_on
-
-      property_not_supported :expires_on
-
 
       property_supported :nameservers do
         content_for_scanner.scan(/Nameserver:\s+(.+)\n/).flatten.map do |name|

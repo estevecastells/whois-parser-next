@@ -79,6 +79,8 @@ module Whois
         end
       end
 
+      icann_record_properties
+
 
       # NEWPROPERTY
       def invalid?

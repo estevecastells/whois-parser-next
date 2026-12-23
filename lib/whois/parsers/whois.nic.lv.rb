@@ -27,6 +27,10 @@ module Whois
     class WhoisNicLv < Base
       include RegistryResponseSafety
 
+      property_matched :domain, /^Domain:[ \t]*(\S+)/
+      property_matched :updated_on, /^Changed:[ \t]*(.+)$/
+      property_matched :registrar, /^\[Registrar\][ \t]*\n(?:(?!\[|Name:).*\n)*Name:[ \t]*(\S.*)$/
+
       property_supported :status do
         if available?
           :available
@@ -47,12 +51,6 @@ module Whois
 
 
       property_not_supported :created_on
-
-      property_supported :updated_on do
-        if content_for_scanner =~ /Changed:\s+(.+)\n/
-          parse_time(::Regexp.last_match(1))
-        end
-      end
 
       property_not_supported :expires_on
 

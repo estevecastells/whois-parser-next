@@ -8,6 +8,9 @@ module Whois
     # 2026-09-25. The generated-name response uses an exact Message marker;
     # other incomplete responses must remain unknown.
     class WhoisSr < BaseTop1000Icann
+      property_matched :registrar, /^Sponsoring Registrar:[ \t]*(\S.*)$/
+      property_matched :expires_on, /^Registry Expiry Date:[ \t]*(\S.*)$/
+
       property_supported :domain do
         node("Domain", &:downcase)
       end
@@ -39,6 +42,8 @@ module Whois
           Parser::Nameserver.new(name: name.downcase)
         end
       end
+
+      icann_record_properties
     end
   end
 end

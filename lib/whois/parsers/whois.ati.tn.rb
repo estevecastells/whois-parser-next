@@ -33,7 +33,7 @@ module Whois
 
 
       property_supported :domain do
-        node("Domain")
+        node("Domain") || node("Domain name")
       end
 
       property_not_supported :domain_id
@@ -59,7 +59,7 @@ module Whois
 
 
       property_supported :created_on do
-        node("Acivated") { |value| parse_time(value) }
+        parse_time(node("Acivated") || node("Creation date"))
       end
 
       property_not_supported :updated_on
@@ -90,16 +90,27 @@ module Whois
 
 
       property_supported :nameservers do
-        Array.wrap(node("NameServers")).map do |line|
-          name, ipv4 = line.match(/(.+)\. \[(.+)\]/)[1, 2]
-          Parser::Nameserver.new(:name => name, :ipv4 => ipv4)
+        if (section = node("DNS servers"))
+          build_nameservers(Array.wrap(section["Name"]).join("\n"))
+        else
+          build_nameservers(Array.wrap(node("NameServers")).join("\n"))
         end
       end
 
 
       private
 
+      SECTIONS = {
+        "Owner"  => "Owner Contact",
+        "Admin." => "Administrativ contact",
+        "Tech."  => "Technical contact",
+      }.freeze
+
       def build_contact(element, type)
+        if (section = node(SECTIONS.fetch(element)))
+          return build_section_contact(section, type)
+        end
+
         node("#{element} Name") do
           Parser::Contact.new(
             type:         type,
@@ -112,6 +123,21 @@ module Whois
             updated_on:   node("#{element} Updated") { |value| parse_time(value) }
           )
         end
+      end
+
+      def build_section_contact(section, type)
+        Parser::Contact.new(
+          type:    type,
+          name:    [section["First name"], section["Name"]].filter_map(&:presence).join(" "),
+          address: [section["Address"], section["address2"]].filter_map(&:presence).join("\n"),
+          city:    section["City"].presence,
+          state:   section["stateProvince"].presence,
+          zip:     section["Zip code"].presence,
+          country: section["Country"].presence,
+          phone:   section["Phone"].presence,
+          fax:     section["Fax"].presence,
+          email:   section["Email"].presence
+        )
       end
 
     end

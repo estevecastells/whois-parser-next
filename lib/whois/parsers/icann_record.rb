@@ -42,8 +42,12 @@ module Whois
         record if record.registered?
       end
 
+      # Bilingual labels, e.g. `域名(Domain Name): example.公益`.
+      BILINGUAL_LABEL = /^[^\x00-\x7F][^\n:]*\(([A-Za-z][A-Za-z0-9 \/]*)\)(?=[ \t]*:)/
+
       def initialize(content)
         @values = {}
+        content = content.gsub(BILINGUAL_LABEL, '\1') if content.encoding == Encoding::UTF_8 && content.valid_encoding?
         start = content =~ /^[ \t]*Domain Name[ \t]*:[ \t]*\S/i
         return unless start
 
@@ -51,12 +55,22 @@ module Whois
         body = content[start..]
         footer = body =~ FOOTER
         body = body[0...footer] if footer
-        @body = body
+        # A value like `Registrar: Reserved for non-billable transactions` says
+        # nothing about the domain.
+        @prose = body.gsub(LINE) { |line| ::Regexp.last_match(1).match?(/status/i) ? line : "" }
         body.scan(LINE) { |key, value| (@values[key.downcase] ||= []) << value unless value.empty? }
       end
 
       def registered?
         !domain.nil? && domain.include?(".") && EVIDENCE.any? { |key| value(key) }
+      end
+
+      # Whether the record describes a registration: one domain, a known status
+      # and two or more of the fields that only a registered domain has.
+      def sufficient?
+        @values.fetch("domain name").uniq.size == 1 && known_statuses? &&
+          [domain_id, created_on, expires_on, value("Registrar", "Sponsoring Registrar")].compact.size >= 2 &&
+          !@prose.match?(CONTRADICTION)
       end
 
       # Whether the record is enough, on its own, to tell that the domain is
@@ -66,12 +80,15 @@ module Whois
       def conclusive?
         ["Domain Name", "Registry Domain ID", "Creation Date", "Registrar"].all? { |key| @values.fetch(key.downcase, []).size == 1 } &&
           !created_on.nil? && created_on <= Time.now + 86_400 &&
-          statuses.any? && statuses.all? { |status| STATUSES.include?(status) } &&
-          !@head.match?(CONTRADICTION) && !@body.match?(CONTRADICTION)
+          known_statuses? && !@head.match?(CONTRADICTION) && !@prose.match?(CONTRADICTION)
       end
 
       def statuses
         @values.fetch("domain status", []).map { |value| value[/\A[A-Za-z]+/].to_s.downcase }
+      end
+
+      def known_statuses?
+        statuses.any? && statuses.all? { |status| STATUSES.include?(status) }
       end
 
       def domain
@@ -83,7 +100,7 @@ module Whois
       end
 
       def created_on
-        time("Creation Date", "Created On")
+        time("Creation Date", "Created Date", "Created On")
       end
 
       def updated_on

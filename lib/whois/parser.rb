@@ -141,6 +141,8 @@ module Whois
     #
     def self.parser_klass(host)
       name = host_to_parser(host)
+      raise LoadError, "No parser for an empty host" if name.empty?
+
       Parsers.const_defined?(name) || autoload(host)
       Parsers.const_get(name)
     end
@@ -167,12 +169,20 @@ module Whois
 
     # Requires the file at <tt>whois/parsers/#{name}</tt>.
     #
+    # Falls back to {Whois::Parsers::BaseIcannRegistry} for the hosts listed in
+    # {Whois::Parsers::IcannHosts}, that don't have a file.
+    #
     # @param  [String] name The file name to load.
     #
     # @return [void]
     #
     def self.autoload(name)
       require "whois/parsers/#{name}"
+    rescue LoadError => e
+      raise unless e.path == "whois/parsers/#{name}"
+
+      require_relative 'parsers/icann_hosts'
+      Parsers::IcannHosts.define(name) || raise
     end
 
 

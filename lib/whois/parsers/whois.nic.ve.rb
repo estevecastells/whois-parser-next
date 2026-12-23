@@ -28,6 +28,14 @@ module Whois
     class WhoisNicVe < Base
       include RegistryResponseSafety
 
+      property_matched :nameservers, /Servidor\(es\) de Nombres de Dominio:[ \t]*\n+((?:[ \t]*-?[ \t]*\S.*\n)+)/, /^nserver:[ \t]*(\S.*)$/
+
+      property_matched :domain, /^domain:[ \t]*(\S+)/, /^[ \t]*Nombre de Dominio:[ \t]*(\S+)/i
+      property_matched :created_on, /Fecha de Creacion: (.+)$/, /^registered:[ \t]*(.+)$/
+      property_matched :updated_on, /Ultima Actualizacion: (.+)$/, /\A(?:.*\n)*?domain:.*\n(?:\S.*\n)*?changed:[ \t]*(.+)$/
+      property_matched :expires_on, /Fecha de Vencimiento: (.+)$/, /^expire:[ \t]*(.+)$/
+      property_matched :registrar, /^registrar:[ \t]*(\S.*)$/
+
       property_supported :status do
         if content_for_scanner =~ /Estatus del dominio: (.+?)\n/
           case ::Regexp.last_match(1).downcase
@@ -54,33 +62,6 @@ module Whois
 
       property_supported :registered? do
         [:registered, :inactive].include?(status)
-      end
-
-
-      property_supported :created_on do
-        if content_for_scanner =~ /Fecha de Creacion: (.+?)\n/
-          parse_time(::Regexp.last_match(1))
-        end
-      end
-
-      property_supported :updated_on do
-        if content_for_scanner =~ /Ultima Actualizacion: (.+?)\n/
-          parse_time(::Regexp.last_match(1))
-        end
-      end
-
-      property_supported :expires_on do
-        if content_for_scanner =~ /Fecha de Vencimiento: (.+?)\n/
-          parse_time(::Regexp.last_match(1))
-        end
-      end
-
-      property_supported :nameservers do
-        if content_for_scanner =~ /Servidor\(es\) de Nombres de Dominio:\n\n((.+\n)+)\n/
-          ::Regexp.last_match(1).scan(/-\s(.*?)\n/).flatten.map do |name|
-            Parser::Nameserver.new(:name => name)
-          end
-        end
       end
 
 

@@ -26,6 +26,9 @@ module Whois
     class WhoisCctldUz < Base
       include RegistryResponseSafety
 
+      property_matched :domain, /^\s*Domain Name:[ \t]*(\S+)/i
+      property_matched :registrar, /^\s*Registrar:[ \t]*(\S.*)$/
+
       property_supported :status do
         classify_status
       end

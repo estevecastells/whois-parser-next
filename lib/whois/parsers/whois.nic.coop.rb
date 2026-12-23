@@ -28,6 +28,8 @@ module Whois
     class WhoisNicCoop < Base
       include RegistryResponseSafety
 
+      self.icann_record_verdict = true
+
       property_supported :status do
         statuses = content_for_scanner.scan(/Status:\s+(.+?)\n/).flatten
         if statuses.empty? && !available?
@@ -71,6 +73,8 @@ module Whois
           Parser::Nameserver.new(:name => name)
         end
       end
+
+      icann_record_properties
 
       private
 

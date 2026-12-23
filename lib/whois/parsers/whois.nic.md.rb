@@ -22,6 +22,10 @@ module Whois
     class WhoisNicMd < Base
       include RegistryResponseSafety
 
+      property_matched :created_on, /^(?:Created|Registered on):[ \t]*(.+)$/
+      property_matched :expires_on, /^(?:Expiration date|Expires on):[ \t]*(.+)$/
+      property_matched :nameservers, /^Name ?server:[ \t]*(\S.*)$/i
+
       property_not_supported :disclaimer
 
 
@@ -56,20 +60,7 @@ module Whois
       end
 
 
-      property_supported :created_on do
-        if content_for_scanner =~ /Created:\s(.+?)\n/
-          parse_time(::Regexp.last_match(1))
-        end
-      end
-
       property_not_supported :updated_on
-
-      property_supported :expires_on do
-        if content_for_scanner =~ /Expiration date:\s+(.+?)\n/
-          parse_time(::Regexp.last_match(1))
-        end
-      end
-
 
       property_not_supported :registrar
 
@@ -87,13 +78,6 @@ module Whois
 
       property_not_supported :technical_contacts
 
-
-      property_supported :nameservers do
-        content_for_scanner.scan(/Name server:\s(.+?)\n/).flatten.map do |line|
-          name, ipv4 = line.split(/\s+/)
-          Parser::Nameserver.new(:name => name, :ipv4 => ipv4)
-        end
-      end
 
     end
 

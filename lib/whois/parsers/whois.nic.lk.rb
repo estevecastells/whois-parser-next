@@ -23,31 +23,28 @@ module Whois
       property_not_supported :disclaimer
 
 
-      property_supported :domain do
-        if content_for_scanner =~ /Domain Name:\n\s+(.+)\n/
-          ::Regexp.last_match(1)
-        end
-      end
+      property_matched :domain, /Domain Name:[ \t]*\n?[ \t]*(\S+)/
 
       property_not_supported :domain_id
-
 
       property_supported :status do
         if available?
           :available
-        else
+        elsif domain
           :registered
+        else
+          :unknown
         end
       end
+
+      property_supported :registered? do
+        status == :registered
+      end
+
 
       property_supported :available? do
         !!(content_for_scanner =~ /^This Domain is not available/)
       end
-
-      property_supported :registered? do
-        !available?
-      end
-
 
       property_supported :created_on do
         if content_for_scanner =~ /Created on\.+:(.+)\n/

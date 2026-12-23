@@ -24,6 +24,8 @@ module Whois
     #
     class WhoisNicName < Base
 
+      property_matched :domain, /^\s*Domain Name:[ \t]*(\S+)/i
+
       property_supported :status do
         content_for_scanner.scan(/Domain Status:\s+(.+?)\n/).flatten
       end

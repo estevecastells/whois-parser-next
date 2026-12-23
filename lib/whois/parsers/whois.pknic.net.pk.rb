@@ -16,6 +16,10 @@ module Whois
     class WhoisPknicNetPk < Base
       include RegistryResponseSafety
 
+      property_matched :created_on, /^\s*Creation Date:[ \t]*(.+)$/
+      property_matched :expires_on, /^\s*Expiry Date:[ \t]*(.+)$/
+      property_matched :nameservers, /^\s*Name Server:[ \t]*(\S.*)$/
+
       property_supported :domain do
         echoed_domain
       end
@@ -41,14 +45,10 @@ module Whois
         registered_evidence? && !available_evidence?
       end
 
-      property_not_supported :created_on
       property_not_supported :updated_on
-      property_not_supported :expires_on
       property_not_supported :registrant_contacts
       property_not_supported :admin_contacts
       property_not_supported :technical_contacts
-      property_not_supported :nameservers
-
       private
 
       def echoed_domain

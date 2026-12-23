@@ -23,10 +23,12 @@ module Whois
     #
     class WhoisEducauseEdu < Base
 
+      property_matched :nameservers, /^Name Servers:[ \t]*\n((?:[ \t]*\S.*\n)+)/
+
       property_supported :disclaimer do
-        if content_for_scanner =~ /\A((.*\n)+)\n--------------------------\n/
+        if content_for_scanner =~ /\A((.*\n)+)\n-{26,}\n/
           ::Regexp.last_match(1)
-        else
+        elsif !available?
           Whois::Parser.bug!(ParserError, "Unable to parse disclaimer.")
         end
       end
@@ -89,16 +91,6 @@ module Whois
 
       property_supported :technical_contacts do
         build_contact("Technical Contact", Parser::Contact::TYPE_TECHNICAL)
-      end
-
-
-      property_supported :nameservers do
-        if content_for_scanner =~ /Name Servers: \n((.+\n)+)\n/
-          ::Regexp.last_match(1).split("\n").map do |line|
-            name, ipv4 = line.strip.split(/\s+/)
-            Parser::Nameserver.new(:name => name.downcase, :ipv4 => ipv4)
-          end
-        end
       end
 
 

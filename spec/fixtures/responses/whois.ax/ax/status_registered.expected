@@ -13,10 +13,10 @@
   %s %TIME{2006-08-03}
 
 #updated_on
-  %s %ERROR{AttributeNotSupported}
+  %s == nil
 
 #expires_on
-  %s %ERROR{AttributeNotSupported}
+  %s == nil
 
 
 #nameservers

@@ -26,6 +26,11 @@ module Whois
     #
     class WhoisNicCl < Base
 
+      property_matched :domain, /^Domain name:[ \t]*(\S+)/i, /^((?:[a-z0-9-]+\.)+cl):/i
+      property_matched :created_on, /^Creation date:[ \t]*(.+)$/
+      property_matched :expires_on, /^Expiration date:[ \t]*(.+)$/
+      property_matched :registrar, /^Registrar name:[ \t]*(\S.*)$/
+
       property_supported :status do
         classify_status
       end
@@ -39,17 +44,12 @@ module Whois
       end
 
 
-      property_not_supported :created_on
-
       # TODO: custom date format with foreign month names
       # property_supported :updated_on do
       #   if content_for_scanner =~ /changed:\s+(.*)\n/
       #     parse_time($1.split(" ", 2).last)
       #   end
       # end
-
-      property_not_supported :expires_on
-
 
       property_supported :nameservers do
         if content_for_scanner =~ /Servidores de nombre \(Domain servers\):\n((.+\n)+)\n/
