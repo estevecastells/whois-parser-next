@@ -20,25 +20,25 @@ what this library can cover.
 
 ## Live result
 
-Every TLD with a WHOIS host was tried with at least one name, in two passes on
-the same day. The first one used a lookup API. The second one asked the servers
-over port 43 for what the first one lacked: a record, an absence, or both. The
-best outcome of each TLD was:
+Every TLD with a WHOIS host was tried with at least one name, in three passes
+on the same day. The first one used a lookup API. The other two asked the servers
+over port 43 for what was missing: a record, an absence, or both. The best
+outcome of each TLD was:
 
-| Outcome | First pass | Both passes | Meaning |
+| Outcome | First pass | All passes | Meaning |
 | --- | ---: | ---: | --- |
-| Record | 555 | 702 | The parser reports a registration, and no other source denies it |
-| Absence | 12 | 20 | The parser reports that the name is available |
-| Undecided | 53 | 31 | The reply doesn't tell the state: unsupported TLD, restricted or blocked name, or an unreliable absence |
+| Record | 555 | 706 | The parser reports a registration, and no other source denies it |
+| Absence | 12 | 19 | The parser reports that the name is available |
+| Undecided | 53 | 28 | The reply doesn't tell the state: unsupported TLD, restricted or blocked name, or an unreliable absence |
 | Refused | 17 | 9 | The server denied or limited the query |
 | No reply | 185 | 60 | There was no WHOIS text |
 
-Both a record and an absence were read for 617 TLDs, up from 4. With the parsers
+Both a record and an absence were read for 623 TLDs, up from 4. With the parsers
 of this version, no reply is read as the opposite of what the other source
 reports, and no parser raises an unexpected exception. The port 43 replies did
 find both kinds of failures, which are listed below.
 
-Of the 707 records, 680 match the other source in every field that both have.
+Of the 715 records, 688 match the other source in every field that both have.
 The fields are the domain, the three dates, the nameservers and the registrar.
 The other 27 records differ in:
 
@@ -52,14 +52,14 @@ The other 27 records differ in:
 - Data that is older in WHOIS than in RDAP, in `.ovh` and `.xn--55qw42g`.
 - Empty nameserver places, which `.uz` fills with `not.defined`.
 
-In 55 records there is some field that neither source gives. They are listed in
+In 56 records there is some field that neither source gives. They are listed in
 the `fields_empty` column, and were reviewed by hand.
 
-### Port 43 pass
+### Port 43 passes
 
-The collector asked 738 hosts for 1,072 names, with one query at a time and a
-pause of 5 seconds for each host, and saved 850 replies. It stopped early in 142
-hosts, and none of them was asked again:
+In the first of them, the collector asked 738 hosts for 1,072 names, with one
+query at a time and a pause of 5 seconds for each host, and saved 850 replies.
+It stopped early in 142 hosts:
 
 | Reason | Hosts |
 | --- | ---: |
@@ -75,15 +75,23 @@ of a shared platform. In this pass the pause was for each host name, so it
 didn't slow down the queries to hosts that share an address. The collector now
 applies the pause, the limit and the stop to each address.
 
+The last pass was about an hour later, with a pause of 10 seconds for each
+address and a timeout of 30. It covered 277 names in 162 hosts, without the six
+hosts that had replied with a refusal or a limit, and saved 36 replies. The two
+shared addresses still reset the first connections, so 98 hosts weren't asked,
+91 of them at those addresses. Of the rest, 21 timed out, 7 refused the
+connection, 7 reset it and 6 didn't resolve. These servers were left alone.
+
 The replies showed these failures, which are fixed:
 
-- `.bj` read a missing domain as registered, and `whois.kr` read a restricted
-  name as registered.
+- `.bj` read a missing domain as registered, and `whois.kr` and `.ir` read a
+  restricted name as registered.
 - `.je`, `.tc` and `.tn` raised an exception.
 - `.ai` didn't read the domain, the dates or the registrar. `.il` didn't read
-  the dates or the registrar, and `.th` didn't read the registrar.
+  the dates or the registrar, `.mc` didn't read the last update, the nameservers
+  or the registrar, and `.th` didn't read the registrar.
 - `.ye` didn't recognize its record, which has no status.
-- The absence text of 22 hosts with a parser of their own, and several texts
+- The absence text of 24 hosts with a parser of their own, and several texts
   of the shared parser, weren't recognized.
 
 ## Servers that deny registered domains
@@ -97,15 +105,15 @@ exist:
 | `whois.nic.rugby` | `nic.rugby`, `world.rugby`, `worldcup.rugby` |
 | `whois.nic.xn--80aswg` | `nic.xn--80aswg`, `xn--80aswg.xn--80aswg` |
 
-Over port 43, the same hosts returned the record of `amazon.tf`, `nic.rugby` and
-`nic.xn--80aswg`, so the denials may come from the lookup API and not from the
-servers. The other domains weren't asked again. Until they are, the three hosts
-don't report availability.
+Over port 43, `whois.nic.tf` and `whois.nic.xn--80aswg` returned the record of all
+of these domains, so the denials didn't come from the servers, and both hosts
+report availability again. `whois.nic.rugby` returned the record of `nic.rugby`,
+but the other two weren't answered, so it still doesn't report availability.
 
 An absence is therefore not evidence by itself. The shared parser of the hosts
-without a file of their own reports `:available` only on the 381 hosts that
+without a file of their own reports `:available` only on the 384 hosts that
 returned a real record in this audit and have no unresolved denial of a
-registered domain. The status is `:unknown` in the other 45.
+registered domain. The status is `:unknown` in the other 42.
 
 ## Replies without a verdict
 
@@ -122,7 +130,7 @@ of a record, or the text that the registry uses for a missing domain.
   the outcome of each name in the first pass. It has no reply text and no
   personal data.
 - [`live-whois-observations-2026-12-23-port43.csv`](data/live-whois-observations-2026-12-23-port43.csv):
-  the same after the port 43 pass. A new reply replaces the previous outcome of
+  the same after the port 43 passes. A new reply replaces the previous outcome of
   the name. The list of hosts comes from this file.
 
 `scripts/validate_live_whois.rb` writes the observations from saved replies,
@@ -134,8 +142,8 @@ host has a verdict for 15 kinds of replies without a record.
 ## Limits
 
 - One or a few names were tried for each TLD, on a single date.
-- No absence was observed for 185 of the 822 TLDs, and no record for 120.
+- No absence was observed for 180 of the 822 TLDs, and no record for 116.
 - The parsers of the 60 TLDs without a reply are checked only with fixtures or
   with the shared ICANN layout.
-- For 190 of the 850 port 43 replies there was no second source: the TLD has no
+- For 221 of the 886 port 43 replies there was no second source: the TLD has no
   RDAP server, or it didn't tell the state.

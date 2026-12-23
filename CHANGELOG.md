@@ -9,19 +9,20 @@ This project uses [Semantic Versioning 2.0.0](http://semver.org/).
   response with the shape of a record, or the text of the registry for a missing
   domain. The status of any other text is `:unknown`.
 - SAFETY: `.bj` no longer reads a missing domain as registered, and `whois.kr`
-  reads a restricted name as reserved.
-- SAFETY: `.tf`, `.rugby` and `.xn--80aswg` no longer report availability. On
-  2026-12-23 a lookup said "not found" for registered domains of the three.
+  and `.ir` read a restricted name as reserved.
+- SAFETY: `.rugby` no longer reports availability. On 2026-12-23 a lookup said
+  "not found" for registered domains.
 - ADDED: Every WHOIS host published by IANA on 2026-12-23 (740 hosts, 822 TLDs)
   has a parser. The 426 hosts without a file of their own use a shared parser of
-  the ICANN record, which reports availability only on the 381 hosts that
+  the ICANN record, which reports availability only on the 384 hosts that
   returned a real record in the audit.
 - ADDED: When a registry moves to the ICANN record on the same host, the
   properties that the previous layout can't find are read from the record.
 - ADDED: More properties (domain, dates, registrar or nameservers) in the parsers
   of about 60 ccTLD hosts, for the layouts that their servers use now.
-- ADDED: The absence texts that 22 more hosts with their own parser sent on
-  2026-12-23, the record of `.ye`, and more properties of `.ai`, `.il` and `.th`.
+- ADDED: The absence texts that 24 more hosts with their own parser sent on
+  2026-12-23, the record of `.ye`, and more properties of `.ai`, `.il`, `.mc` and
+  `.th`.
 - CHANGED: Some properties that raised `Whois::AttributeNotSupported` in those
   parsers now return a value, or `nil` when the reply doesn't have it.
 - FIXED: `whois.nic.bank` no longer overflows the stack with a reply that it
@@ -33,7 +34,7 @@ This project uses [Semantic Versioning 2.0.0](http://semver.org/).
   read every fixture, and compare the list of hosts with the dated IANA data.
   `scripts/validate_live_whois.rb` compares real replies with a second source.
 - EVIDENCE: The [2026-12-23 audit](docs/audits/iana-whois-coverage-2026-12-23.md)
-  got a real record from 702 of the 822 TLDs. It lists what could not be observed.
+  got a real record from 706 of the 822 TLDs. It lists what could not be observed.
 
 #### Release 0.4.10 (2026-11-02)
 

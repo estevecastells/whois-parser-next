@@ -8,6 +8,7 @@
 
 
 require_relative 'base_nic_fr'
+require_relative 'registry_absence'
 
 
 module Whois
@@ -19,12 +20,7 @@ module Whois
     #   The Example parser for the list of all available methods.
     #
     class WhoisNicTf < BaseNicFr
-      # A lookup of registered domains such as nic.tf returned `%% NOT FOUND`
-      # (observed on 2026-12-23), so this text can't prove that a domain is
-      # available.
-      property_supported :available? do
-        false
-      end
+      include RegistryAbsence
     end
 
   end

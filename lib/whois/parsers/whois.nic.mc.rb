@@ -35,6 +35,9 @@ module Whois
         value = content_for_scanner[/^Expires on[ \t]*:[ \t]*([^\r\n]+)$/i, 1]
         parse_time(value.strip) if value
       end
+      property_matched :updated_on, /^Last update[ \t]*:[ \t]*(\S.*)$/i
+      property_matched :registrar, /^Registrar[ \t]*:[ \t]*(\S.*)$/i
+      property_matched :nameservers, /^nserver[ \t]*:[ \t]*(\S+)/i
 
       private
 
