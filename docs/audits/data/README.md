@@ -293,17 +293,21 @@ ruby scripts/build_icann_hosts.rb \
   docs/audits/data/live-whois-observations-2026-12-23.csv
 ```
 
+[`live-whois-observations-2026-12-23-port43.csv`](live-whois-observations-2026-12-23-port43.csv)
+adds the replies obtained over port 43 later on the same day, with the commands
+below. It's the current source of the list of hosts.
+
 Add new files for a later date instead of changing these. To get the pending
 replies from a machine with access to port 43, and add them to a new file:
 
 ```shell
 ruby scripts/collect_live_whois.rb \
   --hosts docs/audits/data/iana-whois-hosts-2026-12-23.csv \
-  --observations docs/audits/data/live-whois-observations-2026-12-23.csv \
+  --observations docs/audits/data/live-whois-observations-2026-12-23-port43.csv \
   --output tmp/whois-replies.ndjson
 ruby scripts/validate_live_whois.rb \
   --hosts docs/audits/data/iana-whois-hosts-2026-12-23.csv \
-  --previous docs/audits/data/live-whois-observations-2026-12-23.csv \
+  --previous docs/audits/data/live-whois-observations-2026-12-23-port43.csv \
   --date YYYY-MM-DD \
   --output docs/audits/data/live-whois-observations-YYYY-MM-DD.csv \
   tmp/whois-replies.ndjson

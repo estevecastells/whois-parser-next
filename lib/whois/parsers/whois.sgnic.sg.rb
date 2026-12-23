@@ -33,7 +33,7 @@ module Whois
       end
 
       property_supported :available? do
-        !!(content_for_scanner.strip =~ /\ADomain Not Found\z|\ANot found: \S+\z/i)
+        !!(content_for_scanner.gsub(/^%.*$/, "").strip =~ /\ADomain Not Found\z|\ANot found: \S+\z/i)
       end
 
       property_supported :registered? do

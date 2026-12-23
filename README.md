@@ -106,7 +106,7 @@ before an application can count them as effective coverage.
 
 The [2026-12-23 audit](docs/audits/iana-whois-coverage-2026-12-23.md) compares the
 parsers with the whole root zone. Every WHOIS host that IANA published on that
-date has a parser, and 555 of the 822 TLDs with a host returned a real record that
+date has a parser, and 702 of the 822 TLDs with a host returned a real record that
 the parser read as registered. The other 613 TLDs have no published WHOIS host.
 The audit lists the TLDs that could not be observed, and doesn't change the
 baseline above.

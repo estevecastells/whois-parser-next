@@ -8,6 +8,7 @@
 
 
 require_relative 'base_shared2'
+require_relative 'registry_absence'
 
 
 module Whois
@@ -19,6 +20,7 @@ module Whois
     #   The Example parser for the list of all available methods.
     #
     class WhoisNicTel < BaseShared2
+      include RegistryAbsence
     end
 
   end

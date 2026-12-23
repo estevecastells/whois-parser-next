@@ -55,7 +55,7 @@ module Whois
 
 
       # TODO: first changed record
-      property_not_supported :created_on
+      property_matched :created_on, /^assigned:[ \t]*(\S.*)$/
 
       property_supported :updated_on do
         if content_for_scanner =~ /changed:\s+(.+)\n/
@@ -64,7 +64,9 @@ module Whois
         end
       end
 
-      property_not_supported :expires_on
+      property_matched :expires_on, /^validity:[ \t]*(\d.*)$/
+
+      property_matched :registrar, /^registrar name:[ \t]*(\S.*)$/
 
 
       property_supported :nameservers do

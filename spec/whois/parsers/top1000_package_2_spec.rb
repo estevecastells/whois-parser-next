@@ -74,8 +74,27 @@ RSpec.describe Whois::Parser, 'ICANN DNS Magnitude ranks 301-1000 package 2 pars
     expect(subject.registered?).to eq(false)
   end
 
-  it 'keeps an ambiguous no-object response unknown' do
-    registered_hosts.each do |host|
+  # On 2026-12-23 these hosts sent this text for a domain that RDAP doesn't have
+  # either, and a record for a registered one.
+  let(:confirmed_hosts) do
+    %w[
+    whois.nic.beer whois.nic.bond whois.nic.london whois.nic.makeup
+    whois.nic.ooo whois.nic.skin whois.nic.sport
+    ]
+  end
+
+  it 'reads the no-object response as available on the confirmed hosts' do
+    confirmed_hosts.each do |host|
+      subject = parser_for(host, 'ambiguous.txt')
+
+      expect(subject.status).to eq(:available), host
+      expect(subject.available?).to eq(true), host
+      expect(subject.registered?).to eq(false), host
+    end
+  end
+
+  it 'keeps an ambiguous no-object response unknown on the other hosts' do
+    (registered_hosts - confirmed_hosts).each do |host|
       subject = parser_for(host, 'ambiguous.txt')
 
       expect(subject.status).to eq(:unknown), host

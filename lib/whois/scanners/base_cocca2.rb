@@ -26,6 +26,7 @@ module Whois
         "Queda absolutamente prohibido su uso", # current whois.nic.hn footer
         "The data in the WHOIS database of Meridian", # whois.meridiantld.net
         "This information is provided", # whois.gg
+        "The data in the WHOIS database of TC Registry", # whois.nic.tc
       ]
 
       tokenizer :scan_disclaimer do

@@ -22,7 +22,7 @@ module Whois
       property_supported :domain do
         if (value = content_for_scanner[/\ADomain:\s*\n\s*(\S+)\s*$/i, 1])
           value.downcase
-        else
+        elsif !content_for_scanner.strip.match?(/\ANOT FOUND\z/i)
           super()
         end
       end

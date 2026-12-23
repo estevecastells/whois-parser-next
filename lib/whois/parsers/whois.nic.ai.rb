@@ -43,13 +43,6 @@ module Whois
       end
 
 
-      property_not_supported :created_on
-
-      property_not_supported :updated_on
-
-      property_not_supported :expires_on
-
-
       property_supported :nameservers do
         if content_for_scanner =~ /Nameservers\n((.+\n)+)\n/
           ::Regexp.last_match(1).split("\n").select { |e| e =~ /Server Hostname/ }.map do |line|
@@ -57,6 +50,8 @@ module Whois
           end
         end
       end
+
+      icann_record_properties
 
     end
 

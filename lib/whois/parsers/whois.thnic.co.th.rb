@@ -30,6 +30,8 @@ module Whois
 
       property_matched :domain, /^[ \t]*Domain(?: Name)?[ \t]*:[ \t]*\n?[ \t]*([^\s:]+\.[^\s:]+)/i
 
+      property_matched :registrar, /^Registrar:[ \t]*(\S.*)$/
+
       property_supported :status do
         if content_for_scanner =~ /Status: (.+?)\n/
           case ::Regexp.last_match(1).strip.downcase

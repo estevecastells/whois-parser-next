@@ -1,0 +1,1549 @@
+tld,domain,whois_host,parser,outcome,registered_elsewhere,fields_compared,fields_differing,fields_empty,observed_on
+aaa,nic.aaa,whois.nic.aaa,WhoisNicAaa,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+aaa,zq7xabsent.aaa,whois.nic.aaa,WhoisNicAaa,absence,false,"","","",2026-12-23
+aarp,nic.aarp,whois.nic.aarp,WhoisNicAarp,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+aarp,zq7xabsent.aarp,whois.nic.aarp,WhoisNicAarp,absence,false,"","","",2026-12-23
+abb,nic.abb,whois.nic.abb,WhoisNicAbb,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+abb,zq7xabsent.abb,whois.nic.abb,WhoisNicAbb,absence,false,"","","",2026-12-23
+abbott,nic.abbott,whois.nic.abbott,WhoisNicAbbott,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+abbott,zq7xabsent.abbott,whois.nic.abbott,WhoisNicAbbott,absence,false,"","","",2026-12-23
+abc,nic.abc,whois.nic.abc,WhoisNicAbc,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+abc,zq7xabsent.abc,whois.nic.abc,WhoisNicAbc,absence,false,"","","",2026-12-23
+abogado,nic.abogado,whois.nic.abogado,WhoisNicAbogado,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+abogado,zq7xabsent.abogado,whois.nic.abogado,WhoisNicAbogado,absence,false,"","","",2026-12-23
+abudhabi,nic.abudhabi,whois.nic.abudhabi,WhoisNicAbudhabi,record,,domain,"","",2026-12-23
+abudhabi,zq7xabsent.abudhabi,whois.nic.abudhabi,WhoisNicAbudhabi,absence,,"","","",2026-12-23
+ac,google.ac,whois.nic.ac,WhoisNicAc,record,,domain,"","",2026-12-23
+ac,zq7xabsent.ac,whois.nic.ac,WhoisNicAc,absence,,"","","",2026-12-23
+accenture,nic.accenture,whois.nic.accenture,WhoisNicAccenture,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+accenture,zq7xabsent.accenture,whois.nic.accenture,WhoisNicAccenture,absence,false,"","","",2026-12-23
+accountant,nic.accountant,whois.nic.accountant,WhoisNicAccountant,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+accountant,zq7xabsent.accountant,whois.nic.accountant,WhoisNicAccountant,absence,false,"","","",2026-12-23
+aco,nic.aco,whois.nic.aco,,no_reply,true,,,,2026-12-23
+ad,google.ad,whois.nic.ad,WhoisNicAd,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ad,zq7xabsent.ad,whois.nic.ad,WhoisNicAd,absence,false,"","","",2026-12-23
+adult,nic.adult,whois.nic.adult,WhoisNicAdult,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+adult,zq7xabsent.adult,whois.nic.adult,WhoisNicAdult,absence,false,"","","",2026-12-23
+ae,google.ae,whois.aeda.net.ae,WhoisAedaNetAe,record,true,domain nameservers registrar,"",created_on updated_on expires_on,2026-12-23
+ae,zq7xabsent.ae,whois.aeda.net.ae,WhoisAedaNetAe,absence,,"","","",2026-12-23
+aeg,nic.aeg,whois.nic.aeg,WhoisNicAeg,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+aeg,zq7xabsent.aeg,whois.nic.aeg,WhoisNicAeg,absence,false,"","","",2026-12-23
+aero,nic.aero,whois.aero,WhoisAero,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+aero,zq7xabsent.aero,whois.aero,WhoisAero,absence,false,"","","",2026-12-23
+af,google.af,whois.nic.af,,no_reply,true,,,,2026-12-23
+af,google.com.af,whois.nic.af,,no_reply,true,,,,2026-12-23
+afl,nic.afl,whois.nic.afl,WhoisNicAfl,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+afl,zq7xabsent.afl,whois.nic.afl,WhoisNicAfl,absence,false,"","","",2026-12-23
+africa,nic.africa,whois.nic.africa,WhoisNicAfrica,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+africa,zq7xabsent.africa,whois.nic.africa,WhoisNicAfrica,absence,false,"","","",2026-12-23
+ag,google.com.ag,whois.nic.ag,WhoisNicAg,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ag,zq7xabsent.com.ag,whois.nic.ag,WhoisNicAg,absence,,"","","",2026-12-23
+agakhan,nic.agakhan,whois.nic.agakhan,WhoisNicAgakhan,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+agakhan,zq7xabsent.agakhan,whois.nic.agakhan,WhoisNicAgakhan,absence,false,"","","",2026-12-23
+ai,google.ai,whois.nic.ai,WhoisNicAi,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ai,openai.ai,whois.nic.ai,,no_reply,true,,,,2026-12-23
+ai,zq7xabsent.ai,whois.nic.ai,WhoisNicAi,absence,false,"","","",2026-12-23
+airbus,nic.airbus,whois.nic.airbus,WhoisNicAirbus,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+airbus,zq7xabsent.airbus,whois.nic.airbus,WhoisNicAirbus,absence,false,"","","",2026-12-23
+airtel,nic.airtel,whois.nic.airtel,WhoisNicAirtel,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+airtel,zq7xabsent.airtel,whois.nic.airtel,WhoisNicAirtel,absence,false,"","","",2026-12-23
+akdn,nic.akdn,whois.nic.akdn,WhoisNicAkdn,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+akdn,zq7xabsent.akdn,whois.nic.akdn,WhoisNicAkdn,absence,false,"","","",2026-12-23
+alibaba,nic.alibaba,whois.nic.alibaba,WhoisNicAlibaba,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+alibaba,zq7xabsent.alibaba,whois.nic.alibaba,WhoisNicAlibaba,absence,false,"","","",2026-12-23
+alipay,nic.alipay,whois.nic.alipay,WhoisNicAlipay,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+alipay,zq7xabsent.alipay,whois.nic.alipay,WhoisNicAlipay,absence,false,"","","",2026-12-23
+allfinanz,nic.allfinanz,whois.nic.allfinanz,WhoisNicAllfinanz,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+allfinanz,zq7xabsent.allfinanz,whois.nic.allfinanz,WhoisNicAllfinanz,absence,false,"","","",2026-12-23
+allstate,nic.allstate,whois.nic.allstate,WhoisNicAllstate,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+allstate,zq7xabsent.allstate,whois.nic.allstate,WhoisNicAllstate,absence,false,"","","",2026-12-23
+ally,nic.ally,whois.nic.ally,WhoisNicAlly,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ally,zq7xabsent.ally,whois.nic.ally,WhoisNicAlly,absence,false,"","","",2026-12-23
+alsace,nic.alsace,whois.nic.alsace,WhoisNicAlsace,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+alsace,zq7xabsent.alsace,whois.nic.alsace,WhoisNicAlsace,absence,false,"","","",2026-12-23
+alstom,nic.alstom,whois.nic.alstom,WhoisNicAlstom,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+alstom,zq7xabsent.alstom,whois.nic.alstom,WhoisNicAlstom,absence,false,"","","",2026-12-23
+am,google.am,whois.amnic.net,WhoisAmnicNet,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+am,zq7xabsent.am,whois.amnic.net,WhoisAmnicNet,absence,,"","","",2026-12-23
+americanfamily,nic.americanfamily,whois.nic.americanfamily,WhoisNicAmericanfamily,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+americanfamily,zq7xabsent.americanfamily,whois.nic.americanfamily,WhoisNicAmericanfamily,absence,false,"","","",2026-12-23
+amfam,nic.amfam,whois.nic.amfam,WhoisNicAmfam,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+amfam,zq7xabsent.amfam,whois.nic.amfam,WhoisNicAmfam,absence,false,"","","",2026-12-23
+amsterdam,nic.amsterdam,whois.nic.amsterdam,WhoisNicAmsterdam,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+amsterdam,zq7xabsent.amsterdam,whois.nic.amsterdam,WhoisNicAmsterdam,absence,false,"","","",2026-12-23
+anquan,nic.anquan,whois.teleinfo.cn,WhoisTeleinfoCn,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+anquan,zq7xabsent.anquan,whois.teleinfo.cn,WhoisTeleinfoCn,absence,false,"","","",2026-12-23
+anz,nic.anz,whois.nic.anz,WhoisNicAnz,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+anz,zq7xabsent.anz,whois.nic.anz,WhoisNicAnz,absence,false,"","","",2026-12-23
+aol,nic.aol,whois.nic.aol,WhoisNicAol,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+aol,zq7xabsent.aol,whois.nic.aol,WhoisNicAol,absence,false,"","","",2026-12-23
+aquarelle,nic.aquarelle,whois.nic.aquarelle,WhoisNicAquarelle,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+aquarelle,zq7xabsent.aquarelle,whois.nic.aquarelle,WhoisNicAquarelle,absence,false,"","","",2026-12-23
+ar,google.com.ar,whois.nic.ar,WhoisNicAr,record,true,domain created_on expires_on nameservers,"","",2026-12-23
+ar,zq7xabsent.com.ar,whois.nic.ar,WhoisNicAr,absence,false,"","","",2026-12-23
+arab,nic.arab,whois.nic.arab,WhoisNicArab,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+arab,zq7xabsent.arab,whois.nic.arab,WhoisNicArab,absence,false,"","","",2026-12-23
+art,nic.art,whois.nic.art,WhoisNicArt,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+art,zq7xabsent.art,whois.nic.art,WhoisNicArt,absence,false,"","","",2026-12-23
+arte,nic.arte,whois.nic.arte,WhoisNicArte,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+arte,zq7xabsent.arte,whois.nic.arte,WhoisNicArte,absence,false,"","","",2026-12-23
+as,google.as,whois.nic.as,WhoisNicAs,record,true,domain created_on expires_on nameservers registrar,"",updated_on,2026-12-23
+as,zq7xabsent.as,whois.nic.as,WhoisNicAs,absence,false,"","","",2026-12-23
+asda,nic.asda,whois.nic.asda,WhoisNicAsda,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+asda,zq7xabsent.asda,whois.nic.asda,WhoisNicAsda,absence,false,"","","",2026-12-23
+asia,nic.asia,whois.nic.asia,WhoisNicAsia,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+asia,zq7xabsent.asia,whois.nic.asia,WhoisNicAsia,absence,false,"","","",2026-12-23
+at,google.at,whois.nic.at,WhoisNicAt,record,true,domain created_on updated_on nameservers registrar,"",expires_on,2026-12-23
+at,zq7xabsent.at,whois.nic.at,WhoisNicAt,absence,,"","","",2026-12-23
+au,google.com.au,whois.auda.org.au,WhoisAudaOrgAu,record,true,domain updated_on nameservers registrar,"",created_on expires_on,2026-12-23
+au,zq7xabsent.com.au,whois.auda.org.au,WhoisAudaOrgAu,absence,false,"","","",2026-12-23
+audi,nic.audi,whois.nic.audi,WhoisNicAudi,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+audi,zq7xabsent.audi,whois.nic.audi,WhoisNicAudi,absence,false,"","","",2026-12-23
+audio,nic.audio,whois.nic.audio,WhoisNicAudio,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+audio,zq7xabsent.audio,whois.nic.audio,WhoisNicAudio,absence,false,"","","",2026-12-23
+auspost,nic.auspost,whois.nic.auspost,WhoisNicAuspost,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+auspost,zq7xabsent.auspost,whois.nic.auspost,WhoisNicAuspost,absence,false,"","","",2026-12-23
+auto,nic.auto,whois.nic.auto,WhoisNicAuto,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+auto,zq7xabsent.auto,whois.nic.auto,WhoisNicAuto,absence,false,"","","",2026-12-23
+autos,nic.autos,whois.nic.autos,WhoisNicAutos,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+autos,zq7xabsent.autos,whois.nic.autos,WhoisNicAutos,absence,false,"","","",2026-12-23
+aw,google.aw,whois.nic.aw,WhoisNicAw,record,true,domain created_on updated_on nameservers registrar,"",expires_on,2026-12-23
+aw,zq7xabsent.aw,whois.nic.aw,WhoisNicAw,absence,,"","","",2026-12-23
+ax,google.ax,whois.ax,WhoisAx,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ax,zq7xabsent.ax,whois.ax,WhoisAx,absence,,"","","",2026-12-23
+baby,nic.baby,whois.nic.baby,WhoisNicBaby,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+baby,zq7xabsent.baby,whois.nic.baby,WhoisNicBaby,absence,false,"","","",2026-12-23
+baidu,nic.baidu,whois.gtld.knet.cn,WhoisGtldKnetCn,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+baidu,zq7xabsent.baidu,whois.gtld.knet.cn,WhoisGtldKnetCn,absence,false,"","","",2026-12-23
+bank,nic.bank,whois.nic.bank,WhoisNicBank,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bank,zq7xabsent.bank,whois.nic.bank,WhoisNicBank,absence,false,"","","",2026-12-23
+bar,nic.bar,whois.nic.bar,WhoisNicBar,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bar,zq7xabsent.bar,whois.nic.bar,WhoisNicBar,absence,false,"","","",2026-12-23
+barcelona,nic.barcelona,whois.nic.barcelona,WhoisNicBarcelona,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+barcelona,zq7xabsent.barcelona,whois.nic.barcelona,WhoisNicBarcelona,absence,false,"","","",2026-12-23
+barclaycard,nic.barclaycard,whois.nic.barclaycard,WhoisNicBarclaycard,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+barclaycard,zq7xabsent.barclaycard,whois.nic.barclaycard,WhoisNicBarclaycard,absence,false,"","","",2026-12-23
+barclays,nic.barclays,whois.nic.barclays,WhoisNicBarclays,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+barclays,zq7xabsent.barclays,whois.nic.barclays,WhoisNicBarclays,absence,false,"","","",2026-12-23
+barefoot,nic.barefoot,whois.nic.barefoot,WhoisNicBarefoot,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+barefoot,zq7xabsent.barefoot,whois.nic.barefoot,WhoisNicBarefoot,absence,false,"","","",2026-12-23
+baseball,nic.baseball,whois.nic.baseball,WhoisNicBaseball,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+baseball,zq7xabsent.baseball,whois.nic.baseball,WhoisNicBaseball,absence,false,"","","",2026-12-23
+basketball,nic.basketball,whois.nic.basketball,WhoisNicBasketball,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+basketball,zq7xabsent.basketball,whois.nic.basketball,WhoisNicBasketball,absence,false,"","","",2026-12-23
+bauhaus,nic.bauhaus,whois.nic.bauhaus,WhoisNicBauhaus,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bauhaus,zq7xabsent.bauhaus,whois.nic.bauhaus,WhoisNicBauhaus,absence,false,"","","",2026-12-23
+bayern,nic.bayern,whois.nic.bayern,WhoisNicBayern,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bayern,zq7xabsent.bayern,whois.nic.bayern,WhoisNicBayern,absence,false,"","","",2026-12-23
+bbc,nic.bbc,whois.nic.bbc,,no_reply,true,,,,2026-12-23
+bbc,zq7xabsent.bbc,whois.nic.bbc,,no_reply,false,,,,2026-12-23
+bbt,nic.bbt,whois.nic.bbt,WhoisNicBbt,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bbt,zq7xabsent.bbt,whois.nic.bbt,WhoisNicBbt,absence,false,"","","",2026-12-23
+bcg,nic.bcg,whois.nic.bcg,WhoisNicBcg,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bcg,zq7xabsent.bcg,whois.nic.bcg,WhoisNicBcg,absence,false,"","","",2026-12-23
+bcn,nic.bcn,whois.nic.bcn,WhoisNicBcn,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bcn,zq7xabsent.bcn,whois.nic.bcn,WhoisNicBcn,absence,false,"","","",2026-12-23
+be,google.be,whois.dns.be,WhoisDnsBe,record,true,domain created_on nameservers registrar,"",updated_on expires_on,2026-12-23
+be,zq7xabsent.be,whois.dns.be,WhoisDnsBe,absence,,"","","",2026-12-23
+beats,nic.beats,whois.nic.beats,WhoisNicBeats,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+beats,zq7xabsent.beats,whois.nic.beats,WhoisNicBeats,absence,false,"","","",2026-12-23
+beauty,nic.beauty,whois.nic.beauty,WhoisNicBeauty,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+beauty,zq7xabsent.beauty,whois.nic.beauty,WhoisNicBeauty,absence,false,"","","",2026-12-23
+beer,nic.beer,whois.nic.beer,WhoisNicBeer,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+beer,zq7xabsent.beer,whois.nic.beer,WhoisNicBeer,absence,false,"","","",2026-12-23
+berlin,nic.berlin,whois.nic.berlin,WhoisNicBerlin,record,true,domain created_on updated_on expires_on nameservers,"","",2026-12-23
+berlin,zq7xabsent.berlin,whois.nic.berlin,WhoisNicBerlin,absence,false,"","","",2026-12-23
+best,nic.best,whois.nic.best,WhoisNicBest,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+best,zq7xabsent.best,whois.nic.best,WhoisNicBest,absence,false,"","","",2026-12-23
+bestbuy,nic.bestbuy,whois.nic.bestbuy,WhoisNicBestbuy,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bestbuy,zq7xabsent.bestbuy,whois.nic.bestbuy,WhoisNicBestbuy,absence,false,"","","",2026-12-23
+bf,google.bf,whois.registre.bf,WhoisRegistreBf,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bf,zq7xabsent.bf,whois.registre.bf,WhoisRegistreBf,absence,,"","","",2026-12-23
+bg,google.bg,whois.register.bg,WhoisRegisterBg,record,true,domain nameservers,"",created_on updated_on expires_on registrar,2026-12-23
+bg,zq7xabsent.bg,whois.register.bg,WhoisRegisterBg,absence,,"","","",2026-12-23
+bh,google.bh,whois.bhregistry.bh,WhoisBhregistryBh,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bh,google.com.bh,whois.bhregistry.bh,,no_reply,true,,,,2026-12-23
+bh,zq7xabsent.bh,whois.bhregistry.bh,WhoisBhregistryBh,absence,false,"","","",2026-12-23
+bharti,nic.bharti,whois.nic.bharti,WhoisNicBharti,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bharti,zq7xabsent.bharti,whois.nic.bharti,WhoisNicBharti,absence,false,"","","",2026-12-23
+bi,google.bi,whois1.nic.bi,Whois1NicBi,record,,domain,"","",2026-12-23
+bi,zq7xabsent.bi,whois1.nic.bi,Whois1NicBi,absence,,"","","",2026-12-23
+bible,nic.bible,whois.nic.bible,WhoisNicBible,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bible,zq7xabsent.bible,whois.nic.bible,WhoisNicBible,absence,false,"","","",2026-12-23
+bid,nic.bid,whois.nic.bid,WhoisNicBid,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bid,zq7xabsent.bid,whois.nic.bid,WhoisNicBid,absence,false,"","","",2026-12-23
+biz,google.biz,whois.nic.biz,WhoisNicBiz,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+biz,zq7xabsent.biz,whois.nic.biz,WhoisNicBiz,absence,false,"","","",2026-12-23
+bj,google.bj,whois.nic.bj,WhoisNicBj,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bj,zq7xabsent.bj,whois.nic.bj,WhoisNicBj,absence,,"","","",2026-12-23
+blackfriday,nic.blackfriday,whois.nic.blackfriday,WhoisNicBlackfriday,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+blackfriday,zq7xabsent.blackfriday,whois.nic.blackfriday,WhoisNicBlackfriday,absence,false,"","","",2026-12-23
+blockbuster,nic.blockbuster,whois.nic.blockbuster,WhoisNicBlockbuster,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+blockbuster,zq7xabsent.blockbuster,whois.nic.blockbuster,WhoisNicBlockbuster,absence,false,"","","",2026-12-23
+blog,nic.blog,whois.nic.blog,WhoisNicBlog,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+blog,zq7xabsent.blog,whois.nic.blog,WhoisNicBlog,absence,false,"","","",2026-12-23
+bloomberg,nic.bloomberg,whois.nic.bloomberg,WhoisNicBloomberg,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bloomberg,zq7xabsent.bloomberg,whois.nic.bloomberg,WhoisNicBloomberg,absence,false,"","","",2026-12-23
+bm,google.bm,whois.nic.bm,WhoisNicBm,undecided,false,"","","",2026-12-23
+bm,zq7xabsent.bm,whois.nic.bm,WhoisNicBm,undecided,false,"","","",2026-12-23
+bms,nic.bms,whois.nic.bms,WhoisNicBms,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bms,zq7xabsent.bms,whois.nic.bms,WhoisNicBms,absence,false,"","","",2026-12-23
+bmw,nic.bmw,whois.nic.bmw,WhoisNicBmw,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bmw,zq7xabsent.bmw,whois.nic.bmw,WhoisNicBmw,absence,false,"","","",2026-12-23
+bn,google.com.bn,whois.bnnic.bn,WhoisBnnicBn,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bn,zq7xabsent.com.bn,whois.bnnic.bn,WhoisBnnicBn,absence,,"","","",2026-12-23
+bnpparibas,nic.bnpparibas,whois.nic.bnpparibas,WhoisNicBnpparibas,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bnpparibas,zq7xabsent.bnpparibas,whois.nic.bnpparibas,WhoisNicBnpparibas,absence,false,"","","",2026-12-23
+bo,google.com.bo,whois.nic.bo,WhoisNicBo,record,true,domain created_on expires_on,"",updated_on nameservers registrar,2026-12-23
+boats,nic.boats,whois.nic.boats,WhoisNicBoats,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+boats,zq7xabsent.boats,whois.nic.boats,WhoisNicBoats,absence,false,"","","",2026-12-23
+boehringer,nic.boehringer,whois.nic.boehringer,WhoisNicBoehringer,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+boehringer,zq7xabsent.boehringer,whois.nic.boehringer,WhoisNicBoehringer,absence,false,"","","",2026-12-23
+bofa,nic.bofa,whois.nic.bofa,WhoisNicBofa,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bofa,zq7xabsent.bofa,whois.nic.bofa,WhoisNicBofa,absence,false,"","","",2026-12-23
+bond,nic.bond,whois.nic.bond,WhoisNicBond,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bond,zq7xabsent.bond,whois.nic.bond,WhoisNicBond,absence,false,"","","",2026-12-23
+bosch,nic.bosch,whois.nic.bosch,WhoisNicBosch,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bosch,zq7xabsent.bosch,whois.nic.bosch,WhoisNicBosch,absence,false,"","","",2026-12-23
+bostik,nic.bostik,whois.nic.bostik,WhoisNicBostik,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bostik,zq7xabsent.bostik,whois.nic.bostik,WhoisNicBostik,absence,false,"","","",2026-12-23
+boston,nic.boston,whois.nic.boston,WhoisNicBoston,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+boston,zq7xabsent.boston,whois.nic.boston,WhoisNicBoston,absence,false,"","","",2026-12-23
+box,nic.box,whois.nic.box,WhoisNicBox,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+box,zq7xabsent.box,whois.nic.box,WhoisNicBox,absence,false,"","","",2026-12-23
+br,google.br,whois.registro.br,,no_reply,false,,,,2026-12-23
+br,nic.br,whois.registro.br,WhoisRegistroBr,record,true,domain created_on updated_on nameservers,"",expires_on registrar,2026-12-23
+br,zq7xabsent.br,whois.registro.br,WhoisRegistroBr,absence,false,"","","",2026-12-23
+bradesco,nic.bradesco,whois.nic.bradesco,WhoisNicBradesco,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bradesco,zq7xabsent.bradesco,whois.nic.bradesco,WhoisNicBradesco,absence,false,"","","",2026-12-23
+build,nic.build,whois.nic.build,WhoisNicBuild,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+build,zq7xabsent.build,whois.nic.build,WhoisNicBuild,absence,false,"","","",2026-12-23
+buzz,nic.buzz,whois.nic.buzz,WhoisNicBuzz,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+buzz,zq7xabsent.buzz,whois.nic.buzz,WhoisNicBuzz,absence,false,"","","",2026-12-23
+bw,google.co.bw,whois.nic.net.bw,WhoisNicNetBw,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bw,zq7xabsent.co.bw,whois.nic.net.bw,WhoisNicNetBw,absence,,"","","",2026-12-23
+by,google.by,whois.cctld.by,WhoisCctldBy,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+by,zq7xabsent.by,whois.cctld.by,WhoisCctldBy,absence,,"","","",2026-12-23
+bzh,google.bzh,whois.nic.bzh,WhoisNicBzh,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bzh,nic.bzh,whois.nic.bzh,WhoisNicBzh,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bzh,zq7xabsent.bzh,whois.nic.bzh,WhoisNicBzh,absence,false,"","","",2026-12-23
+ca,google.ca,whois.cira.ca,WhoisCiraCa,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ca,zq7xabsent.ca,whois.cira.ca,WhoisCiraCa,absence,false,"","","",2026-12-23
+cam,nic.cam,whois.nic.cam,WhoisNicCam,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+cam,zq7xabsent.cam,whois.nic.cam,WhoisNicCam,absence,false,"","","",2026-12-23
+capetown,nic.capetown,whois.nic.capetown,WhoisNicCapetown,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+capetown,zq7xabsent.capetown,whois.nic.capetown,WhoisNicCapetown,absence,false,"","","",2026-12-23
+capitalone,nic.capitalone,whois.nic.capitalone,WhoisNicCapitalone,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+capitalone,zq7xabsent.capitalone,whois.nic.capitalone,WhoisNicCapitalone,absence,false,"","","",2026-12-23
+car,nic.car,whois.nic.car,WhoisNicCar,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+car,zq7xabsent.car,whois.nic.car,WhoisNicCar,absence,false,"","","",2026-12-23
+cars,nic.cars,whois.nic.cars,WhoisNicCars,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+cars,zq7xabsent.cars,whois.nic.cars,WhoisNicCars,absence,false,"","","",2026-12-23
+casa,nic.casa,whois.nic.casa,WhoisNicCasa,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+casa,zq7xabsent.casa,whois.nic.casa,WhoisNicCasa,absence,false,"","","",2026-12-23
+case,nic.case,whois.nic.case,WhoisNicCase,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+case,zq7xabsent.case,whois.nic.case,WhoisNicCase,absence,false,"","","",2026-12-23
+cat,nic.cat,whois.nic.cat,WhoisNicCat,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+cat,zq7xabsent.cat,whois.nic.cat,WhoisNicCat,absence,false,"","","",2026-12-23
+catholic,nic.catholic,whois.nic.catholic,WhoisNicCatholic,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+catholic,zq7xabsent.catholic,whois.nic.catholic,WhoisNicCatholic,absence,false,"","","",2026-12-23
+cba,nic.cba,whois.nic.cba,WhoisNicCba,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+cba,zq7xabsent.cba,whois.nic.cba,WhoisNicCba,absence,false,"","","",2026-12-23
+cc,google.cc,ccwhois.verisign-grs.com,CcwhoisVerisignGrsCom,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+cc,zq7xabsent.cc,ccwhois.verisign-grs.com,CcwhoisVerisignGrsCom,absence,,"","","",2026-12-23
+ceo,nic.ceo,whois.nic.ceo,WhoisNicCeo,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ceo,zq7xabsent.ceo,whois.nic.ceo,WhoisNicCeo,absence,false,"","","",2026-12-23
+cern,nic.cern,whois.nic.cern,WhoisNicCern,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+cern,zq7xabsent.cern,whois.nic.cern,WhoisNicCern,absence,false,"","","",2026-12-23
+cf,google.cf,whois.dot.cf,,no_reply,true,,,,2026-12-23
+cfa,nic.cfa,whois.nic.cfa,WhoisNicCfa,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+cfa,zq7xabsent.cfa,whois.nic.cfa,WhoisNicCfa,absence,false,"","","",2026-12-23
+cfd,nic.cfd,whois.nic.cfd,WhoisNicCfd,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+cfd,zq7xabsent.cfd,whois.nic.cfd,WhoisNicCfd,absence,false,"","","",2026-12-23
+ch,google.ch,whois.nic.ch,WhoisNicCh,refused,true,"","","",2026-12-23
+chanel,nic.chanel,whois.nic.chanel,WhoisNicChanel,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+chanel,zq7xabsent.chanel,whois.nic.chanel,WhoisNicChanel,absence,false,"","","",2026-12-23
+charity,nic.charity,whois.nic.charity,WhoisNicCharity,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+charity,zq7xabsent.charity,whois.nic.charity,WhoisNicCharity,absence,false,"","","",2026-12-23
+chintai,nic.chintai,whois.nic.chintai,WhoisNicChintai,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+chintai,zq7xabsent.chintai,whois.nic.chintai,WhoisNicChintai,absence,false,"","","",2026-12-23
+christmas,nic.christmas,whois.nic.christmas,WhoisNicChristmas,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+christmas,zq7xabsent.christmas,whois.nic.christmas,WhoisNicChristmas,absence,false,"","","",2026-12-23
+ci,google.ci,whois.nic.ci,WhoisNicCi,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ci,zq7xabsent.ci,whois.nic.ci,WhoisNicCi,absence,,"","","",2026-12-23
+cipriani,nic.cipriani,whois.nic.cipriani,WhoisNicCipriani,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+cipriani,zq7xabsent.cipriani,whois.nic.cipriani,WhoisNicCipriani,absence,false,"","","",2026-12-23
+citadel,nic.citadel,whois.nic.citadel,WhoisNicCitadel,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+citadel,zq7xabsent.citadel,whois.nic.citadel,WhoisNicCitadel,absence,false,"","","",2026-12-23
+cl,google.cl,whois.nic.cl,WhoisNicCl,record,true,domain nameservers,domain,updated_on,2026-12-23
+cl,zq7xabsent.cl,whois.nic.cl,WhoisNicCl,absence,,"","","",2026-12-23
+click,nic.click,whois.registry.click,WhoisRegistryClick,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+click,zq7xabsent.click,whois.registry.click,WhoisRegistryClick,absence,false,"","","",2026-12-23
+clinique,nic.clinique,whois.nic.clinique,WhoisNicClinique,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+clinique,zq7xabsent.clinique,whois.nic.clinique,WhoisNicClinique,absence,false,"","","",2026-12-23
+cloud,nic.cloud,whois.nic.cloud,WhoisNicCloud,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+cloud,zq7xabsent.cloud,whois.nic.cloud,WhoisNicCloud,absence,false,"","","",2026-12-23
+club,google.club,whois.nic.club,WhoisNicClub,record,true,domain created_on updated_on expires_on registrar,"",nameservers,2026-12-23
+club,nic.club,whois.nic.club,,no_reply,true,,,,2026-12-23
+club,zq7xabsent.club,whois.nic.club,WhoisNicClub,absence,false,"","","",2026-12-23
+clubmed,nic.clubmed,whois.nic.clubmed,WhoisNicClubmed,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+clubmed,zq7xabsent.clubmed,whois.nic.clubmed,WhoisNicClubmed,absence,false,"","","",2026-12-23
+cm,google.cm,whois.nic.cm,WhoisNicCm,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+cm,zq7xabsent.cm,whois.nic.cm,WhoisNicCm,absence,false,"","","",2026-12-23
+cn,google.cn,whois.cnnic.cn,WhoisCnnicCn,record,true,domain created_on expires_on nameservers registrar,"",updated_on,2026-12-23
+cn,zq7xabsent.cn,whois.cnnic.cn,WhoisCnnicCn,absence,,"","","",2026-12-23
+co,google.co,whois.registry.co,WhoisRegistryCo,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+co,zq7xabsent.co,whois.registry.co,WhoisRegistryCo,absence,,"","","",2026-12-23
+college,nic.college,whois.nic.college,WhoisNicCollege,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+college,zq7xabsent.college,whois.nic.college,WhoisNicCollege,absence,false,"","","",2026-12-23
+cologne,nic.cologne,whois.ryce-rsp.com,WhoisRyceRspCom,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+cologne,zq7xabsent.cologne,whois.ryce-rsp.com,WhoisRyceRspCom,absence,false,"","","",2026-12-23
+com,google.com,whois.verisign-grs.com,WhoisVerisignGrsCom,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+com,nic.com,whois.verisign-grs.com,WhoisVerisignGrsCom,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+com,zq7xabsent.com,whois.verisign-grs.com,WhoisVerisignGrsCom,absence,,"","","",2026-12-23
+commbank,nic.commbank,whois.nic.commbank,WhoisNicCommbank,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+commbank,zq7xabsent.commbank,whois.nic.commbank,WhoisNicCommbank,absence,false,"","","",2026-12-23
+compare,nic.compare,whois.nic.compare,WhoisNicCompare,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+compare,zq7xabsent.compare,whois.nic.compare,WhoisNicCompare,absence,false,"","","",2026-12-23
+comsec,nic.comsec,whois.nic.comsec,WhoisNicComsec,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+comsec,zq7xabsent.comsec,whois.nic.comsec,WhoisNicComsec,absence,,"","","",2026-12-23
+cooking,nic.cooking,whois.nic.cooking,WhoisNicCooking,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+cooking,zq7xabsent.cooking,whois.nic.cooking,WhoisNicCooking,absence,false,"","","",2026-12-23
+coop,nic.coop,whois.nic.coop,WhoisNicCoop,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+coop,zq7xabsent.coop,whois.nic.coop,WhoisNicCoop,absence,false,"","","",2026-12-23
+corsica,google.corsica,whois.nic.corsica,WhoisNicCorsica,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+corsica,nic.corsica,whois.nic.corsica,,no_reply,true,,,,2026-12-23
+corsica,zq7xabsent.corsica,whois.nic.corsica,WhoisNicCorsica,absence,false,"","","",2026-12-23
+country,nic.country,whois.registry.click,WhoisRegistryClick,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+country,zq7xabsent.country,whois.registry.click,WhoisRegistryClick,absence,false,"","","",2026-12-23
+coupon,nic.coupon,whois.nic.coupon,WhoisNicCoupon,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+coupon,zq7xabsent.coupon,whois.nic.coupon,WhoisNicCoupon,absence,false,"","","",2026-12-23
+courses,nic.courses,whois.nic.courses,WhoisNicCourses,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+courses,zq7xabsent.courses,whois.nic.courses,WhoisNicCourses,absence,false,"","","",2026-12-23
+cpa,nic.cpa,whois.nic.cpa,WhoisNicCpa,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+cpa,zq7xabsent.cpa,whois.nic.cpa,WhoisNicCpa,absence,false,"","","",2026-12-23
+cr,google.co.cr,whois.nic.cr,WhoisNicCr,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+cr,zq7xabsent.co.cr,whois.nic.cr,WhoisNicCr,absence,,"","","",2026-12-23
+creditunion,nic.creditunion,whois.nic.creditunion,WhoisNicCreditunion,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+creditunion,zq7xabsent.creditunion,whois.nic.creditunion,WhoisNicCreditunion,absence,false,"","","",2026-12-23
+cricket,nic.cricket,whois.nic.cricket,WhoisNicCricket,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+cricket,zq7xabsent.cricket,whois.nic.cricket,WhoisNicCricket,absence,false,"","","",2026-12-23
+crown,nic.crown,whois.nic.crown,WhoisNicCrown,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+crown,zq7xabsent.crown,whois.nic.crown,WhoisNicCrown,absence,false,"","","",2026-12-23
+crs,nic.crs,whois.nic.crs,WhoisNicCrs,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+crs,zq7xabsent.crs,whois.nic.crs,WhoisNicCrs,absence,false,"","","",2026-12-23
+cruise,nic.cruise,whois.nic.cruise,WhoisNicCruise,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+cruise,zq7xabsent.cruise,whois.nic.cruise,WhoisNicCruise,absence,false,"","","",2026-12-23
+cuisinella,nic.cuisinella,whois.nic.cuisinella,WhoisNicCuisinella,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+cuisinella,zq7xabsent.cuisinella,whois.nic.cuisinella,WhoisNicCuisinella,absence,false,"","","",2026-12-23
+cv,google.cv,whois.nic.cv,WhoisNicCv,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+cv,zq7xabsent.cv,whois.nic.cv,WhoisNicCv,absence,false,"","","",2026-12-23
+cx,google.cx,whois.nic.cx,,no_reply,true,,,,2026-12-23
+cyou,nic.cyou,whois.nic.cyou,WhoisNicCyou,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+cyou,zq7xabsent.cyou,whois.nic.cyou,WhoisNicCyou,absence,false,"","","",2026-12-23
+cz,google.cz,whois.nic.cz,WhoisNicCz,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+cz,zq7xabsent.cz,whois.nic.cz,WhoisNicCz,absence,false,"","","",2026-12-23
+data,nic.data,whois.nic.data,WhoisNicData,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+data,zq7xabsent.data,whois.nic.data,WhoisNicData,absence,false,"","","",2026-12-23
+date,nic.date,whois.nic.date,WhoisNicDate,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+date,zq7xabsent.date,whois.nic.date,WhoisNicDate,absence,false,"","","",2026-12-23
+dds,nic.dds,whois.nic.dds,WhoisNicDds,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+dds,zq7xabsent.dds,whois.nic.dds,WhoisNicDds,absence,false,"","","",2026-12-23
+de,google.de,whois.denic.de,WhoisDenicDe,record,true,domain updated_on nameservers,"",created_on expires_on registrar,2026-12-23
+de,zq7xabsent.de,whois.denic.de,WhoisDenicDe,absence,,"","","",2026-12-23
+dealer,nic.dealer,whois.nic.dealer,WhoisNicDealer,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+dealer,zq7xabsent.dealer,whois.nic.dealer,WhoisNicDealer,absence,false,"","","",2026-12-23
+deloitte,nic.deloitte,whois.nic.deloitte,WhoisNicDeloitte,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+deloitte,zq7xabsent.deloitte,whois.nic.deloitte,WhoisNicDeloitte,absence,false,"","","",2026-12-23
+delta,nic.delta,whois.nic.delta,WhoisNicDelta,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+delta,zq7xabsent.delta,whois.nic.delta,WhoisNicDelta,absence,false,"","","",2026-12-23
+design,nic.design,whois.nic.design,WhoisNicDesign,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+diet,nic.diet,whois.nic.diet,WhoisNicDiet,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+diet,zq7xabsent.diet,whois.nic.diet,WhoisNicDiet,absence,false,"","","",2026-12-23
+discover,nic.discover,whois.nic.discover,WhoisNicDiscover,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+discover,zq7xabsent.discover,whois.nic.discover,WhoisNicDiscover,absence,false,"","","",2026-12-23
+dish,nic.dish,whois.nic.dish,WhoisNicDish,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+dish,zq7xabsent.dish,whois.nic.dish,WhoisNicDish,absence,false,"","","",2026-12-23
+diy,nic.diy,whois.registry.click,WhoisRegistryClick,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+diy,zq7xabsent.diy,whois.registry.click,WhoisRegistryClick,absence,false,"","","",2026-12-23
+dk,google.dk,whois.punktum.dk,WhoisPunktumDk,record,true,domain created_on expires_on nameservers registrar,"",updated_on,2026-12-23
+dk,zq7xabsent.dk,whois.punktum.dk,WhoisPunktumDk,absence,,"","","",2026-12-23
+dm,google.dm,whois.dmdomains.dm,WhoisDmdomainsDm,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+dm,zq7xabsent.dm,whois.dmdomains.dm,WhoisDmdomainsDm,reserved,,"","","",2026-12-23
+do,google.com.do,whois.nic.do,WhoisNicDo,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+do,zq7xabsent.com.do,whois.nic.do,WhoisNicDo,absence,,"","","",2026-12-23
+dot,nic.dot,whois.nic.dot,WhoisNicDot,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+dot,zq7xabsent.dot,whois.nic.dot,WhoisNicDot,absence,false,"","","",2026-12-23
+download,nic.download,whois.nic.download,WhoisNicDownload,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+dtv,nic.dtv,whois.nic.dtv,WhoisNicDtv,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+dtv,zq7xabsent.dtv,whois.nic.dtv,WhoisNicDtv,absence,false,"","","",2026-12-23
+dubai,nic.dubai,whois.nic.dubai,WhoisNicDubai,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+dubai,zq7xabsent.dubai,whois.nic.dubai,WhoisNicDubai,absence,false,"","","",2026-12-23
+durban,nic.durban,whois.nic.durban,WhoisNicDurban,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+durban,zq7xabsent.durban,whois.nic.durban,WhoisNicDurban,absence,false,"","","",2026-12-23
+dvag,nic.dvag,whois.nic.dvag,WhoisNicDvag,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+dvag,zq7xabsent.dvag,whois.nic.dvag,WhoisNicDvag,absence,false,"","","",2026-12-23
+dvr,nic.dvr,whois.nic.dvr,WhoisNicDvr,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+dvr,zq7xabsent.dvr,whois.nic.dvr,WhoisNicDvr,absence,false,"","","",2026-12-23
+dz,google.dz,whois.nic.dz,WhoisNicDz,record,true,domain created_on registrar,"",updated_on expires_on nameservers,2026-12-23
+dz,zq7xabsent.dz,whois.nic.dz,WhoisNicDz,absence,,"","","",2026-12-23
+earth,nic.earth,whois.nic.earth,,no_reply,true,,,,2026-12-23
+ec,google.ec,whois.nic.ec,WhoisNicEc,record,true,domain created_on updated_on expires_on nameservers registrar,nameservers,"",2026-12-23
+ec,zq7xabsent.ec,whois.nic.ec,WhoisNicEc,absence,false,"","","",2026-12-23
+eco,nic.eco,whois.nic.eco,WhoisNicEco,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+eco,zq7xabsent.eco,whois.nic.eco,WhoisNicEco,absence,false,"","","",2026-12-23
+edeka,nic.edeka,whois.nic.edeka,WhoisNicEdeka,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+edeka,zq7xabsent.edeka,whois.nic.edeka,WhoisNicEdeka,absence,false,"","","",2026-12-23
+edu,mit.edu,whois.educause.edu,WhoisEducauseEdu,record,true,domain created_on updated_on expires_on nameservers,"",registrar,2026-12-23
+edu,zq7xabsent.edu,whois.educause.edu,WhoisEducauseEdu,absence,,"","","",2026-12-23
+ee,google.ee,whois.tld.ee,,no_reply,true,,,,2026-12-23
+ee,nic.ee,whois.tld.ee,WhoisTldEe,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ee,zq7xabsent.ee,whois.tld.ee,WhoisTldEe,absence,,"","","",2026-12-23
+emerck,nic.emerck,whois.nic.emerck,WhoisNicEmerck,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+emerck,zq7xabsent.emerck,whois.nic.emerck,WhoisNicEmerck,absence,false,"","","",2026-12-23
+ericsson,nic.ericsson,whois.nic.ericsson,WhoisNicEricsson,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ericsson,zq7xabsent.ericsson,whois.nic.ericsson,WhoisNicEricsson,absence,false,"","","",2026-12-23
+erni,nic.erni,whois.nic.erni,WhoisNicErni,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+erni,zq7xabsent.erni,whois.nic.erni,WhoisNicErni,absence,false,"","","",2026-12-23
+es,amazon.es,whois.nic.es,,no_reply,true,,,,2026-12-23
+es,google.es,whois.nic.es,,no_reply,true,,,,2026-12-23
+eu,google.eu,whois.eu,WhoisEu,record,true,domain nameservers registrar,"",created_on updated_on expires_on,2026-12-23
+eu,zq7xabsent.eu,whois.eu,WhoisEu,absence,,"","","",2026-12-23
+eurovision,nic.eurovision,whois.nic.eurovision,WhoisNicEurovision,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+eurovision,zq7xabsent.eurovision,whois.nic.eurovision,WhoisNicEurovision,absence,false,"","","",2026-12-23
+eus,nic.eus,whois.nic.eus,WhoisNicEus,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+eus,zq7xabsent.eus,whois.nic.eus,WhoisNicEus,absence,false,"","","",2026-12-23
+extraspace,nic.extraspace,whois.nic.extraspace,WhoisNicExtraspace,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+extraspace,zq7xabsent.extraspace,whois.nic.extraspace,WhoisNicExtraspace,absence,false,"","","",2026-12-23
+fage,nic.fage,whois.nic.fage,WhoisNicFage,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+fage,zq7xabsent.fage,whois.nic.fage,WhoisNicFage,absence,false,"","","",2026-12-23
+faith,nic.faith,whois.nic.faith,WhoisNicFaith,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+fans,nic.fans,whois.nic.fans,WhoisNicFans,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+fans,zq7xabsent.fans,whois.nic.fans,WhoisNicFans,absence,false,"","","",2026-12-23
+fashion,nic.fashion,whois.nic.fashion,WhoisNicFashion,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+fedex,nic.fedex,whois.nic.fedex,WhoisNicFedex,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+fedex,zq7xabsent.fedex,whois.nic.fedex,WhoisNicFedex,absence,false,"","","",2026-12-23
+feedback,nic.feedback,whois.registry.click,WhoisRegistryClick,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+feedback,zq7xabsent.feedback,whois.registry.click,WhoisRegistryClick,absence,false,"","","",2026-12-23
+ferrari,nic.ferrari,whois.nic.ferrari,WhoisNicFerrari,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ferrari,zq7xabsent.ferrari,whois.nic.ferrari,WhoisNicFerrari,absence,false,"","","",2026-12-23
+fi,google.fi,whois.fi,WhoisFi,record,true,domain created_on updated_on expires_on nameservers,"",registrar,2026-12-23
+fi,zq7xabsent.fi,whois.fi,WhoisFi,absence,false,"","","",2026-12-23
+fidelity,nic.fidelity,whois.nic.fidelity,WhoisNicFidelity,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+fidelity,zq7xabsent.fidelity,whois.nic.fidelity,WhoisNicFidelity,absence,false,"","","",2026-12-23
+fido,nic.fido,whois.nic.fido,WhoisNicFido,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+fido,zq7xabsent.fido,whois.nic.fido,WhoisNicFido,absence,false,"","","",2026-12-23
+film,nic.film,whois.nic.film,WhoisNicFilm,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+firmdale,nic.firmdale,whois.nic.firmdale,WhoisNicFirmdale,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+firmdale,zq7xabsent.firmdale,whois.nic.firmdale,WhoisNicFirmdale,absence,false,"","","",2026-12-23
+fishing,nic.fishing,whois.nic.fishing,WhoisNicFishing,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+fit,nic.fit,whois.nic.fit,WhoisNicFit,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+fj,google.fj,www.whois.fj,,no_reply,false,,,,2026-12-23
+fj,zq7xabsent.fj,www.whois.fj,,no_reply,false,,,,2026-12-23
+flowers,nic.flowers,whois.nic.flowers,WhoisNicFlowers,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+flowers,zq7xabsent.flowers,whois.nic.flowers,WhoisNicFlowers,absence,false,"","","",2026-12-23
+fm,google.fm,whois.nic.fm,WhoisNicFm,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+fm,zq7xabsent.fm,whois.nic.fm,WhoisNicFm,absence,false,"","","",2026-12-23
+fo,google.fo,whois.nic.fo,WhoisNicFo,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+fo,zq7xabsent.fo,whois.nic.fo,WhoisNicFo,absence,false,"","","",2026-12-23
+food,nic.food,whois.registry.click,WhoisRegistryClick,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+food,zq7xabsent.food,whois.registry.click,WhoisRegistryClick,absence,false,"","","",2026-12-23
+forum,nic.forum,whois.registry.click,WhoisRegistryClick,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+forum,zq7xabsent.forum,whois.registry.click,WhoisRegistryClick,absence,false,"","","",2026-12-23
+foundation,nic.foundation,whois.nic.foundation,WhoisNicFoundation,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+foundation,zq7xabsent.foundation,whois.nic.foundation,WhoisNicFoundation,absence,false,"","","",2026-12-23
+fox,nic.fox,whois.nic.fox,WhoisNicFox,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+fr,google.fr,whois.nic.fr,WhoisNicFr,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+fr,zq7xabsent.fr,whois.nic.fr,WhoisNicFr,absence,false,"","","",2026-12-23
+fresenius,nic.fresenius,whois.nic.fresenius,WhoisNicFresenius,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+fresenius,zq7xabsent.fresenius,whois.nic.fresenius,WhoisNicFresenius,absence,false,"","","",2026-12-23
+frl,nic.frl,whois.nic.frl,WhoisNicFrl,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+frl,zq7xabsent.frl,whois.nic.frl,WhoisNicFrl,absence,false,"","","",2026-12-23
+frogans,nic.frogans,whois.nic.frogans,WhoisNicFrogans,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+frogans,zq7xabsent.frogans,whois.nic.frogans,WhoisNicFrogans,absence,false,"","","",2026-12-23
+fun,nic.fun,whois.nic.fun,WhoisNicFun,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+fun,zq7xabsent.fun,whois.nic.fun,WhoisNicFun,absence,false,"","","",2026-12-23
+gal,nic.gal,whois.nic.gal,WhoisNicGal,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+gal,zq7xabsent.gal,whois.nic.gal,WhoisNicGal,absence,false,"","","",2026-12-23
+gallo,nic.gallo,whois.nic.gallo,WhoisNicGallo,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+gallo,zq7xabsent.gallo,whois.nic.gallo,WhoisNicGallo,absence,false,"","","",2026-12-23
+gallup,nic.gallup,whois.nic.gallup,WhoisNicGallup,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+gallup,zq7xabsent.gallup,whois.nic.gallup,WhoisNicGallup,absence,false,"","","",2026-12-23
+game,nic.game,whois.nic.game,WhoisNicGame,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+game,zq7xabsent.game,whois.nic.game,WhoisNicGame,absence,false,"","","",2026-12-23
+garden,nic.garden,whois.nic.garden,WhoisNicGarden,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+garden,zq7xabsent.garden,whois.nic.garden,,no_reply,false,,,,2026-12-23
+gay,google.gay,whois.nic.gay,,no_reply,true,,,,2026-12-23
+gay,nic.gay,whois.nic.gay,,no_reply,true,,,,2026-12-23
+gay,zq7xabsent.gay,whois.nic.gay,,no_reply,false,,,,2026-12-23
+gd,google.gd,whois.nic.gd,WhoisNicGd,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+gd,zq7xabsent.gd,whois.nic.gd,WhoisNicGd,absence,false,"","","",2026-12-23
+gdn,nic.gdn,whois.nic.gdn,,no_reply,true,,,,2026-12-23
+gdn,zq7xabsent.gdn,whois.nic.gdn,,no_reply,false,,,,2026-12-23
+ge,google.ge,whois.nic.ge,,no_reply,true,,,,2026-12-23
+ge,zq7xabsent.ge,whois.nic.ge,WhoisNicGe,absence,,"","","",2026-12-23
+gea,nic.gea,whois.nic.gea,WhoisNicGea,refused,true,"","","",2026-12-23
+gent,nic.gent,whois.nic.gent,WhoisNicGent,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+gent,zq7xabsent.gent,whois.nic.gent,WhoisNicGent,absence,false,"","","",2026-12-23
+genting,nic.genting,whois.nic.genting,WhoisNicGenting,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+genting,zq7xabsent.genting,whois.nic.genting,WhoisNicGenting,absence,false,"","","",2026-12-23
+george,nic.george,whois.nic.george,WhoisNicGeorge,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+gf,google.gf,whois.nic.gf,WhoisNicGf,record,true,domain created_on expires_on nameservers registrar,created_on expires_on registrar,"",2026-12-23
+gf,zq7xabsent.gf,whois.nic.gf,WhoisNicGf,absence,false,"","","",2026-12-23
+gg,google.gg,whois.gg,WhoisGg,record,true,domain created_on nameservers registrar,"",updated_on expires_on,2026-12-23
+gg,zq7xabsent.gg,whois.gg,WhoisGg,absence,,"","","",2026-12-23
+gh,google.com.gh,whois.nic.gh,WhoisNicGh,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+gh,zq7xabsent.com.gh,whois.nic.gh,WhoisNicGh,absence,,"","","",2026-12-23
+gi,google.com.gi,whois.identitydigital.services,WhoisIdentitydigitalServices,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+gi,google.gi,whois.identitydigital.services,WhoisIdentitydigitalServices,reserved,true,"","","",2026-12-23
+gi,zq7xabsent.gi,whois.identitydigital.services,WhoisIdentitydigitalServices,absence,false,"","","",2026-12-23
+gift,nic.gift,whois.registry.gift,WhoisRegistryGift,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+gift,zq7xabsent.gift,whois.registry.gift,WhoisRegistryGift,absence,false,"","","",2026-12-23
+gives,nic.gives,whois.nic.gives,WhoisNicGives,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+gives,zq7xabsent.gives,whois.nic.gives,WhoisNicGives,absence,false,"","","",2026-12-23
+giving,nic.giving,whois.nic.giving,WhoisNicGiving,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+giving,zq7xabsent.giving,whois.nic.giving,WhoisNicGiving,absence,false,"","","",2026-12-23
+gl,google.gl,whois.nic.gl,WhoisNicGl,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+gl,zq7xabsent.gl,whois.nic.gl,WhoisNicGl,absence,,"","","",2026-12-23
+gmx,nic.gmx,whois.nic.gmx,WhoisNicGmx,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+gmx,zq7xabsent.gmx,whois.nic.gmx,WhoisNicGmx,absence,false,"","","",2026-12-23
+gn,google.gn,whois.ande.gov.gn,WhoisAndeGovGn,undecided,,"","","",2026-12-23
+gn,zq7xabsent.gn,whois.ande.gov.gn,WhoisAndeGovGn,undecided,,"","","",2026-12-23
+godaddy,nic.godaddy,whois.nic.godaddy,WhoisNicGodaddy,refused,true,"","","",2026-12-23
+goodyear,nic.goodyear,whois.nic.goodyear,WhoisNicGoodyear,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+goodyear,zq7xabsent.goodyear,whois.nic.goodyear,WhoisNicGoodyear,absence,false,"","","",2026-12-23
+gop,nic.gop,whois.nic.gop,,no_reply,true,,,,2026-12-23
+gop,zq7xabsent.gop,whois.nic.gop,,no_reply,false,,,,2026-12-23
+gov,gsa.gov,whois.nic.gov,WhoisNicGov,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+gov,zq7xabsent.gov,whois.nic.gov,WhoisNicGov,absence,false,"","","",2026-12-23
+gp,google.gp,whois.nic.gp,,no_reply,true,,,,2026-12-23
+gp,zq7xabsent.gp,whois.nic.gp,,no_reply,,,,,2026-12-23
+gq,google.gq,whois.dominio.gq,WhoisDominioGq,refused,,"","","",2026-12-23
+grocery,nic.grocery,whois.nic.grocery,,no_reply,true,,,,2026-12-23
+gs,google.gs,whois.nic.gs,,no_reply,true,,,,2026-12-23
+guitars,nic.guitars,whois.nic.guitars,WhoisNicGuitars,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+guitars,zq7xabsent.guitars,whois.nic.guitars,WhoisNicGuitars,absence,false,"","","",2026-12-23
+gy,google.gy,whois.registry.gy,,no_reply,true,,,,2026-12-23
+hair,google.hair,whois.nic.hair,WhoisNicHair,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+hair,nic.hair,whois.nic.hair,,no_reply,true,,,,2026-12-23
+hair,zq7xabsent.hair,whois.nic.hair,WhoisNicHair,absence,false,"","","",2026-12-23
+hamburg,nic.hamburg,whois.nic.hamburg,WhoisNicHamburg,record,true,domain created_on updated_on expires_on nameservers,"","",2026-12-23
+hamburg,zq7xabsent.hamburg,whois.nic.hamburg,WhoisNicHamburg,absence,false,"","","",2026-12-23
+hdfc,nic.hdfc,whois.nic.hdfc,WhoisNicHdfc,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+hdfc,zq7xabsent.hdfc,whois.nic.hdfc,WhoisNicHdfc,absence,false,"","","",2026-12-23
+hdfcbank,nic.hdfcbank,whois.nic.hdfcbank,WhoisNicHdfcbank,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+hdfcbank,zq7xabsent.hdfcbank,whois.nic.hdfcbank,WhoisNicHdfcbank,absence,false,"","","",2026-12-23
+help,nic.help,whois.nic.help,WhoisNicHelp,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+help,zq7xabsent.help,whois.nic.help,WhoisNicHelp,absence,false,"","","",2026-12-23
+hermes,nic.hermes,whois.nic.hermes,WhoisNicHermes,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+hermes,zq7xabsent.hermes,whois.nic.hermes,WhoisNicHermes,absence,false,"","","",2026-12-23
+hiphop,nic.hiphop,whois.nic.hiphop,WhoisNicHiphop,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+hiphop,zq7xabsent.hiphop,whois.nic.hiphop,WhoisNicHiphop,absence,false,"","","",2026-12-23
+hiv,nic.hiv,whois.registry.click,WhoisRegistryClick,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+hiv,zq7xabsent.hiv,whois.registry.click,WhoisRegistryClick,absence,false,"","","",2026-12-23
+hk,google.hk,whois.hkirc.hk,WhoisHkircHk,record,true,domain created_on expires_on nameservers registrar,"",updated_on,2026-12-23
+hk,zq7xabsent.hk,whois.hkirc.hk,WhoisHkircHk,absence,,"","","",2026-12-23
+hkt,nic.hkt,whois.nic.hkt,WhoisNicHkt,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+hkt,zq7xabsent.hkt,whois.nic.hkt,WhoisNicHkt,absence,false,"","","",2026-12-23
+hm,google.hm,whois.registry.hm,,no_reply,true,,,,2026-12-23
+hn,google.hn,whois.nic.hn,,no_reply,true,,,,2026-12-23
+hn,nic.hn,whois.nic.hn,,no_reply,true,,,,2026-12-23
+homedepot,nic.homedepot,whois.nic.homedepot,WhoisNicHomedepot,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+homedepot,zq7xabsent.homedepot,whois.nic.homedepot,WhoisNicHomedepot,absence,false,"","","",2026-12-23
+homes,nic.homes,whois.nic.homes,WhoisNicHomes,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+homes,zq7xabsent.homes,whois.nic.homes,WhoisNicHomes,absence,false,"","","",2026-12-23
+horse,nic.horse,whois.nic.horse,WhoisNicHorse,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+host,nic.host,whois.nic.host,WhoisNicHost,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+host,zq7xabsent.host,whois.nic.host,WhoisNicHost,absence,false,"","","",2026-12-23
+hosting,nic.hosting,whois.nic.hosting,WhoisNicHosting,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+hosting,zq7xabsent.hosting,whois.nic.hosting,WhoisNicHosting,absence,false,"","","",2026-12-23
+hotels,nic.hotels,whois.nic.hotels,,no_reply,true,,,,2026-12-23
+hr,google.hr,whois.dns.hr,WhoisDnsHr,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+hr,zq7xabsent.hr,whois.dns.hr,WhoisDnsHr,absence,,"","","",2026-12-23
+ht,google.ht,whois.nic.ht,,no_reply,true,,,,2026-12-23
+hu,google.hu,whois.nic.hu,WhoisNicHu,record,true,domain created_on,"",updated_on expires_on nameservers registrar,2026-12-23
+hu,zq7xabsent.hu,whois.nic.hu,WhoisNicHu,absence,,"","","",2026-12-23
+hughes,nic.hughes,whois.nic.hughes,WhoisNicHughes,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+hughes,zq7xabsent.hughes,whois.nic.hughes,WhoisNicHughes,absence,false,"","","",2026-12-23
+ibm,nic.ibm,whois.nic.ibm,WhoisNicIbm,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+icbc,nic.icbc,whois.nic.icbc,WhoisNicIcbc,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+icbc,zq7xabsent.icbc,whois.nic.icbc,WhoisNicIcbc,absence,false,"","","",2026-12-23
+ice,nic.ice,whois.nic.ice,WhoisNicIce,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ice,zq7xabsent.ice,whois.nic.ice,WhoisNicIce,absence,false,"","","",2026-12-23
+icu,nic.icu,whois.nic.icu,WhoisNicIcu,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+icu,zq7xabsent.icu,whois.nic.icu,WhoisNicIcu,absence,false,"","","",2026-12-23
+id,google.co.id,whois.id,WhoisId,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+id,zq7xabsent.co.id,whois.id,WhoisId,absence,false,"","","",2026-12-23
+ie,google.ie,whois.weare.ie,WhoisWeareIe,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ie,zq7xabsent.ie,whois.weare.ie,WhoisWeareIe,absence,,"","","",2026-12-23
+ifm,nic.ifm,whois.nic.ifm,WhoisNicIfm,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ifm,zq7xabsent.ifm,whois.nic.ifm,WhoisNicIfm,absence,false,"","","",2026-12-23
+ikano,nic.ikano,whois.nic.ikano,WhoisNicIkano,record,true,domain created_on updated_on expires_on nameservers,"","",2026-12-23
+ikano,zq7xabsent.ikano,whois.nic.ikano,WhoisNicIkano,absence,false,"","","",2026-12-23
+il,google.co.il,whois.isoc.org.il,WhoisIsocOrgIl,record,,domain,"","",2026-12-23
+il,zq7xabsent.co.il,whois.isoc.org.il,WhoisIsocOrgIl,absence,,"","","",2026-12-23
+im,google.im,whois.nic.im,WhoisNicIm,record,true,domain expires_on nameservers,"",created_on updated_on registrar,2026-12-23
+im,zq7xabsent.im,whois.nic.im,WhoisNicIm,absence,,"","","",2026-12-23
+imamat,nic.imamat,whois.nic.imamat,WhoisNicImamat,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+imamat,zq7xabsent.imamat,whois.nic.imamat,WhoisNicImamat,absence,false,"","","",2026-12-23
+in,google.in,whois.nixiregistry.in,WhoisNixiregistryIn,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+in,zq7xabsent.in,whois.nixiregistry.in,WhoisNixiregistryIn,absence,false,"","","",2026-12-23
+inc,nic.inc,whois.nic.inc,WhoisNicInc,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+inc,zq7xabsent.inc,whois.nic.inc,WhoisNicInc,absence,false,"","","",2026-12-23
+info,google.info,"",,no_reply,true,,,,2026-12-23
+ink,nic.ink,whois.nic.ink,WhoisNicInk,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+insurance,nic.insurance,whois.nic.insurance,WhoisNicInsurance,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+insurance,zq7xabsent.insurance,whois.nic.insurance,,no_reply,false,,,,2026-12-23
+int,who.int,whois.iana.org,WhoisIanaOrg,record,true,domain created_on updated_on nameservers,"",expires_on registrar,2026-12-23
+int,zq7xabsent.int,whois.iana.org,WhoisIanaOrg,absence,false,"","","",2026-12-23
+io,google.io,whois.nic.io,WhoisNicIo,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+io,zq7xabsent.io,whois.nic.io,WhoisNicIo,absence,,"","","",2026-12-23
+iq,google.iq,whois.cmc.iq,,no_reply,true,,,,2026-12-23
+ir,google.ir,whois.nic.ir,WhoisNicIr,record,true,domain nameservers,"",created_on updated_on expires_on registrar,2026-12-23
+ir,zq7xabsent.ir,whois.nic.ir,WhoisNicIr,absence,,"","","",2026-12-23
+is,google.is,whois.isnic.is,WhoisIsnicIs,record,true,domain created_on updated_on nameservers,updated_on,registrar,2026-12-23
+is,zq7xabsent.is,whois.isnic.is,WhoisIsnicIs,absence,false,"","","",2026-12-23
+ismaili,nic.ismaili,whois.nic.ismaili,WhoisNicIsmaili,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ismaili,zq7xabsent.ismaili,whois.nic.ismaili,WhoisNicIsmaili,absence,false,"","","",2026-12-23
+ist,nic.ist,whois.nic.ist,WhoisNicIst,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ist,zq7xabsent.ist,whois.nic.ist,WhoisNicIst,absence,false,"","","",2026-12-23
+istanbul,nic.istanbul,whois.nic.istanbul,WhoisNicIstanbul,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+istanbul,zq7xabsent.istanbul,whois.nic.istanbul,WhoisNicIstanbul,absence,false,"","","",2026-12-23
+it,google.it,whois.nic.it,WhoisNicIt,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+it,zq7xabsent.it,whois.nic.it,WhoisNicIt,absence,,"","","",2026-12-23
+itv,nic.itv,whois.nic.itv,WhoisNicItv,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+itv,zq7xabsent.itv,whois.nic.itv,WhoisNicItv,absence,false,"","","",2026-12-23
+jaguar,nic.jaguar,whois.nic.jaguar,WhoisNicJaguar,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+jaguar,zq7xabsent.jaguar,whois.nic.jaguar,WhoisNicJaguar,absence,false,"","","",2026-12-23
+java,nic.java,whois.nic.java,WhoisNicJava,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+java,zq7xabsent.java,whois.nic.java,WhoisNicJava,absence,false,"","","",2026-12-23
+je,google.je,whois.je,WhoisJe,record,true,domain created_on nameservers registrar,"",updated_on expires_on,2026-12-23
+je,zq7xabsent.je,whois.je,WhoisJe,absence,,"","","",2026-12-23
+jeep,nic.jeep,whois.nic.jeep,WhoisNicJeep,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+jeep,zq7xabsent.jeep,whois.nic.jeep,WhoisNicJeep,absence,false,"","","",2026-12-23
+jio,nic.jio,whois.nic.jio,WhoisNicJio,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+jio,zq7xabsent.jio,whois.nic.jio,WhoisNicJio,absence,false,"","","",2026-12-23
+jll,nic.jll,whois.nic.jll,WhoisNicJll,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+jll,zq7xabsent.jll,whois.nic.jll,WhoisNicJll,absence,false,"","","",2026-12-23
+jo,google.jo,whois.nic.net.jo,,no_reply,true,,,,2026-12-23
+joburg,nic.joburg,whois.nic.joburg,WhoisNicJoburg,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+joburg,zq7xabsent.joburg,whois.nic.joburg,WhoisNicJoburg,absence,false,"","","",2026-12-23
+jp,google.co.jp,whois.jprs.jp,WhoisJprsJp,record,true,domain created_on updated_on expires_on nameservers,"",registrar,2026-12-23
+jp,zq7xabsent.co.jp,whois.jprs.jp,WhoisJprsJp,absence,,"","","",2026-12-23
+jprs,nic.jprs,whois.nic.jprs,WhoisNicJprs,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+jprs,zq7xabsent.jprs,whois.nic.jprs,WhoisNicJprs,absence,false,"","","",2026-12-23
+ke,google.co.ke,whois.kenic.or.ke,WhoisKenicOrKe,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ke,zq7xabsent.co.ke,whois.kenic.or.ke,WhoisKenicOrKe,absence,false,"","","",2026-12-23
+kerryhotels,nic.kerryhotels,whois.nic.kerryhotels,WhoisNicKerryhotels,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+kerryhotels,zq7xabsent.kerryhotels,whois.nic.kerryhotels,WhoisNicKerryhotels,absence,false,"","","",2026-12-23
+kerryproperties,nic.kerryproperties,whois.nic.kerryproperties,WhoisNicKerryproperties,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+kerryproperties,zq7xabsent.kerryproperties,whois.nic.kerryproperties,WhoisNicKerryproperties,absence,false,"","","",2026-12-23
+kfh,nic.kfh,whois.nic.kfh,WhoisNicKfh,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+kfh,zq7xabsent.kfh,whois.nic.kfh,WhoisNicKfh,absence,false,"","","",2026-12-23
+kg,google.kg,whois.kg,,no_reply,true,,,,2026-12-23
+kg,nic.kg,whois.kg,WhoisKg,record,true,domain created_on nameservers,"",registrar,2026-12-23
+kg,zq7xabsent.kg,whois.kg,WhoisKg,absence,,"","","",2026-12-23
+ki,google.ki,whois.nic.ki,,no_reply,true,,,,2026-12-23
+kids,nic.kids,whois.nic.kids,WhoisNicKids,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+kids,zq7xabsent.kids,whois.nic.kids,WhoisNicKids,absence,false,"","","",2026-12-23
+kiwi,nic.kiwi,whois.nic.kiwi,WhoisNicKiwi,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+kiwi,zq7xabsent.kiwi,whois.nic.kiwi,WhoisNicKiwi,absence,false,"","","",2026-12-23
+kn,google.kn,whois.nic.kn,,no_reply,,,,,2026-12-23
+koeln,nic.koeln,whois.ryce-rsp.com,WhoisRyceRspCom,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+koeln,zq7xabsent.koeln,whois.ryce-rsp.com,WhoisRyceRspCom,absence,false,"","","",2026-12-23
+kosher,nic.kosher,whois.nic.kosher,WhoisNicKosher,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+kosher,zq7xabsent.kosher,whois.nic.kosher,WhoisNicKosher,absence,false,"","","",2026-12-23
+kr,google.co.kr,whois.kr,WhoisKr,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+kr,zq7xabsent.co.kr,whois.kr,WhoisKr,absence,false,"","","",2026-12-23
+krd,nic.krd,whois.nic.krd,,no_reply,true,,,,2026-12-23
+krd,zq7xabsent.krd,whois.nic.krd,,no_reply,false,,,,2026-12-23
+kuokgroup,nic.kuokgroup,whois.nic.kuokgroup,WhoisNicKuokgroup,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+kuokgroup,zq7xabsent.kuokgroup,whois.nic.kuokgroup,WhoisNicKuokgroup,absence,false,"","","",2026-12-23
+ky,google.ky,whois.kyregistry.ky,WhoisKyregistryKy,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ky,zq7xabsent.ky,whois.kyregistry.ky,WhoisKyregistryKy,absence,false,"","","",2026-12-23
+kz,google.kz,whois.nic.kz,WhoisNicKz,record,true,domain created_on updated_on expires_on nameservers,"","",2026-12-23
+kz,zq7xabsent.kz,whois.nic.kz,WhoisNicKz,absence,,"","","",2026-12-23
+la,google.la,whois.nic.la,WhoisNicLa,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+la,zq7xabsent.la,whois.nic.la,WhoisNicLa,absence,,"","","",2026-12-23
+lacaixa,nic.lacaixa,whois.nic.lacaixa,WhoisNicLacaixa,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+lacaixa,zq7xabsent.lacaixa,whois.nic.lacaixa,WhoisNicLacaixa,absence,false,"","","",2026-12-23
+lamborghini,nic.lamborghini,whois.nic.lamborghini,WhoisNicLamborghini,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+lamborghini,zq7xabsent.lamborghini,whois.nic.lamborghini,WhoisNicLamborghini,absence,false,"","","",2026-12-23
+lamer,nic.lamer,whois.nic.lamer,WhoisNicLamer,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+lamer,zq7xabsent.lamer,whois.nic.lamer,WhoisNicLamer,absence,false,"","","",2026-12-23
+landrover,nic.landrover,whois.nic.landrover,WhoisNicLandrover,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+landrover,zq7xabsent.landrover,whois.nic.landrover,WhoisNicLandrover,absence,false,"","","",2026-12-23
+lasalle,nic.lasalle,whois.nic.lasalle,WhoisNicLasalle,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+lasalle,zq7xabsent.lasalle,whois.nic.lasalle,WhoisNicLasalle,absence,false,"","","",2026-12-23
+lat,nic.lat,whois.nic.lat,WhoisNicLat,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+lat,zq7xabsent.lat,whois.nic.lat,WhoisNicLat,absence,false,"","","",2026-12-23
+latino,nic.latino,whois.nic.latino,WhoisNicLatino,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+latino,zq7xabsent.latino,whois.nic.latino,WhoisNicLatino,absence,false,"","","",2026-12-23
+latrobe,nic.latrobe,whois.nic.latrobe,WhoisNicLatrobe,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+latrobe,zq7xabsent.latrobe,whois.nic.latrobe,,no_reply,false,,,,2026-12-23
+law,nic.law,whois.nic.law,WhoisNicLaw,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+lb,google.com.lb,whois.lbdr.org.lb,,no_reply,true,,,,2026-12-23
+lb,google.lb,whois.lbdr.org.lb,,no_reply,false,,,,2026-12-23
+lb,zq7xabsent.lb,whois.lbdr.org.lb,,no_reply,false,,,,2026-12-23
+lds,nic.lds,whois.nic.lds,WhoisNicLds,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+lds,zq7xabsent.lds,whois.nic.lds,WhoisNicLds,absence,false,"","","",2026-12-23
+leclerc,nic.leclerc,whois.nic.leclerc,WhoisNicLeclerc,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+leclerc,zq7xabsent.leclerc,whois.nic.leclerc,WhoisNicLeclerc,absence,false,"","","",2026-12-23
+lefrak,nic.lefrak,whois.nic.lefrak,WhoisNicLefrak,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+lefrak,zq7xabsent.lefrak,whois.nic.lefrak,WhoisNicLefrak,absence,false,"","","",2026-12-23
+lego,nic.lego,whois.nic.lego,WhoisNicLego,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+lego,zq7xabsent.lego,whois.nic.lego,WhoisNicLego,absence,false,"","","",2026-12-23
+li,google.li,whois.nic.li,,no_reply,true,,,,2026-12-23
+li,nic.li,whois.nic.li,WhoisNicLi,refused,,"","","",2026-12-23
+lidl,nic.lidl,whois.nic.lidl,WhoisNicLidl,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+lidl,zq7xabsent.lidl,whois.nic.lidl,WhoisNicLidl,absence,false,"","","",2026-12-23
+lifeinsurance,nic.lifeinsurance,whois.nic.lifeinsurance,,no_reply,true,,,,2026-12-23
+lifestyle,nic.lifestyle,whois.registry.click,WhoisRegistryClick,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+lifestyle,zq7xabsent.lifestyle,whois.registry.click,WhoisRegistryClick,absence,false,"","","",2026-12-23
+link,nic.link,whois.uniregistry.net,WhoisUniregistryNet,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+link,zq7xabsent.link,whois.uniregistry.net,WhoisUniregistryNet,absence,false,"","","",2026-12-23
+living,nic.living,whois.registry.click,WhoisRegistryClick,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+living,zq7xabsent.living,whois.registry.click,WhoisRegistryClick,absence,false,"","","",2026-12-23
+llp,nic.llp,whois.nic.llp,WhoisNicLlp,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+llp,zq7xabsent.llp,whois.nic.llp,WhoisNicLlp,absence,false,"","","",2026-12-23
+loan,nic.loan,whois.nic.loan,WhoisNicLoan,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+locker,nic.locker,whois.nic.locker,WhoisNicLocker,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+locker,zq7xabsent.locker,whois.nic.locker,WhoisNicLocker,absence,false,"","","",2026-12-23
+lol,google.lol,whois.nic.lol,WhoisNicLol,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+lol,nic.lol,whois.nic.lol,,no_reply,true,,,,2026-12-23
+lol,zq7xabsent.lol,whois.nic.lol,WhoisNicLol,absence,false,"","","",2026-12-23
+london,nic.london,whois.nic.london,WhoisNicLondon,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+london,zq7xabsent.london,whois.nic.london,WhoisNicLondon,absence,false,"","","",2026-12-23
+love,google.love,whois.nic.love,WhoisNicLove,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+love,nic.love,whois.nic.love,,no_reply,true,,,,2026-12-23
+love,zq7xabsent.love,whois.nic.love,WhoisNicLove,absence,false,"","","",2026-12-23
+lpl,nic.lpl,whois.nic.lpl,WhoisNicLpl,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+lpl,zq7xabsent.lpl,whois.nic.lpl,WhoisNicLpl,absence,false,"","","",2026-12-23
+lplfinancial,nic.lplfinancial,whois.nic.lplfinancial,WhoisNicLplfinancial,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+lplfinancial,zq7xabsent.lplfinancial,whois.nic.lplfinancial,WhoisNicLplfinancial,absence,false,"","","",2026-12-23
+ls,google.co.ls,whois.nic.ls,WhoisNicLs,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ls,zq7xabsent.co.ls,whois.nic.ls,WhoisNicLs,absence,,"","","",2026-12-23
+lt,google.lt,whois.domreg.lt,WhoisDomregLt,record,true,domain created_on expires_on nameservers registrar,"",updated_on,2026-12-23
+lt,zq7xabsent.lt,whois.domreg.lt,WhoisDomregLt,absence,,"","","",2026-12-23
+ltda,nic.ltda,whois.nic.ltda,WhoisNicLtda,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ltda,zq7xabsent.ltda,whois.nic.ltda,WhoisNicLtda,absence,false,"","","",2026-12-23
+lu,google.lu,whois.dns.lu,WhoisDnsLu,record,true,domain nameservers registrar,"",created_on updated_on expires_on,2026-12-23
+lu,zq7xabsent.lu,whois.dns.lu,WhoisDnsLu,absence,,"","","",2026-12-23
+lundbeck,nic.lundbeck,whois.nic.lundbeck,WhoisNicLundbeck,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+lundbeck,zq7xabsent.lundbeck,whois.nic.lundbeck,WhoisNicLundbeck,absence,false,"","","",2026-12-23
+luxe,nic.luxe,whois.nic.luxe,WhoisNicLuxe,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+luxury,nic.luxury,whois.nic.luxury,WhoisNicLuxury,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+luxury,zq7xabsent.luxury,whois.nic.luxury,WhoisNicLuxury,absence,false,"","","",2026-12-23
+lv,google.lv,whois.nic.lv,WhoisNicLv,record,true,domain updated_on nameservers registrar,updated_on,created_on expires_on,2026-12-23
+lv,zq7xabsent.lv,whois.nic.lv,WhoisNicLv,absence,,"","","",2026-12-23
+ly,google.com.ly,whois.nic.ly,WhoisNicLy,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ly,zq7xabsent.com.ly,whois.nic.ly,WhoisNicLy,absence,false,"","","",2026-12-23
+ma,google.co.ma,whois.registre.ma,WhoisRegistreMa,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ma,zq7xabsent.co.ma,whois.registre.ma,WhoisRegistreMa,absence,,"","","",2026-12-23
+madrid,nic.madrid,whois.nic.madrid,WhoisNicMadrid,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+madrid,zq7xabsent.madrid,whois.nic.madrid,WhoisNicMadrid,absence,false,"","","",2026-12-23
+maif,nic.maif,whois.nic.maif,WhoisNicMaif,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+maif,zq7xabsent.maif,whois.nic.maif,WhoisNicMaif,absence,false,"","","",2026-12-23
+makeup,nic.makeup,whois.nic.makeup,WhoisNicMakeup,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+makeup,zq7xabsent.makeup,whois.nic.makeup,WhoisNicMakeup,absence,false,"","","",2026-12-23
+man,nic.man,whois.nic.man,WhoisNicMan,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+man,zq7xabsent.man,whois.nic.man,WhoisNicMan,absence,false,"","","",2026-12-23
+mango,nic.mango,whois.nic.mango,WhoisNicMango,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+mango,zq7xabsent.mango,whois.nic.mango,WhoisNicMango,absence,false,"","","",2026-12-23
+marriott,nic.marriott,whois.nic.marriott,WhoisNicMarriott,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+marriott,zq7xabsent.marriott,whois.nic.marriott,WhoisNicMarriott,absence,false,"","","",2026-12-23
+mc,google.mc,whois.nic.mc,WhoisNicMc,undecided,,"","","",2026-12-23
+mc,zq7xabsent.mc,whois.nic.mc,WhoisNicMc,absence,,"","","",2026-12-23
+mckinsey,nic.mckinsey,whois.nic.mckinsey,WhoisNicMckinsey,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+mckinsey,zq7xabsent.mckinsey,whois.nic.mckinsey,WhoisNicMckinsey,absence,false,"","","",2026-12-23
+md,google.md,whois.nic.md,WhoisNicMd,record,true,domain created_on expires_on nameservers,"",updated_on registrar,2026-12-23
+md,zq7xabsent.md,whois.nic.md,WhoisNicMd,absence,,"","","",2026-12-23
+me,google.me,whois.nic.me,WhoisNicMe,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+me,zq7xabsent.me,whois.nic.me,WhoisNicMe,absence,,"","","",2026-12-23
+melbourne,nic.melbourne,whois.nic.melbourne,,no_reply,true,,,,2026-12-23
+men,nic.men,whois.nic.men,WhoisNicMen,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+menu,nic.menu,whois.nic.menu,WhoisNicMenu,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+merck,nic.merck,whois.nic.merck,WhoisNicMerck,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+merck,zq7xabsent.merck,whois.nic.merck,WhoisNicMerck,absence,false,"","","",2026-12-23
+merckmsd,nic.merckmsd,whois.nic.merckmsd,,no_reply,true,,,,2026-12-23
+mg,google.mg,whois.nic.mg,WhoisNicMg,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+mg,zq7xabsent.mg,whois.nic.mg,WhoisNicMg,absence,,"","","",2026-12-23
+miami,google.miami,whois.nic.miami,WhoisNicMiami,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+miami,nic.miami,whois.nic.miami,,no_reply,true,,,,2026-12-23
+mini,nic.mini,whois.nic.mini,WhoisNicMini,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+mini,zq7xabsent.mini,whois.nic.mini,WhoisNicMini,absence,false,"","","",2026-12-23
+mit,nic.mit,whois.nic.mit,WhoisNicMit,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+mit,zq7xabsent.mit,whois.nic.mit,WhoisNicMit,absence,false,"","","",2026-12-23
+mk,google.mk,whois.marnet.mk,WhoisMarnetMk,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+mk,zq7xabsent.mk,whois.marnet.mk,WhoisMarnetMk,absence,,"","","",2026-12-23
+ml,google.ml,whois.nic.ml,WhoisNicMl,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ml,zq7xabsent.ml,whois.nic.ml,WhoisNicMl,absence,false,"","","",2026-12-23
+mls,nic.mls,whois.nic.mls,WhoisNicMls,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+mls,zq7xabsent.mls,whois.nic.mls,WhoisNicMls,absence,false,"","","",2026-12-23
+mm,google.com.mm,whois.registry.gov.mm,WhoisRegistryGovMm,record,,domain,"","",2026-12-23
+mm,zq7xabsent.com.mm,whois.registry.gov.mm,WhoisRegistryGovMm,absence,,"","","",2026-12-23
+mma,nic.mma,whois.nic.mma,WhoisNicMma,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+mma,zq7xabsent.mma,whois.nic.mma,WhoisNicMma,absence,false,"","","",2026-12-23
+mn,google.mn,whois.nic.mn,WhoisNicMn,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+mn,zq7xabsent.mn,whois.nic.mn,WhoisNicMn,absence,,"","","",2026-12-23
+mo,google.com.mo,whois.monic.mo,WhoisMonicMo,absence,,"","","",2026-12-23
+mo,google.mo,whois.monic.mo,WhoisMonicMo,absence,false,"","","",2026-12-23
+mobile,nic.mobile,whois.nic.mobile,WhoisNicMobile,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+mobile,zq7xabsent.mobile,whois.nic.mobile,WhoisNicMobile,absence,false,"","","",2026-12-23
+moe,nic.moe,whois.nic.moe,WhoisNicMoe,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+mom,nic.mom,whois.nic.mom,WhoisNicMom,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+mom,zq7xabsent.mom,whois.nic.mom,WhoisNicMom,absence,false,"","","",2026-12-23
+monash,nic.monash,whois.nic.monash,WhoisNicMonash,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+monster,nic.monster,whois.nic.monster,WhoisNicMonster,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+monster,zq7xabsent.monster,whois.nic.monster,WhoisNicMonster,absence,false,"","","",2026-12-23
+mormon,nic.mormon,whois.nic.mormon,WhoisNicMormon,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+mormon,zq7xabsent.mormon,whois.nic.mormon,WhoisNicMormon,absence,false,"","","",2026-12-23
+moscow,nic.moscow,whois.nic.moscow,WhoisNicMoscow,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+moscow,zq7xabsent.moscow,whois.nic.moscow,WhoisNicMoscow,absence,false,"","","",2026-12-23
+moto,nic.moto,whois.nic.moto,,no_reply,true,,,,2026-12-23
+motorcycles,nic.motorcycles,whois.nic.motorcycles,WhoisNicMotorcycles,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+motorcycles,zq7xabsent.motorcycles,whois.nic.motorcycles,WhoisNicMotorcycles,absence,false,"","","",2026-12-23
+mq,google.mq,whois.nic.mq,WhoisNicMq,record,true,domain created_on expires_on nameservers registrar,created_on expires_on registrar,"",2026-12-23
+mq,zq7xabsent.mq,whois.nic.mq,WhoisNicMq,absence,false,"","","",2026-12-23
+mr,google.mr,whois.nic.mr,WhoisNicMr,undecided,,"","","",2026-12-23
+mr,zq7xabsent.mr,whois.nic.mr,WhoisNicMr,absence,,"","","",2026-12-23
+ms,google.ms,whois.nic.ms,,no_reply,true,,,,2026-12-23
+msd,nic.msd,whois.nic.msd,,no_reply,true,,,,2026-12-23
+mtr,nic.mtr,whois.nic.mtr,WhoisNicMtr,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+mtr,zq7xabsent.mtr,whois.nic.mtr,WhoisNicMtr,absence,,"","","",2026-12-23
+mu,google.mu,whois.tld.mu,WhoisTldMu,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+mu,zq7xabsent.mu,whois.tld.mu,WhoisTldMu,absence,false,"","","",2026-12-23
+museum,nic.museum,whois.nic.museum,WhoisNicMuseum,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+museum,zq7xabsent.museum,whois.nic.museum,WhoisNicMuseum,absence,false,"","","",2026-12-23
+music,nic.music,whois.registryservices.music,WhoisRegistryservicesMusic,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+music,zq7xabsent.music,whois.registryservices.music,WhoisRegistryservicesMusic,absence,false,"","","",2026-12-23
+mw,google.mw,whois.nic.mw,WhoisNicMw,record,,domain,"","",2026-12-23
+mw,zq7xabsent.mw,whois.nic.mw,WhoisNicMw,absence,,"","","",2026-12-23
+mx,google.com.mx,whois.mx,WhoisMx,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+mx,zq7xabsent.com.mx,whois.mx,WhoisMx,absence,,"","","",2026-12-23
+my,google.my,whois.mynic.my,WhoisMynicMy,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+my,zq7xabsent.my,whois.mynic.my,WhoisMynicMy,absence,,"","","",2026-12-23
+mz,google.co.mz,whois.nic.mz,WhoisNicMz,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+mz,zq7xabsent.mz,whois.nic.mz,WhoisNicMz,absence,false,"","","",2026-12-23
+nab,nic.nab,whois.nic.nab,WhoisNicNab,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+nab,zq7xabsent.nab,whois.nic.nab,WhoisNicNab,absence,false,"","","",2026-12-23
+name,nic.name,whois.nic.name,WhoisNicName,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+name,zq7xabsent.name,whois.nic.name,WhoisNicName,absence,,"","","",2026-12-23
+nc,google.nc,whois.nc,,no_reply,,,,,2026-12-23
+nc,opt.nc,whois.nc,,no_reply,true,,,,2026-12-23
+net,google.net,whois.verisign-grs.com,WhoisVerisignGrsCom,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+net,nic.net,whois.verisign-grs.com,WhoisVerisignGrsCom,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+net,zq7xabsent.net,whois.verisign-grs.com,WhoisVerisignGrsCom,absence,,"","","",2026-12-23
+netbank,nic.netbank,whois.nic.netbank,WhoisNicNetbank,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+next,nic.next,whois.nic.next,WhoisNicNext,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+next,zq7xabsent.next,whois.nic.next,WhoisNicNext,absence,false,"","","",2026-12-23
+nextdirect,nic.nextdirect,whois.nic.nextdirect,WhoisNicNextdirect,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+nextdirect,zq7xabsent.nextdirect,whois.nic.nextdirect,WhoisNicNextdirect,absence,false,"","","",2026-12-23
+nf,google.com.nf,whois.nic.nf,,no_reply,true,,,,2026-12-23
+nf,google.nf,whois.nic.nf,,no_reply,true,,,,2026-12-23
+ng,google.com.ng,whois.nic.net.ng,,no_reply,true,,,,2026-12-23
+ngo,nic.ngo,whois.nic.ngo,WhoisNicNgo,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ngo,zq7xabsent.ngo,whois.nic.ngo,WhoisNicNgo,absence,false,"","","",2026-12-23
+nikon,nic.nikon,whois.nic.nikon,WhoisNicNikon,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+nikon,zq7xabsent.nikon,whois.nic.nikon,WhoisNicNikon,absence,false,"","","",2026-12-23
+nissay,nic.nissay,whois.nic.nissay,WhoisNicNissay,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+nissay,zq7xabsent.nissay,whois.nic.nissay,WhoisNicNissay,absence,false,"","","",2026-12-23
+nl,google.nl,whois.domain-registry.nl,WhoisDomainRegistryNl,record,true,domain created_on updated_on nameservers registrar,"",expires_on,2026-12-23
+nl,zq7xabsent.nl,whois.domain-registry.nl,WhoisDomainRegistryNl,absence,false,"","","",2026-12-23
+no,google.no,whois.norid.no,WhoisNoridNo,record,true,domain created_on updated_on nameservers registrar,nameservers registrar,expires_on,2026-12-23
+no,zq7xabsent.no,whois.norid.no,WhoisNoridNo,absence,false,"","","",2026-12-23
+nokia,nic.nokia,whois.nic.nokia,WhoisNicNokia,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+nokia,zq7xabsent.nokia,whois.nic.nokia,WhoisNicNokia,absence,false,"","","",2026-12-23
+norton,nic.norton,whois.nic.norton,WhoisNicNorton,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+nowtv,nic.nowtv,whois.nic.nowtv,WhoisNicNowtv,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+nowtv,zq7xabsent.nowtv,whois.nic.nowtv,WhoisNicNowtv,absence,false,"","","",2026-12-23
+nra,nic.nra,whois.nic.nra,WhoisNicNra,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+nra,zq7xabsent.nra,whois.nic.nra,WhoisNicNra,absence,false,"","","",2026-12-23
+nrw,nic.nrw,whois.nic.nrw,WhoisNicNrw,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+nrw,zq7xabsent.nrw,whois.nic.nrw,WhoisNicNrw,absence,false,"","","",2026-12-23
+ntt,nic.ntt,whois.nic.ntt,WhoisNicNtt,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ntt,zq7xabsent.ntt,whois.nic.ntt,WhoisNicNtt,absence,false,"","","",2026-12-23
+nu,google.nu,whois.iis.nu,WhoisIisNu,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+nu,zq7xabsent.nu,whois.iis.nu,WhoisIisNu,absence,,"","","",2026-12-23
+nyc,nic.nyc,whois.nic.nyc,WhoisNicNyc,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+nz,google.co.nz,whois.irs.net.nz,WhoisIrsNetNz,record,true,domain created_on updated_on nameservers registrar,"",expires_on,2026-12-23
+nz,zq7xabsent.co.nz,whois.irs.net.nz,WhoisIrsNetNz,absence,false,"","","",2026-12-23
+obi,nic.obi,whois.nic.obi,WhoisNicObi,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+obi,zq7xabsent.obi,whois.nic.obi,WhoisNicObi,absence,false,"","","",2026-12-23
+observer,nic.observer,whois.nic.observer,WhoisNicObserver,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+observer,zq7xabsent.observer,whois.nic.observer,WhoisNicObserver,absence,false,"","","",2026-12-23
+olayan,nic.olayan,whois.nic.olayan,WhoisNicOlayan,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+olayangroup,nic.olayangroup,whois.nic.olayangroup,WhoisNicOlayangroup,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ollo,nic.ollo,whois.nic.ollo,WhoisNicOllo,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ollo,zq7xabsent.ollo,whois.nic.ollo,WhoisNicOllo,absence,false,"","","",2026-12-23
+om,google.com.om,whois.registry.om,WhoisRegistryOm,record,true,domain nameservers registrar,"",created_on updated_on expires_on,2026-12-23
+om,zq7xabsent.com.om,whois.registry.om,WhoisRegistryOm,absence,,"","","",2026-12-23
+one,nic.one,whois.nic.one,WhoisNicOne,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ong,nic.ong,whois.nic.ong,WhoisNicOng,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ong,zq7xabsent.ong,whois.nic.ong,WhoisNicOng,absence,false,"","","",2026-12-23
+online,nic.online,whois.nic.online,WhoisNicOnline,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+online,zq7xabsent.online,whois.nic.online,WhoisNicOnline,absence,false,"","","",2026-12-23
+ooo,nic.ooo,whois.nic.ooo,WhoisNicOoo,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ooo,zq7xabsent.ooo,whois.nic.ooo,WhoisNicOoo,absence,false,"","","",2026-12-23
+open,nic.open,whois.nic.open,WhoisNicOpen,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+oracle,nic.oracle,whois.nic.oracle,WhoisNicOracle,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+oracle,zq7xabsent.oracle,whois.nic.oracle,WhoisNicOracle,absence,false,"","","",2026-12-23
+orange,nic.orange,whois.nic.orange,WhoisNicOrange,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+orange,zq7xabsent.orange,whois.nic.orange,WhoisNicOrange,absence,false,"","","",2026-12-23
+org,google.org,whois.publicinterestregistry.org,WhoisPublicinterestregistryOrg,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+org,nic.org,whois.publicinterestregistry.org,WhoisPublicinterestregistryOrg,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+org,zq7xabsent.org,whois.publicinterestregistry.org,WhoisPublicinterestregistryOrg,absence,false,"","","",2026-12-23
+origins,nic.origins,whois.nic.origins,WhoisNicOrigins,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+origins,zq7xabsent.origins,whois.nic.origins,WhoisNicOrigins,absence,false,"","","",2026-12-23
+osaka,nic.osaka,whois.nic.osaka,WhoisNicOsaka,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ott,nic.ott,whois.nic.ott,WhoisNicOtt,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ott,zq7xabsent.ott,whois.nic.ott,WhoisNicOtt,absence,false,"","","",2026-12-23
+ovh,google.ovh,whois.nic.ovh,WhoisNicOvh,record,true,domain created_on updated_on expires_on nameservers registrar,updated_on expires_on,"",2026-12-23
+ovh,mairie.ovh,whois.nic.ovh,,no_reply,false,,,,2026-12-23
+ovh,nic.ovh,whois.nic.ovh,WhoisNicOvh,undecided,true,"","","",2026-12-23
+ovh,zq7xabsent.ovh,whois.nic.ovh,WhoisNicOvh,undecided,false,"","","",2026-12-23
+paris,nic.paris,whois.nic.paris,WhoisNicParis,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+paris,visit.paris,whois.nic.paris,,no_reply,true,,,,2026-12-23
+paris,zq7xabsent.paris,whois.nic.paris,WhoisNicParis,absence,false,"","","",2026-12-23
+party,nic.party,whois.nic.party,WhoisNicParty,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+pccw,nic.pccw,whois.nic.pccw,WhoisNicPccw,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+pccw,zq7xabsent.pccw,whois.nic.pccw,WhoisNicPccw,absence,false,"","","",2026-12-23
+pe,google.com.pe,kero.yachay.pe,KeroYachayPe,record,true,domain nameservers registrar,"",created_on updated_on expires_on,2026-12-23
+pe,zq7xabsent.com.pe,kero.yachay.pe,KeroYachayPe,absence,,"","","",2026-12-23
+pf,google.pf,whois.registry.pf,,no_reply,true,,,,2026-12-23
+pf,opt.pf,whois.registry.pf,,no_reply,true,,,,2026-12-23
+pf,tahiti.pf,whois.registry.pf,,no_reply,,,,,2026-12-23
+pf,zq7xabsent.pf,whois.registry.pf,,no_reply,,,,,2026-12-23
+pg,google.com.pg,whois.nic.pg,WhoisNicPg,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+pg,zq7xabsent.com.pg,whois.nic.pg,WhoisNicPg,absence,false,"","","",2026-12-23
+philips,nic.philips,whois.nic.philips,WhoisNicPhilips,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+phone,nic.phone,whois.nic.phone,WhoisNicPhone,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+phone,zq7xabsent.phone,whois.nic.phone,WhoisNicPhone,absence,false,"","","",2026-12-23
+photo,nic.photo,whois.nic.photo,WhoisNicPhoto,undecided,true,"","","",2026-12-23
+physio,nic.physio,whois.nic.physio,WhoisNicPhysio,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+pics,nic.pics,whois.nic.pics,WhoisNicPics,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+pics,zq7xabsent.pics,whois.nic.pics,WhoisNicPics,absence,false,"","","",2026-12-23
+pictet,nic.pictet,whois.nic.pictet,WhoisNicPictet,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+pictet,zq7xabsent.pictet,whois.nic.pictet,WhoisNicPictet,absence,false,"","","",2026-12-23
+pid,nic.pid,whois.registry.click,WhoisRegistryClick,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+pid,zq7xabsent.pid,whois.registry.click,WhoisRegistryClick,absence,false,"","","",2026-12-23
+ping,nic.ping,whois.nic.ping,,no_reply,true,,,,2026-12-23
+pk,google.com.pk,whois.pknic.net.pk,WhoisPknicNetPk,record,true,domain created_on expires_on nameservers,"",updated_on registrar,2026-12-23
+pk,zq7xabsent.com.pk,whois.pknic.net.pk,WhoisPknicNetPk,absence,,"","","",2026-12-23
+pl,google.pl,whois.dns.pl,WhoisDnsPl,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+pl,zq7xabsent.pl,whois.dns.pl,WhoisDnsPl,absence,false,"","","",2026-12-23
+pm,google.pm,whois.nic.pm,WhoisNicPm,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+pm,service-public.pm,whois.nic.pm,,no_reply,false,,,,2026-12-23
+pm,zq7xabsent.pm,whois.nic.pm,WhoisNicPm,absence,false,"","","",2026-12-23
+pnc,nic.pnc,whois.nic.pnc,WhoisNicPnc,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+pnc,zq7xabsent.pnc,whois.nic.pnc,WhoisNicPnc,absence,false,"","","",2026-12-23
+pohl,nic.pohl,whois.nic.pohl,WhoisNicPohl,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+pohl,zq7xabsent.pohl,whois.nic.pohl,WhoisNicPohl,absence,false,"","","",2026-12-23
+politie,nic.politie,whois.nic.politie,WhoisNicPolitie,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+politie,zq7xabsent.politie,whois.nic.politie,WhoisNicPolitie,absence,false,"","","",2026-12-23
+porn,nic.porn,whois.nic.porn,WhoisNicPorn,refused,true,"","","",2026-12-23
+post,nic.post,whois.nic.post,WhoisNicPost,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+post,zq7xabsent.post,whois.nic.post,WhoisNicPost,absence,false,"","","",2026-12-23
+pr,google.com.pr,whois.identitydigital.services,WhoisIdentitydigitalServices,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+pr,google.pr,whois.identitydigital.services,WhoisIdentitydigitalServices,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+pr,zq7xabsent.com.pr,whois.identitydigital.services,WhoisIdentitydigitalServices,absence,false,"","","",2026-12-23
+pr,zq7xabsent.pr,whois.identitydigital.services,,no_reply,false,,,,2026-12-23
+press,nic.press,whois.nic.press,WhoisNicPress,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+press,zq7xabsent.press,whois.nic.press,WhoisNicPress,absence,false,"","","",2026-12-23
+progressive,nic.progressive,whois.nic.progressive,WhoisNicProgressive,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+progressive,zq7xabsent.progressive,whois.nic.progressive,WhoisNicProgressive,absence,false,"","","",2026-12-23
+property,nic.property,whois.registry.click,WhoisRegistryClick,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+property,zq7xabsent.property,whois.registry.click,WhoisRegistryClick,absence,false,"","","",2026-12-23
+protection,nic.protection,whois.nic.protection,WhoisNicProtection,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+protection,zq7xabsent.protection,whois.nic.protection,WhoisNicProtection,absence,false,"","","",2026-12-23
+pt,google.pt,whois.dns.pt,WhoisDnsPt,record,true,domain created_on expires_on nameservers,"",updated_on registrar,2026-12-23
+pt,zq7xabsent.pt,whois.dns.pt,WhoisDnsPt,absence,,"","","",2026-12-23
+pw,google.pw,whois.nic.pw,WhoisNicPw,record,true,domain created_on updated_on expires_on registrar,"",nameservers,2026-12-23
+pw,zq7xabsent.pw,whois.nic.pw,WhoisNicPw,absence,false,"","","",2026-12-23
+pwc,nic.pwc,whois.nic.pwc,WhoisNicPwc,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+pwc,zq7xabsent.pwc,whois.nic.pwc,WhoisNicPwc,absence,false,"","","",2026-12-23
+qa,google.qa,whois.registry.qa,WhoisRegistryQa,record,,domain,"",created_on updated_on expires_on,2026-12-23
+qa,zq7xabsent.qa,whois.registry.qa,WhoisRegistryQa,absence,,"","","",2026-12-23
+qpon,nic.qpon,whois.nic.qpon,WhoisNicQpon,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+qpon,zq7xabsent.qpon,whois.nic.qpon,WhoisNicQpon,absence,false,"","","",2026-12-23
+quebec,nic.quebec,whois.nic.quebec,WhoisNicQuebec,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+quebec,zq7xabsent.quebec,whois.nic.quebec,WhoisNicQuebec,absence,false,"","","",2026-12-23
+quest,nic.quest,whois.nic.quest,WhoisNicQuest,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+quest,zq7xabsent.quest,whois.nic.quest,WhoisNicQuest,absence,false,"","","",2026-12-23
+racing,nic.racing,whois.nic.racing,WhoisNicRacing,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+radio,nic.radio,whois.nic.radio,WhoisNicRadio,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+radio,zq7xabsent.radio,whois.nic.radio,WhoisNicRadio,absence,false,"","","",2026-12-23
+re,google.re,whois.nic.re,WhoisNicRe,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+re,zq7xabsent.re,whois.nic.re,WhoisNicRe,absence,false,"","","",2026-12-23
+realty,nic.realty,whois.nic.realty,WhoisNicRealty,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+realty,zq7xabsent.realty,whois.nic.realty,WhoisNicRealty,absence,false,"","","",2026-12-23
+redumbrella,nic.redumbrella,whois.nic.redumbrella,WhoisNicRedumbrella,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+redumbrella,zq7xabsent.redumbrella,whois.nic.redumbrella,WhoisNicRedumbrella,absence,false,"","","",2026-12-23
+reit,nic.reit,whois.nic.reit,WhoisNicReit,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+reit,zq7xabsent.reit,whois.nic.reit,WhoisNicReit,absence,false,"","","",2026-12-23
+reliance,nic.reliance,whois.nic.reliance,WhoisNicReliance,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+reliance,zq7xabsent.reliance,whois.nic.reliance,WhoisNicReliance,absence,false,"","","",2026-12-23
+ren,nic.ren,whois.nic.ren,WhoisNicRen,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ren,zq7xabsent.ren,whois.nic.ren,WhoisNicRen,absence,false,"","","",2026-12-23
+rent,nic.rent,whois.nic.rent,WhoisNicRent,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+rent,zq7xabsent.rent,whois.nic.rent,WhoisNicRent,absence,false,"","","",2026-12-23
+rest,nic.rest,whois.nic.rest,WhoisNicRest,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+rest,zq7xabsent.rest,whois.nic.rest,WhoisNicRest,absence,false,"","","",2026-12-23
+review,nic.review,whois.nic.review,WhoisNicReview,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+rexroth,nic.rexroth,whois.nic.rexroth,WhoisNicRexroth,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+rexroth,zq7xabsent.rexroth,whois.nic.rexroth,WhoisNicRexroth,absence,false,"","","",2026-12-23
+rich,nic.rich,whois.nic.rich,WhoisNicRich,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+rich,zq7xabsent.rich,whois.nic.rich,WhoisNicRich,absence,false,"","","",2026-12-23
+richardli,nic.richardli,whois.nic.richardli,WhoisNicRichardli,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+richardli,zq7xabsent.richardli,whois.nic.richardli,WhoisNicRichardli,absence,false,"","","",2026-12-23
+ril,nic.ril,whois.nic.ril,WhoisNicRil,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ril,zq7xabsent.ril,whois.nic.ril,WhoisNicRil,absence,false,"","","",2026-12-23
+ro,google.ro,whois.rotld.ro,WhoisRotldRo,record,true,domain created_on nameservers registrar,"",updated_on expires_on,2026-12-23
+ro,zq7xabsent.ro,whois.rotld.ro,WhoisRotldRo,absence,,"","","",2026-12-23
+rodeo,nic.rodeo,whois.nic.rodeo,WhoisNicRodeo,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+rogers,nic.rogers,whois.nic.rogers,WhoisNicRogers,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+rogers,zq7xabsent.rogers,whois.nic.rogers,WhoisNicRogers,absence,false,"","","",2026-12-23
+rs,google.rs,whois.rnids.rs,WhoisRnidsRs,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+rs,zq7xabsent.rs,whois.rnids.rs,WhoisRnidsRs,absence,,"","","",2026-12-23
+ru,google.ru,whois.tcinet.ru,WhoisTcinetRu,record,true,domain created_on expires_on nameservers registrar,"",updated_on,2026-12-23
+ru,zq7xabsent.ru,whois.tcinet.ru,WhoisTcinetRu,absence,,"","","",2026-12-23
+rugby,england.rugby,whois.nic.rugby,,no_reply,false,,,,2026-12-23
+rugby,nic.rugby,whois.nic.rugby,WhoisNicRugby,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+rugby,world.rugby,whois.nic.rugby,WhoisNicRugby,undecided,true,"","","",2026-12-23
+rugby,worldcup.rugby,whois.nic.rugby,WhoisNicRugby,undecided,true,"","","",2026-12-23
+rugby,zq7xabsent.rugby,whois.nic.rugby,WhoisNicRugby,undecided,false,"","","",2026-12-23
+ruhr,nic.ruhr,whois.nic.ruhr,WhoisNicRuhr,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ruhr,zq7xabsent.ruhr,whois.nic.ruhr,WhoisNicRuhr,absence,false,"","","",2026-12-23
+rw,google.rw,whois.ricta.org.rw,WhoisRictaOrgRw,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+rw,zq7xabsent.rw,whois.ricta.org.rw,WhoisRictaOrgRw,absence,false,"","","",2026-12-23
+rwe,nic.rwe,whois.nic.rwe,WhoisNicRwe,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+rwe,zq7xabsent.rwe,whois.nic.rwe,WhoisNicRwe,absence,false,"","","",2026-12-23
+sa,google.com.sa,whois.nic.net.sa,WhoisNicNetSa,record,true,domain nameservers,"",created_on updated_on expires_on registrar,2026-12-23
+sa,zq7xabsent.com.sa,whois.nic.net.sa,WhoisNicNetSa,absence,,"","","",2026-12-23
+saarland,nic.saarland,whois.nic.saarland,WhoisNicSaarland,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+saarland,zq7xabsent.saarland,whois.nic.saarland,WhoisNicSaarland,absence,false,"","","",2026-12-23
+sakura,nic.sakura,whois.nic.sakura,WhoisNicSakura,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+sakura,zq7xabsent.sakura,whois.nic.sakura,WhoisNicSakura,absence,false,"","","",2026-12-23
+samsclub,nic.samsclub,whois.nic.samsclub,WhoisNicSamsclub,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+samsung,nic.samsung,whois.nic.samsung,WhoisNicSamsung,record,true,domain created_on expires_on nameservers registrar,registrar,"",2026-12-23
+samsung,zq7xabsent.samsung,whois.nic.samsung,WhoisNicSamsung,absence,false,"","","",2026-12-23
+sandvik,nic.sandvik,whois.nic.sandvik,,no_reply,true,,,,2026-12-23
+sandvikcoromant,nic.sandvikcoromant,whois.nic.sandvikcoromant,WhoisNicSandvikcoromant,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+sanofi,nic.sanofi,whois.nic.sanofi,WhoisNicSanofi,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+sanofi,zq7xabsent.sanofi,whois.nic.sanofi,WhoisNicSanofi,absence,false,"","","",2026-12-23
+sap,nic.sap,whois.nic.sap,WhoisNicSap,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+sap,zq7xabsent.sap,whois.nic.sap,WhoisNicSap,absence,false,"","","",2026-12-23
+saxo,nic.saxo,whois.nic.saxo,WhoisNicSaxo,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+saxo,zq7xabsent.saxo,whois.nic.saxo,WhoisNicSaxo,absence,false,"","","",2026-12-23
+sb,google.com.sb,whois.nic.net.sb,,no_reply,true,,,,2026-12-23
+sb,google.sb,whois.nic.net.sb,,no_reply,true,,,,2026-12-23
+sbi,nic.sbi,whois.nic.sbi,WhoisNicSbi,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+sbi,zq7xabsent.sbi,whois.nic.sbi,WhoisNicSbi,absence,false,"","","",2026-12-23
+sbs,nic.sbs,whois.nic.sbs,WhoisNicSbs,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+sbs,zq7xabsent.sbs,whois.nic.sbs,WhoisNicSbs,absence,false,"","","",2026-12-23
+sc,google.sc,whois.nic.sc,WhoisNicSc,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+sc,zq7xabsent.sc,whois.nic.sc,WhoisNicSc,absence,false,"","","",2026-12-23
+scb,nic.scb,whois.nic.scb,WhoisNicScb,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+scb,zq7xabsent.scb,whois.nic.scb,WhoisNicScb,absence,false,"","","",2026-12-23
+schaeffler,nic.schaeffler,whois.afilias-srs.net,WhoisAfiliasSrsNet,refused,true,"","","",2026-12-23
+schaeffler,zq7xabsent.schaeffler,whois.afilias-srs.net,WhoisAfiliasSrsNet,refused,false,"","","",2026-12-23
+schmidt,nic.schmidt,whois.nic.schmidt,WhoisNicSchmidt,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+scholarships,nic.scholarships,whois.nic.scholarships,WhoisNicScholarships,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+scholarships,zq7xabsent.scholarships,whois.nic.scholarships,WhoisNicScholarships,absence,false,"","","",2026-12-23
+schwarz,nic.schwarz,whois.nic.schwarz,WhoisNicSchwarz,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+schwarz,zq7xabsent.schwarz,whois.nic.schwarz,WhoisNicSchwarz,absence,false,"","","",2026-12-23
+science,nic.science,whois.nic.science,WhoisNicScience,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+scot,nic.scot,whois.nic.scot,WhoisNicScot,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+scot,zq7xabsent.scot,whois.nic.scot,WhoisNicScot,absence,false,"","","",2026-12-23
+sd,google.sd,whois.nic.sd,,no_reply,true,,,,2026-12-23
+sd,zq7xabsent.sd,whois.nic.sd,,no_reply,false,,,,2026-12-23
+se,google.se,whois.iis.se,WhoisIisSe,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+se,zq7xabsent.se,whois.iis.se,WhoisIisSe,absence,,"","","",2026-12-23
+seat,nic.seat,whois.nic.seat,WhoisNicSeat,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+seat,zq7xabsent.seat,whois.nic.seat,WhoisNicSeat,absence,false,"","","",2026-12-23
+security,nic.security,whois.nic.security,WhoisNicSecurity,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+security,zq7xabsent.security,whois.nic.security,WhoisNicSecurity,absence,false,"","","",2026-12-23
+seek,nic.seek,whois.nic.seek,WhoisNicSeek,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+select,nic.select,whois.nic.select,WhoisNicSelect,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+sener,nic.sener,whois.nic.rwe,WhoisNicRwe,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+sener,zq7xabsent.sener,whois.nic.rwe,WhoisNicRwe,absence,false,"","","",2026-12-23
+seven,nic.seven,whois.nic.seven,WhoisNicSeven,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+sew,nic.sew,whois.nic.sew,WhoisNicSew,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+sew,zq7xabsent.sew,whois.nic.sew,WhoisNicSew,absence,false,"","","",2026-12-23
+sex,nic.sex,whois.nic.sex,WhoisNicSex,refused,true,"","","",2026-12-23
+sexy,nic.sexy,whois.registry.click,WhoisRegistryClick,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+sexy,zq7xabsent.sexy,whois.registry.click,WhoisRegistryClick,absence,false,"","","",2026-12-23
+sfr,nic.sfr,whois.nic.sfr,WhoisNicSfr,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+sfr,zq7xabsent.sfr,whois.nic.sfr,WhoisNicSfr,absence,false,"","","",2026-12-23
+sg,google.sg,whois.sgnic.sg,WhoisSgnicSg,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+sg,zq7xabsent.sg,whois.sgnic.sg,WhoisSgnicSg,absence,false,"","","",2026-12-23
+sh,google.sh,whois.nic.sh,WhoisNicSh,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+sh,zq7xabsent.sh,whois.nic.sh,WhoisNicSh,absence,,"","","",2026-12-23
+shangrila,nic.shangrila,whois.nic.shangrila,WhoisNicShangrila,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+shangrila,zq7xabsent.shangrila,whois.nic.shangrila,WhoisNicShangrila,absence,false,"","","",2026-12-23
+shouji,nic.shouji,whois.teleinfo.cn,WhoisTeleinfoCn,record,true,domain created_on updated_on expires_on nameservers registrar,updated_on,"",2026-12-23
+shouji,zq7xabsent.shouji,whois.teleinfo.cn,WhoisTeleinfoCn,absence,false,"","","",2026-12-23
+si,google.si,whois.register.si,WhoisRegisterSi,record,true,domain created_on updated_on expires_on nameservers registrar,updated_on,"",2026-12-23
+si,zq7xabsent.si,whois.register.si,WhoisRegisterSi,absence,false,"","","",2026-12-23
+sina,nic.sina,whois.nic.sina,WhoisNicSina,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+sina,zq7xabsent.sina,whois.nic.sina,WhoisNicSina,absence,false,"","","",2026-12-23
+site,google.site,whois.nic.site,WhoisNicSite,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+site,nic.site,whois.nic.site,,no_reply,true,,,,2026-12-23
+site,zq7xabsent.site,whois.nic.site,WhoisNicSite,absence,false,"","","",2026-12-23
+sk,google.sk,whois.sk-nic.sk,WhoisSkNicSk,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+sk,zq7xabsent.sk,whois.sk-nic.sk,WhoisSkNicSk,absence,,"","","",2026-12-23
+skin,nic.skin,whois.nic.skin,WhoisNicSkin,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+skin,zq7xabsent.skin,whois.nic.skin,WhoisNicSkin,absence,false,"","","",2026-12-23
+sling,nic.sling,whois.nic.sling,WhoisNicSling,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+sling,zq7xabsent.sling,whois.nic.sling,WhoisNicSling,absence,false,"","","",2026-12-23
+sm,google.sm,whois.nic.sm,WhoisNicSm,refused,,"","","",2026-12-23
+smart,nic.smart,whois.nic.smart,WhoisNicSmart,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+smart,zq7xabsent.smart,whois.nic.smart,WhoisNicSmart,absence,false,"","","",2026-12-23
+sn,google.sn,whois.nic.sn,WhoisNicSn,record,true,domain registrar,"","",2026-12-23
+sn,zq7xabsent.sn,whois.nic.sn,WhoisNicSn,absence,,"","","",2026-12-23
+sncf,nic.sncf,whois.nic.sncf,WhoisNicSncf,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+sncf,zq7xabsent.sncf,whois.nic.sncf,WhoisNicSncf,absence,false,"","","",2026-12-23
+so,google.so,whois.nic.so,WhoisNicSo,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+so,zq7xabsent.so,whois.nic.so,WhoisNicSo,absence,,"","","",2026-12-23
+song,nic.song,whois.nic.song,WhoisNicSong,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+song,zq7xabsent.song,whois.nic.song,WhoisNicSong,absence,false,"","","",2026-12-23
+spa,nic.spa,whois.nic.spa,WhoisNicSpa,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+spa,zq7xabsent.spa,whois.nic.spa,WhoisNicSpa,absence,false,"","","",2026-12-23
+space,nic.space,whois.nic.space,WhoisNicSpace,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+space,zq7xabsent.space,whois.nic.space,WhoisNicSpace,absence,false,"","","",2026-12-23
+sport,nic.sport,whois.nic.sport,WhoisNicSport,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+sport,zq7xabsent.sport,whois.nic.sport,WhoisNicSport,absence,false,"","","",2026-12-23
+sr,google.sr,whois.sr,WhoisSr,record,true,domain created_on updated_on expires_on nameservers registrar,updated_on,"",2026-12-23
+sr,zq7xabsent.sr,whois.sr,WhoisSr,absence,false,"","","",2026-12-23
+srl,nic.srl,whois.nic.srl,WhoisNicSrl,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+srl,zq7xabsent.srl,whois.nic.srl,WhoisNicSrl,absence,false,"","","",2026-12-23
+ss,google.ss,whois.nic.ss,,no_reply,true,,,,2026-12-23
+st,google.st,whois.nic.st,WhoisNicSt,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+st,zq7xabsent.st,whois.nic.st,WhoisNicSt,absence,,"","","",2026-12-23
+stada,nic.stada,whois.nic.stada,WhoisNicStada,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+stada,zq7xabsent.stada,whois.nic.stada,WhoisNicStada,absence,false,"","","",2026-12-23
+star,nic.star,whois.nic.star,WhoisNicStar,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+star,zq7xabsent.star,whois.nic.star,WhoisNicStar,absence,false,"","","",2026-12-23
+statebank,nic.statebank,whois.nic.statebank,WhoisNicStatebank,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+statebank,zq7xabsent.statebank,whois.nic.statebank,WhoisNicStatebank,absence,false,"","","",2026-12-23
+stc,nic.stc,whois.nic.stc,WhoisNicStc,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+stc,zq7xabsent.stc,whois.nic.stc,WhoisNicStc,absence,false,"","","",2026-12-23
+stcgroup,nic.stcgroup,whois.nic.stcgroup,WhoisNicStcgroup,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+stcgroup,zq7xabsent.stcgroup,whois.nic.stcgroup,WhoisNicStcgroup,absence,false,"","","",2026-12-23
+stockholm,nic.stockholm,whois.nic.stockholm,WhoisNicStockholm,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+stockholm,zq7xabsent.stockholm,whois.nic.stockholm,WhoisNicStockholm,absence,false,"","","",2026-12-23
+storage,nic.storage,whois.nic.storage,WhoisNicStorage,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+storage,zq7xabsent.storage,whois.nic.storage,WhoisNicStorage,absence,false,"","","",2026-12-23
+store,nic.store,whois.nic.store,WhoisNicStore,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+store,zq7xabsent.store,whois.nic.store,WhoisNicStore,absence,false,"","","",2026-12-23
+stream,nic.stream,whois.nic.stream,WhoisNicStream,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+study,google.study,whois.nic.study,WhoisNicStudy,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+study,nic.study,whois.nic.study,,no_reply,true,,,,2026-12-23
+su,google.su,whois.tcinet.ru,WhoisTcinetRu,record,true,domain created_on expires_on nameservers registrar,"",updated_on,2026-12-23
+su,zq7xabsent.su,whois.tcinet.ru,WhoisTcinetRu,absence,,"","","",2026-12-23
+sucks,nic.sucks,whois.nic.sucks,WhoisNicSucks,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+surf,nic.surf,whois.nic.surf,WhoisNicSurf,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+swiss,nic.swiss,whois.nic.swiss,WhoisNicSwiss,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+swiss,zq7xabsent.swiss,whois.nic.swiss,WhoisNicSwiss,absence,false,"","","",2026-12-23
+sx,google.sx,whois.sx,WhoisSx,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+sy,google.sy,whois.tld.sy,,no_reply,,,,,2026-12-23
+sydney,nic.sydney,whois.nic.sydney,WhoisNicSydney,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+tab,nic.tab,whois.nic.tab,WhoisNicTab,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+taipei,nic.taipei,whois.nic.taipei,WhoisNicTaipei,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+taobao,nic.taobao,whois.nic.taobao,WhoisNicTaobao,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+taobao,zq7xabsent.taobao,whois.nic.taobao,WhoisNicTaobao,absence,false,"","","",2026-12-23
+tatamotors,nic.tatamotors,whois.nic.tatamotors,WhoisNicTatamotors,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+tatamotors,zq7xabsent.tatamotors,whois.nic.tatamotors,WhoisNicTatamotors,absence,false,"","","",2026-12-23
+tatar,nic.tatar,whois.nic.tatar,WhoisNicTatar,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+tatar,zq7xabsent.tatar,whois.nic.tatar,WhoisNicTatar,absence,false,"","","",2026-12-23
+tattoo,nic.tattoo,whois.nic.tattoo,WhoisNicTattoo,undecided,true,"","","",2026-12-23
+tc,google.tc,whois.nic.tc,WhoisNicTc,record,,domain,"",updated_on,2026-12-23
+tc,zq7xabsent.tc,whois.nic.tc,WhoisNicTc,absence,,"","","",2026-12-23
+td,google.td,whois.nic.td,,no_reply,true,,,,2026-12-23
+tdk,nic.tdk,whois.nic.tdk,,no_reply,true,,,,2026-12-23
+tdk,zq7xabsent.tdk,whois.nic.tdk,,no_reply,false,,,,2026-12-23
+tech,nic.tech,whois.nic.tech,WhoisNicTech,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+tech,zq7xabsent.tech,whois.nic.tech,WhoisNicTech,absence,false,"","","",2026-12-23
+tel,nic.tel,whois.nic.tel,WhoisNicTel,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+tel,zq7xabsent.tel,whois.nic.tel,WhoisNicTel,absence,false,"","","",2026-12-23
+temasek,nic.temasek,whois.nic.temasek,WhoisNicTemasek,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+temasek,zq7xabsent.temasek,whois.nic.temasek,WhoisNicTemasek,absence,false,"","","",2026-12-23
+teva,nic.teva,whois.nic.teva,,no_reply,true,,,,2026-12-23
+tf,amazon.tf,whois.nic.tf,WhoisNicTf,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+tf,facebook.tf,whois.nic.tf,WhoisNicTf,undecided,true,"","","",2026-12-23
+tf,google.tf,whois.nic.tf,WhoisNicTf,undecided,true,"","","",2026-12-23
+tf,nic.tf,whois.nic.tf,WhoisNicTf,undecided,true,"","","",2026-12-23
+tf,zq7xabsent.tf,whois.nic.tf,WhoisNicTf,undecided,false,"","","",2026-12-23
+tg,google.tg,whois.nic.tg,WhoisNicTg,record,true,domain created_on expires_on nameservers,"",updated_on,2026-12-23
+tg,zq7xabsent.tg,whois.nic.tg,WhoisNicTg,absence,,"","","",2026-12-23
+th,google.co.th,whois.thnic.co.th,WhoisThnicCoTh,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+th,zq7xabsent.co.th,whois.thnic.co.th,WhoisThnicCoTh,absence,false,"","","",2026-12-23
+thd,nic.thd,whois.nic.thd,WhoisNicThd,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+thd,zq7xabsent.thd,whois.nic.thd,WhoisNicThd,absence,false,"","","",2026-12-23
+theatre,nic.theatre,whois.nic.theatre,WhoisNicTheatre,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+theatre,zq7xabsent.theatre,whois.nic.theatre,WhoisNicTheatre,absence,false,"","","",2026-12-23
+tiaa,nic.tiaa,whois.nic.tiaa,WhoisNicTiaa,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+tiaa,zq7xabsent.tiaa,whois.nic.tiaa,WhoisNicTiaa,absence,false,"","","",2026-12-23
+tickets,nic.tickets,whois.nic.tickets,WhoisNicTickets,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+tickets,zq7xabsent.tickets,whois.nic.tickets,WhoisNicTickets,absence,false,"","","",2026-12-23
+tirol,nic.tirol,whois.nic.tirol,WhoisNicTirol,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+tirol,zq7xabsent.tirol,whois.nic.tirol,WhoisNicTirol,absence,false,"","","",2026-12-23
+tk,google.tk,whois.dot.tk,,no_reply,true,,,,2026-12-23
+tl,google.tl,whois.nic.tl,,no_reply,true,,,,2026-12-23
+tm,google.tm,whois.nic.tm,WhoisNicTm,record,,domain,"",created_on updated_on registrar,2026-12-23
+tm,zq7xabsent.tm,whois.nic.tm,WhoisNicTm,absence,,"","","",2026-12-23
+tmall,nic.tmall,whois.nic.tmall,WhoisNicTmall,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+tmall,zq7xabsent.tmall,whois.nic.tmall,WhoisNicTmall,absence,false,"","","",2026-12-23
+tn,google.tn,whois.ati.tn,WhoisAtiTn,record,true,domain created_on registrar,"",updated_on expires_on,2026-12-23
+tn,zq7xabsent.tn,whois.ati.tn,WhoisAtiTn,absence,,"","","",2026-12-23
+to,google.to,whois.tonicregistry.to,WhoisTonicregistryTo,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+to,zq7xabsent.to,whois.tonicregistry.to,WhoisTonicregistryTo,absence,false,"","","",2026-12-23
+top,nic.top,whois.nic.top,WhoisNicTop,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+top,zq7xabsent.top,whois.nic.top,WhoisNicTop,absence,false,"","","",2026-12-23
+total,nic.total,whois.nic.total,WhoisNicTotal,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+total,zq7xabsent.total,whois.nic.total,WhoisNicTotal,absence,false,"","","",2026-12-23
+tr,google.com.tr,whois.trabis.gov.tr,WhoisTrabisGovTr,record,true,domain created_on expires_on nameservers,"",updated_on,2026-12-23
+tr,zq7xabsent.com.tr,whois.trabis.gov.tr,WhoisTrabisGovTr,absence,,"","","",2026-12-23
+trade,nic.trade,whois.nic.trade,WhoisNicTrade,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+travelers,nic.travelers,whois.nic.travelers,WhoisNicTravelers,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+travelers,zq7xabsent.travelers,whois.nic.travelers,WhoisNicTravelers,absence,false,"","","",2026-12-23
+travelersinsurance,nic.travelersinsurance,whois.nic.travelersinsurance,WhoisNicTravelersinsurance,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+travelersinsurance,zq7xabsent.travelersinsurance,whois.nic.travelersinsurance,WhoisNicTravelersinsurance,absence,false,"","","",2026-12-23
+trust,nic.trust,whois.registry.click,WhoisRegistryClick,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+trust,zq7xabsent.trust,whois.registry.click,WhoisRegistryClick,absence,false,"","","",2026-12-23
+trv,nic.trv,whois.nic.trv,WhoisNicTrv,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+trv,zq7xabsent.trv,whois.nic.trv,WhoisNicTrv,absence,false,"","","",2026-12-23
+tube,nic.tube,whois.nic.tube,WhoisNicTube,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+tube,zq7xabsent.tube,whois.nic.tube,WhoisNicTube,absence,false,"","","",2026-12-23
+tui,nic.tui,whois.nic.tui,WhoisNicTui,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+tui,zq7xabsent.tui,whois.nic.tui,WhoisNicTui,absence,false,"","","",2026-12-23
+tv,google.tv,whois.nic.tv,WhoisNicTv,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+tvs,nic.tvs,whois.nic.tvs,WhoisNicTvs,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+tvs,zq7xabsent.tvs,whois.nic.tvs,WhoisNicTvs,absence,false,"","","",2026-12-23
+tw,google.com.tw,whois.twnic.net.tw,WhoisTwnicNetTw,record,true,domain created_on updated_on expires_on nameservers registrar,updated_on,"",2026-12-23
+tw,zq7xabsent.com.tw,whois.twnic.net.tw,WhoisTwnicNetTw,absence,false,"","","",2026-12-23
+tz,google.co.tz,whois.tznic.or.tz,WhoisTznicOrTz,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+tz,zq7xabsent.co.tz,whois.tznic.or.tz,WhoisTznicOrTz,absence,,"","","",2026-12-23
+ua,google.com.ua,whois.ua,WhoisUa,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ua,zq7xabsent.com.ua,whois.ua,WhoisUa,absence,false,"","","",2026-12-23
+ubank,nic.ubank,whois.nic.ubank,WhoisNicUbank,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ubank,zq7xabsent.ubank,whois.nic.ubank,WhoisNicUbank,absence,false,"","","",2026-12-23
+ubs,nic.ubs,whois.nic.ubs,WhoisNicUbs,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ubs,zq7xabsent.ubs,whois.nic.ubs,WhoisNicUbs,absence,false,"","","",2026-12-23
+ug,google.co.ug,whois.co.ug,WhoisCoUg,record,true,domain created_on expires_on nameservers,"",updated_on registrar,2026-12-23
+ug,zq7xabsent.co.ug,whois.co.ug,WhoisCoUg,absence,,"","","",2026-12-23
+uk,google.co.uk,"",,no_parser,true,,,,2026-12-23
+unicom,nic.unicom,whois.nic.unicom,WhoisNicUnicom,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+unicom,zq7xabsent.unicom,whois.nic.unicom,WhoisNicUnicom,absence,false,"","","",2026-12-23
+uno,nic.uno,whois.nic.uno,WhoisNicUno,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+uno,zq7xabsent.uno,whois.nic.uno,WhoisNicUno,absence,false,"","","",2026-12-23
+ups,nic.ups,whois.nic.ups,WhoisNicUps,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ups,zq7xabsent.ups,whois.nic.ups,WhoisNicUps,absence,false,"","","",2026-12-23
+us,google.us,whois.nic.us,WhoisNicUs,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+uy,antel.com.uy,whois.nic.org.uy,,no_reply,true,,,,2026-12-23
+uy,google.com.uy,whois.nic.org.uy,,no_reply,true,,,,2026-12-23
+uy,nic.uy,whois.nic.org.uy,,no_reply,true,,,,2026-12-23
+uz,google.uz,whois.cctld.uz,WhoisCctldUz,record,true,domain created_on updated_on expires_on nameservers registrar,nameservers,"",2026-12-23
+uz,zq7xabsent.uz,whois.cctld.uz,WhoisCctldUz,absence,,"","","",2026-12-23
+vana,nic.vana,whois.registry.click,WhoisRegistryClick,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+vana,zq7xabsent.vana,whois.registry.click,WhoisRegistryClick,absence,false,"","","",2026-12-23
+vanguard,nic.vanguard,whois.nic.vanguard,WhoisNicVanguard,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+vanguard,zq7xabsent.vanguard,whois.nic.vanguard,WhoisNicVanguard,absence,false,"","","",2026-12-23
+vc,google.vc,whois.identitydigital.services,WhoisIdentitydigitalServices,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+vc,zq7xabsent.vc,whois.identitydigital.services,WhoisIdentitydigitalServices,absence,false,"","","",2026-12-23
+ve,google.co.ve,whois.nic.ve,WhoisNicVe,record,true,domain created_on updated_on expires_on nameservers registrar,updated_on,"",2026-12-23
+ve,zq7xabsent.co.ve,whois.nic.ve,WhoisNicVe,absence,,"","","",2026-12-23
+vegas,nic.vegas,whois.nic.vegas,WhoisNicVegas,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+vegas,zq7xabsent.vegas,whois.nic.vegas,WhoisNicVegas,absence,false,"","","",2026-12-23
+verisign,nic.verisign,whois.nic.verisign,WhoisNicVerisign,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+verisign,zq7xabsent.verisign,whois.nic.verisign,WhoisNicVerisign,absence,,"","","",2026-12-23
+vg,google.vg,whois.nic.vg,WhoisNicVg,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+vg,zq7xabsent.vg,whois.nic.vg,WhoisNicVg,absence,false,"","","",2026-12-23
+vi,google.vi,virgil.nic.vi,,no_reply,true,,,,2026-12-23
+vi,zq7xabsent.vi,virgil.nic.vi,,no_reply,false,,,,2026-12-23
+vig,nic.vig,whois.nic.vig,WhoisNicVig,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+vig,zq7xabsent.vig,whois.nic.vig,WhoisNicVig,absence,false,"","","",2026-12-23
+viking,nic.viking,whois.nic.viking,WhoisNicViking,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+viking,zq7xabsent.viking,whois.nic.viking,WhoisNicViking,absence,false,"","","",2026-12-23
+vip,nic.vip,whois.nic.vip,WhoisNicVip,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+visa,nic.visa,whois.nic.visa,WhoisNicVisa,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+visa,zq7xabsent.visa,whois.nic.visa,WhoisNicVisa,absence,false,"","","",2026-12-23
+viva,nic.viva,whois.nic.viva,WhoisNicViva,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+viva,zq7xabsent.viva,whois.nic.viva,WhoisNicViva,absence,false,"","","",2026-12-23
+vn,google.vn,"",,no_reply,true,,,,2026-12-23
+vodka,nic.vodka,whois.nic.vodka,WhoisNicVodka,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+volvo,nic.volvo,whois.nic.volvo,WhoisNicVolvo,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+volvo,zq7xabsent.volvo,whois.nic.volvo,WhoisNicVolvo,absence,false,"","","",2026-12-23
+voting,nic.voting,whois.nic.voting,,no_reply,true,,,,2026-12-23
+vu,google.vu,whois.dnrs.vu,WhoisDnrsVu,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+walmart,nic.walmart,whois.nic.walmart,WhoisNicWalmart,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+walter,nic.walter,whois.nic.walter,WhoisNicWalter,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+wang,nic.wang,whois.gtld.zdns.cn,WhoisGtldZdnsCn,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+wang,zq7xabsent.wang,whois.gtld.zdns.cn,WhoisGtldZdnsCn,absence,false,"","","",2026-12-23
+webcam,nic.webcam,whois.nic.webcam,WhoisNicWebcam,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+weber,nic.weber,whois.nic.weber,WhoisNicWeber,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+weber,zq7xabsent.weber,whois.nic.weber,WhoisNicWeber,absence,false,"","","",2026-12-23
+website,nic.website,whois.nic.website,WhoisNicWebsite,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+website,zq7xabsent.website,whois.nic.website,WhoisNicWebsite,absence,false,"","","",2026-12-23
+wedding,nic.wedding,whois.nic.wedding,WhoisNicWedding,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+weibo,nic.weibo,whois.nic.weibo,WhoisNicWeibo,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+weibo,zq7xabsent.weibo,whois.nic.weibo,WhoisNicWeibo,absence,false,"","","",2026-12-23
+weir,nic.weir,whois.nic.weir,WhoisNicWeir,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+weir,zq7xabsent.weir,whois.nic.weir,WhoisNicWeir,absence,false,"","","",2026-12-23
+wf,google.wf,whois.nic.wf,WhoisNicWf,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+wf,zq7xabsent.wf,whois.nic.wf,WhoisNicWf,absence,false,"","","",2026-12-23
+whoswho,nic.whoswho,whois.nic.whoswho,WhoisNicWhoswho,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+whoswho,zq7xabsent.whoswho,whois.nic.whoswho,WhoisNicWhoswho,absence,false,"","","",2026-12-23
+wien,nic.wien,whois.nic.wien,WhoisNicWien,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+wien,zq7xabsent.wien,whois.nic.wien,WhoisNicWien,absence,false,"","","",2026-12-23
+wiki,nic.wiki,whois.nic.wiki,WhoisNicWiki,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+win,nic.win,whois.nic.win,WhoisNicWin,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+wme,nic.wme,whois.nic.wme,WhoisNicWme,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+wme,zq7xabsent.wme,whois.nic.wme,WhoisNicWme,absence,false,"","","",2026-12-23
+woodside,nic.woodside,whois.nic.woodside,WhoisNicWoodside,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+work,nic.work,whois.nic.work,WhoisNicWork,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ws,google.ws,whois.website.ws,WhoisWebsiteWs,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+ws,zq7xabsent.ws,whois.website.ws,WhoisWebsiteWs,absence,,"","","",2026-12-23
+wtc,nic.wtc,whois.nic.wtc,WhoisNicWtc,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xerox,nic.xerox,whois.nic.xerox,WhoisNicXerox,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xin,nic.xin,whois.nic.xin,WhoisNicXin,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xin,zq7xabsent.xin,whois.nic.xin,WhoisNicXin,absence,false,"","","",2026-12-23
+xn--11b4c3d,nic.xn--11b4c3d,whois.nic.xn--11b4c3d,WhoisNicXn_11b4c3d,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--11b4c3d,zq7xabsent.xn--11b4c3d,whois.nic.xn--11b4c3d,WhoisNicXn_11b4c3d,absence,,"","","",2026-12-23
+xn--1ck2e1b,nic.xn--1ck2e1b,whois.nic.xn--1ck2e1b,WhoisNicXn_1ck2e1b,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--1ck2e1b,zq7xabsent.xn--1ck2e1b,whois.nic.xn--1ck2e1b,WhoisNicXn_1ck2e1b,absence,false,"","","",2026-12-23
+xn--1qqw23a,nic.xn--1qqw23a,whois.ngtld.cn,WhoisNgtldCn,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--1qqw23a,zq7xabsent.xn--1qqw23a,whois.ngtld.cn,WhoisNgtldCn,absence,false,"","","",2026-12-23
+xn--2scrj9c,nic.xn--2scrj9c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--2scrj9c,zq7xabsent.xn--2scrj9c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--30rr7y,nic.xn--30rr7y,whois.gtld.zdns.cn,WhoisGtldZdnsCn,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--30rr7y,zq7xabsent.xn--30rr7y,whois.gtld.zdns.cn,WhoisGtldZdnsCn,absence,false,"","","",2026-12-23
+xn--3bst00m,nic.xn--3bst00m,whois.gtld.zdns.cn,WhoisGtldZdnsCn,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--3bst00m,zq7xabsent.xn--3bst00m,whois.gtld.zdns.cn,WhoisGtldZdnsCn,absence,false,"","","",2026-12-23
+xn--3ds443g,nic.xn--3ds443g,whois.teleinfo.cn,WhoisTeleinfoCn,record,true,domain created_on updated_on expires_on nameservers registrar,nameservers,"",2026-12-23
+xn--3ds443g,zq7xabsent.xn--3ds443g,whois.teleinfo.cn,WhoisTeleinfoCn,absence,false,"","","",2026-12-23
+xn--3e0b707e,nic.xn--3e0b707e,whois.kr,WhoisKr,reserved,false,"","","",2026-12-23
+xn--3e0b707e,zq7xabsent.xn--3e0b707e,whois.kr,WhoisKr,absence,false,"","","",2026-12-23
+xn--3hcrj9c,nic.xn--3hcrj9c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--3hcrj9c,zq7xabsent.xn--3hcrj9c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--3pxu8k,nic.xn--3pxu8k,whois.nic.xn--3pxu8k,WhoisNicXn_3pxu8k,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--3pxu8k,zq7xabsent.xn--3pxu8k,whois.nic.xn--3pxu8k,WhoisNicXn_3pxu8k,absence,,"","","",2026-12-23
+xn--42c2d9a,nic.xn--42c2d9a,whois.nic.xn--42c2d9a,WhoisNicXn_42c2d9a,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--42c2d9a,zq7xabsent.xn--42c2d9a,whois.nic.xn--42c2d9a,WhoisNicXn_42c2d9a,absence,,"","","",2026-12-23
+xn--45br5cyl,nic.xn--45br5cyl,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--45br5cyl,zq7xabsent.xn--45br5cyl,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--45brj9c,google.xn--45brj9c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--45brj9c,zq7xabsent.xn--45brj9c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--45q11c,nic.xn--45q11c,whois.gtld.zdns.cn,WhoisGtldZdnsCn,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--4dbrk0ce,google.xn--4dbrk0ce,whois.isoc.org.il,WhoisIsocOrgIl,absence,,"","","",2026-12-23
+xn--4dbrk0ce,zq7xabsent.xn--4dbrk0ce,whois.isoc.org.il,WhoisIsocOrgIl,absence,,"","","",2026-12-23
+xn--4gbrim,nic.xn--4gbrim,whois.nic.xn--4gbrim,WhoisNicXn_4gbrim,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--4gbrim,zq7xabsent.xn--4gbrim,whois.nic.xn--4gbrim,WhoisNicXn_4gbrim,absence,false,"","","",2026-12-23
+xn--55qw42g,nic.xn--55qw42g,whois.nic.xn--55qw42g,WhoisNicXn_55qw42g,record,true,domain created_on updated_on expires_on nameservers registrar,domain updated_on expires_on nameservers,"",2026-12-23
+xn--55qw42g,zq7xabsent.xn--55qw42g,whois.nic.xn--55qw42g,WhoisNicXn_55qw42g,absence,false,"","","",2026-12-23
+xn--55qx5d,nic.xn--55qx5d,whois.ngtld.cn,WhoisNgtldCn,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--55qx5d,zq7xabsent.xn--55qx5d,whois.ngtld.cn,WhoisNgtldCn,absence,false,"","","",2026-12-23
+xn--5su34j936bgsg,nic.xn--5su34j936bgsg,whois.nic.xn--5su34j936bgsg,WhoisNicXn_5su34j936bgsg,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--5su34j936bgsg,zq7xabsent.xn--5su34j936bgsg,whois.nic.xn--5su34j936bgsg,WhoisNicXn_5su34j936bgsg,absence,false,"","","",2026-12-23
+xn--6qq986b3xl,nic.xn--6qq986b3xl,whois.gtld.zdns.cn,WhoisGtldZdnsCn,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--80adxhks,nic.xn--80adxhks,whois.nic.xn--80adxhks,WhoisNicXn_80adxhks,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--80adxhks,zq7xabsent.xn--80adxhks,whois.nic.xn--80adxhks,WhoisNicXn_80adxhks,absence,false,"","","",2026-12-23
+xn--80ao21a,xn--80ao21a.xn--80ao21a,whois.nic.kz,WhoisNicKz,absence,,"","","",2026-12-23
+xn--80aqecdr1a,nic.xn--80aqecdr1a,whois.nic.xn--80aqecdr1a,,no_reply,true,,,,2026-12-23
+xn--80asehdb,nic.xn--80asehdb,whois.nic.xn--80asehdb,WhoisNicXn_80asehdb,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--80asehdb,zq7xabsent.xn--80asehdb,whois.nic.xn--80asehdb,WhoisNicXn_80asehdb,absence,false,"","","",2026-12-23
+xn--80aswg,nic.xn--80aswg,whois.nic.xn--80aswg,WhoisNicXn_80aswg,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--80aswg,xn--80aesfpebagmfblc0a.xn--80aswg,whois.nic.xn--80aswg,,no_reply,false,,,,2026-12-23
+xn--80aswg,xn--80aswg.xn--80aswg,whois.nic.xn--80aswg,WhoisNicXn_80aswg,undecided,true,"","","",2026-12-23
+xn--80aswg,xn--d1acpjx3f.xn--80aswg,whois.nic.xn--80aswg,,no_reply,false,,,,2026-12-23
+xn--80aswg,zq7xabsent.xn--80aswg,whois.nic.xn--80aswg,WhoisNicXn_80aswg,undecided,false,"","","",2026-12-23
+xn--8y0a063a,nic.xn--8y0a063a,whois.nic.xn--8y0a063a,WhoisNicXn_8y0a063a,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--8y0a063a,zq7xabsent.xn--8y0a063a,whois.nic.xn--8y0a063a,WhoisNicXn_8y0a063a,absence,false,"","","",2026-12-23
+xn--90a3ac,nic.xn--90a3ac,whois.rnids.rs,WhoisRnidsRs,undecided,,"","","",2026-12-23
+xn--90a3ac,zq7xabsent.xn--90a3ac,whois.rnids.rs,WhoisRnidsRs,undecided,,"","","",2026-12-23
+xn--90ae,xn--90ae.xn--90ae,whois.imena.bg,WhoisImenaBg,undecided,,"","","",2026-12-23
+xn--90ae,zq7xabsent.xn--90ae,whois.imena.bg,WhoisImenaBg,undecided,,"","","",2026-12-23
+xn--90ais,google.xn--90ais,whois.cctld.by,WhoisCctldBy,absence,,"","","",2026-12-23
+xn--9dbq2a,nic.xn--9dbq2a,whois.nic.xn--9dbq2a,WhoisNicXn_9dbq2a,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--9dbq2a,zq7xabsent.xn--9dbq2a,whois.nic.xn--9dbq2a,WhoisNicXn_9dbq2a,absence,,"","","",2026-12-23
+xn--9et52u,nic.xn--9et52u,whois.gtld.zdns.cn,WhoisGtldZdnsCn,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--9krt00a,zq7xabsent.xn--9krt00a,whois.nic.xn--9krt00a,WhoisNicXn_9krt00a,undecided,false,"","","",2026-12-23
+xn--b4w605ferd,nic.xn--b4w605ferd,whois.nic.xn--b4w605ferd,WhoisNicXn_b4w605ferd,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--b4w605ferd,zq7xabsent.xn--b4w605ferd,whois.nic.xn--b4w605ferd,WhoisNicXn_b4w605ferd,absence,false,"","","",2026-12-23
+xn--bck1b9a5dre4c,nic.xn--bck1b9a5dre4c,whois.nic.xn--bck1b9a5dre4c,WhoisNicXn_bck1b9a5dre4c,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--bck1b9a5dre4c,zq7xabsent.xn--bck1b9a5dre4c,whois.nic.xn--bck1b9a5dre4c,WhoisNicXn_bck1b9a5dre4c,absence,false,"","","",2026-12-23
+xn--c1avg,nic.xn--c1avg,whois.nic.xn--c1avg,WhoisNicXn_c1avg,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--c1avg,zq7xabsent.xn--c1avg,whois.nic.xn--c1avg,WhoisNicXn_c1avg,absence,false,"","","",2026-12-23
+xn--c2br7g,nic.xn--c2br7g,whois.nic.xn--c2br7g,WhoisNicXn_c2br7g,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--c2br7g,zq7xabsent.xn--c2br7g,whois.nic.xn--c2br7g,WhoisNicXn_c2br7g,absence,,"","","",2026-12-23
+xn--cck2b3b,nic.xn--cck2b3b,whois.nic.xn--cck2b3b,WhoisNicXn_cck2b3b,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--cck2b3b,zq7xabsent.xn--cck2b3b,whois.nic.xn--cck2b3b,WhoisNicXn_cck2b3b,absence,false,"","","",2026-12-23
+xn--cg4bki,nic.xn--cg4bki,whois.kr,WhoisKr,undecided,true,"","","",2026-12-23
+xn--cg4bki,zq7xabsent.xn--cg4bki,whois.kr,WhoisKr,undecided,false,"","","",2026-12-23
+xn--clchc0ea0b2g2a9gcd,nic.xn--clchc0ea0b2g2a9gcd,whois.ta.sgnic.sg,WhoisTaSgnicSg,undecided,false,"","","",2026-12-23
+xn--clchc0ea0b2g2a9gcd,zq7xabsent.xn--clchc0ea0b2g2a9gcd,whois.ta.sgnic.sg,WhoisTaSgnicSg,undecided,false,"","","",2026-12-23
+xn--czru2d,nic.xn--czru2d,whois.gtld.zdns.cn,WhoisGtldZdnsCn,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--d1acj3b,nic.xn--d1acj3b,whois.nic.xn--d1acj3b,WhoisNicXnD1acj3b,record,true,domain created_on expires_on nameservers registrar,domain,updated_on,2026-12-23
+xn--d1acj3b,zq7xabsent.xn--d1acj3b,whois.nic.xn--d1acj3b,WhoisNicXnD1acj3b,absence,false,"","","",2026-12-23
+xn--d1alf,google.xn--d1alf,whois.marnet.mk,WhoisMarnetMk,absence,,"","","",2026-12-23
+xn--e1a4c,google.xn--e1a4c,whois.eu,WhoisEu,undecided,,"","","",2026-12-23
+xn--e1a4c,zq7xabsent.xn--e1a4c,whois.eu,WhoisEu,undecided,,"","","",2026-12-23
+xn--eckvdtc9d,nic.xn--eckvdtc9d,whois.nic.xn--eckvdtc9d,WhoisNicXn_eckvdtc9d,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--eckvdtc9d,zq7xabsent.xn--eckvdtc9d,whois.nic.xn--eckvdtc9d,WhoisNicXn_eckvdtc9d,absence,false,"","","",2026-12-23
+xn--efvy88h,nic.xn--efvy88h,whois.gtld.zdns.cn,WhoisGtldZdnsCn,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--fct429k,nic.xn--fct429k,whois.nic.xn--fct429k,WhoisNicXn_fct429k,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--fct429k,zq7xabsent.xn--fct429k,whois.nic.xn--fct429k,WhoisNicXn_fct429k,absence,false,"","","",2026-12-23
+xn--fhbei,nic.xn--fhbei,whois.nic.xn--fhbei,WhoisNicXn_fhbei,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--fhbei,zq7xabsent.xn--fhbei,whois.nic.xn--fhbei,WhoisNicXn_fhbei,absence,,"","","",2026-12-23
+xn--fiq228c5hs,nic.xn--fiq228c5hs,whois.teleinfo.cn,WhoisTeleinfoCn,record,true,domain created_on updated_on expires_on nameservers registrar,nameservers,"",2026-12-23
+xn--fiq228c5hs,zq7xabsent.xn--fiq228c5hs,whois.teleinfo.cn,WhoisTeleinfoCn,absence,false,"","","",2026-12-23
+xn--fiq64b,nic.xn--fiq64b,whois.gtld.zdns.cn,WhoisGtldZdnsCn,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--fiqs8s,google.xn--fiqs8s,whois.cnnic.cn,WhoisCnnicCn,record,true,domain created_on expires_on nameservers registrar,domain,updated_on,2026-12-23
+xn--fiqs8s,zq7xabsent.xn--fiqs8s,whois.cnnic.cn,WhoisCnnicCn,absence,,"","","",2026-12-23
+xn--fiqz9s,google.xn--fiqz9s,whois.cnnic.cn,WhoisCnnicCn,record,true,domain created_on expires_on nameservers registrar,domain,updated_on,2026-12-23
+xn--fiqz9s,zq7xabsent.xn--fiqz9s,whois.cnnic.cn,WhoisCnnicCn,absence,,"","","",2026-12-23
+xn--fpcrj9c3d,google.xn--fpcrj9c3d,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--fpcrj9c3d,zq7xabsent.xn--fpcrj9c3d,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--fzys8d69uvgm,nic.xn--fzys8d69uvgm,whois.nic.xn--fzys8d69uvgm,WhoisNicXn_fzys8d69uvgm,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--fzys8d69uvgm,zq7xabsent.xn--fzys8d69uvgm,whois.nic.xn--fzys8d69uvgm,WhoisNicXn_fzys8d69uvgm,absence,false,"","","",2026-12-23
+xn--g2xx48c,nic.xn--g2xx48c,whois.nic.xn--g2xx48c,,no_reply,true,,,,2026-12-23
+xn--gckr3f0f,nic.xn--gckr3f0f,whois.nic.xn--gckr3f0f,WhoisNicXn_gckr3f0f,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--gckr3f0f,zq7xabsent.xn--gckr3f0f,whois.nic.xn--gckr3f0f,WhoisNicXn_gckr3f0f,absence,false,"","","",2026-12-23
+xn--gecrj9c,google.xn--gecrj9c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--gecrj9c,zq7xabsent.xn--gecrj9c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--gk3at1e,nic.xn--gk3at1e,whois.nic.xn--gk3at1e,WhoisNicXn_gk3at1e,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--gk3at1e,zq7xabsent.xn--gk3at1e,whois.nic.xn--gk3at1e,WhoisNicXn_gk3at1e,absence,false,"","","",2026-12-23
+xn--h2breg3eve,nic.xn--h2breg3eve,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--h2breg3eve,zq7xabsent.xn--h2breg3eve,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--h2brj9c,google.xn--h2brj9c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--h2brj9c,zq7xabsent.xn--h2brj9c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--h2brj9c8c,nic.xn--h2brj9c8c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--h2brj9c8c,zq7xabsent.xn--h2brj9c8c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--hxt814e,nic.xn--hxt814e,whois.gtld.zdns.cn,,no_reply,true,,,,2026-12-23
+xn--i1b6b1a6a2e,nic.xn--i1b6b1a6a2e,whois.nic.xn--i1b6b1a6a2e,WhoisNicXn_i1b6b1a6a2e,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--i1b6b1a6a2e,zq7xabsent.xn--i1b6b1a6a2e,whois.nic.xn--i1b6b1a6a2e,WhoisNicXn_i1b6b1a6a2e,absence,false,"","","",2026-12-23
+xn--io0a7i,nic.xn--io0a7i,whois.ngtld.cn,WhoisNgtldCn,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--io0a7i,zq7xabsent.xn--io0a7i,whois.ngtld.cn,WhoisNgtldCn,absence,false,"","","",2026-12-23
+xn--j1aef,nic.xn--j1aef,whois.nic.xn--j1aef,WhoisNicXn_j1aef,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--j1aef,zq7xabsent.xn--j1aef,whois.nic.xn--j1aef,WhoisNicXn_j1aef,absence,,"","","",2026-12-23
+xn--j1amh,google.xn--j1amh,whois.dotukr.com,WhoisDotukrCom,absence,,"","","",2026-12-23
+xn--j6w193g,google.xn--j6w193g,whois.hkirc.hk,WhoisHkircHk,undecided,true,"","","",2026-12-23
+xn--j6w193g,zq7xabsent.xn--j6w193g,whois.hkirc.hk,WhoisHkircHk,absence,,"","","",2026-12-23
+xn--jvr189m,nic.xn--jvr189m,whois.nic.xn--jvr189m,WhoisNicXn_jvr189m,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--jvr189m,zq7xabsent.xn--jvr189m,whois.nic.xn--jvr189m,WhoisNicXn_jvr189m,absence,false,"","","",2026-12-23
+xn--kcrx77d1x4a,nic.xn--kcrx77d1x4a,whois.nic.xn--kcrx77d1x4a,WhoisNicXn_kcrx77d1x4a,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--kprw13d,google.xn--kprw13d,whois.twnic.net.tw,WhoisTwnicNetTw,record,true,domain created_on expires_on nameservers,domain,updated_on,2026-12-23
+xn--kprw13d,zq7xabsent.xn--kprw13d,whois.twnic.net.tw,WhoisTwnicNetTw,absence,,"","","",2026-12-23
+xn--kpry57d,google.xn--kpry57d,whois.twnic.net.tw,WhoisTwnicNetTw,record,true,domain created_on updated_on expires_on nameservers registrar,domain updated_on,"",2026-12-23
+xn--kpry57d,zq7xabsent.xn--kpry57d,whois.twnic.net.tw,WhoisTwnicNetTw,absence,false,"","","",2026-12-23
+xn--kput3i,nic.xn--kput3i,whois.nic.xn--kput3i,WhoisNicXn_kput3i,record,true,domain created_on updated_on expires_on nameservers registrar,nameservers,"",2026-12-23
+xn--kput3i,zq7xabsent.xn--kput3i,whois.nic.xn--kput3i,WhoisNicXn_kput3i,absence,false,"","","",2026-12-23
+xn--l1acc,google.xn--l1acc,whois.mn,,no_reply,,,,,2026-12-23
+xn--lgbbat1ad8j,google.xn--lgbbat1ad8j,whois.nic.dz,WhoisNicDz,absence,,"","","",2026-12-23
+xn--mgb9awbf,google.xn--mgb9awbf,whois.registry.om,WhoisRegistryOm,absence,,"","","",2026-12-23
+xn--mgba3a4f16a,google.xn--mgba3a4f16a,whois.nic.ir,WhoisNicIr,absence,,"","","",2026-12-23
+xn--mgba7c0bbn0a,nic.xn--mgba7c0bbn0a,whois.nic.xn--mgba7c0bbn0a,WhoisNicXn_mgba7c0bbn0a,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--mgbaam7a8h,google.xn--mgbaam7a8h,whois.aeda.net.ae,WhoisAedaNetAe,absence,,"","","",2026-12-23
+xn--mgbab2bd,nic.xn--mgbab2bd,whois.nic.xn--mgbab2bd,WhoisNicXn_mgbab2bd,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--mgbab2bd,zq7xabsent.xn--mgbab2bd,whois.nic.xn--mgbab2bd,WhoisNicXn_mgbab2bd,absence,false,"","","",2026-12-23
+xn--mgbah1a3hjkrd,google.xn--mgbah1a3hjkrd,whois.nic.mr,WhoisNicMr,undecided,,"","","",2026-12-23
+xn--mgbah1a3hjkrd,zq7xabsent.xn--mgbah1a3hjkrd,whois.nic.mr,WhoisNicMr,undecided,,"","","",2026-12-23
+xn--mgbbh1a,nic.xn--mgbbh1a,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--mgbbh1a,zq7xabsent.xn--mgbbh1a,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--mgbbh1a71e,google.xn--mgbbh1a71e,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--mgbbh1a71e,zq7xabsent.xn--mgbbh1a71e,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--mgbca7dzdo,nic.xn--mgbca7dzdo,whois.nic.xn--mgbca7dzdo,WhoisNicXn_mgbca7dzdo,record,,domain,"","",2026-12-23
+xn--mgbca7dzdo,zq7xabsent.xn--mgbca7dzdo,whois.nic.xn--mgbca7dzdo,WhoisNicXn_mgbca7dzdo,absence,,"","","",2026-12-23
+xn--mgbcpq6gpa1a,nic.xn--mgbcpq6gpa1a,whois.bhregistry.bh,WhoisBhregistryBh,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--mgbcpq6gpa1a,zq7xabsent.xn--mgbcpq6gpa1a,whois.bhregistry.bh,WhoisBhregistryBh,absence,false,"","","",2026-12-23
+xn--mgberp4a5d4ar,google.xn--mgberp4a5d4ar,whois.nic.net.sa,WhoisNicNetSa,absence,,"","","",2026-12-23
+xn--mgberp4a5d4ar,zq7xabsent.xn--mgberp4a5d4ar,whois.nic.net.sa,WhoisNicNetSa,absence,,"","","",2026-12-23
+xn--mgbgu82a,google.xn--mgbgu82a,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--mgbgu82a,zq7xabsent.xn--mgbgu82a,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--mgbi4ecexp,nic.xn--mgbi4ecexp,whois.nic.xn--mgbi4ecexp,,no_reply,true,,,,2026-12-23
+xn--mgbtx2b,google.xn--mgbtx2b,whois.cmc.iq,,no_reply,,,,,2026-12-23
+xn--mgbx4cd0ab,google.xn--mgbx4cd0ab,whois.mynic.my,WhoisMynicMy,undecided,,"","","",2026-12-23
+xn--mgbx4cd0ab,zq7xabsent.xn--mgbx4cd0ab,whois.mynic.my,WhoisMynicMy,undecided,,"","","",2026-12-23
+xn--mix891f,google.xn--mix891f,whois.monic.mo,WhoisMonicMo,absence,,"","","",2026-12-23
+xn--mk1bu44c,nic.xn--mk1bu44c,whois.nic.xn--mk1bu44c,WhoisNicXn_mk1bu44c,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--mk1bu44c,zq7xabsent.xn--mk1bu44c,whois.nic.xn--mk1bu44c,WhoisNicXn_mk1bu44c,absence,,"","","",2026-12-23
+xn--mxtq1m,nic.xn--mxtq1m,whois.nic.xn--mxtq1m,WhoisNicXn_mxtq1m,record,true,domain created_on updated_on expires_on nameservers registrar,domain,"",2026-12-23
+xn--mxtq1m,zq7xabsent.xn--mxtq1m,whois.nic.xn--mxtq1m,WhoisNicXn_mxtq1m,absence,false,"","","",2026-12-23
+xn--ngbc5azd,nic.xn--ngbc5azd,whois.nic.xn--ngbc5azd,WhoisNicXn_ngbc5azd,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--ngbe9e0a,nic.xn--ngbe9e0a,whois.nic.xn--ngbe9e0a,WhoisNicXn_ngbe9e0a,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--ngbe9e0a,zq7xabsent.xn--ngbe9e0a,whois.nic.xn--ngbe9e0a,WhoisNicXn_ngbe9e0a,absence,false,"","","",2026-12-23
+xn--ngbrx,nic.xn--ngbrx,whois.nic.xn--ngbrx,WhoisNicXn_ngbrx,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--ngbrx,zq7xabsent.xn--ngbrx,whois.nic.xn--ngbrx,WhoisNicXn_ngbrx,absence,false,"","","",2026-12-23
+xn--nqv7f,nic.xn--nqv7f,whois.nic.xn--nqv7f,WhoisNicXn_nqv7f,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--nqv7f,zq7xabsent.xn--nqv7f,whois.nic.xn--nqv7f,WhoisNicXn_nqv7f,absence,false,"","","",2026-12-23
+xn--nqv7fs00ema,nic.xn--nqv7fs00ema,whois.nic.xn--nqv7fs00ema,WhoisNicXn_nqv7fs00ema,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--nqv7fs00ema,zq7xabsent.xn--nqv7fs00ema,whois.nic.xn--nqv7fs00ema,WhoisNicXn_nqv7fs00ema,absence,false,"","","",2026-12-23
+xn--o3cw4h,nic.xn--o3cw4h,whois.thnic.co.th,WhoisThnicCoTh,absence,false,"","","",2026-12-23
+xn--o3cw4h,zq7xabsent.xn--o3cw4h,whois.thnic.co.th,WhoisThnicCoTh,absence,false,"","","",2026-12-23
+xn--ogbpf8fl,google.xn--ogbpf8fl,whois.tld.sy,,no_reply,,,,,2026-12-23
+xn--p1ai,google.xn--p1ai,whois.tcinet.ru,WhoisTcinetRu,absence,,"","","",2026-12-23
+xn--pgbs0dh,google.xn--pgbs0dh,whois.ati.tn,WhoisAtiTn,undecided,,"","","",2026-12-23
+xn--pgbs0dh,zq7xabsent.xn--pgbs0dh,whois.ati.tn,WhoisAtiTn,undecided,,"","","",2026-12-23
+xn--pssy2u,nic.xn--pssy2u,whois.nic.xn--pssy2u,WhoisNicXn_pssy2u,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--pssy2u,zq7xabsent.xn--pssy2u,whois.nic.xn--pssy2u,WhoisNicXn_pssy2u,absence,,"","","",2026-12-23
+xn--q7ce6a,google.xn--q7ce6a,whois.nic.la,WhoisNicLa,record,,domain,"","",2026-12-23
+xn--q7ce6a,zq7xabsent.xn--q7ce6a,whois.nic.la,WhoisNicLa,absence,,"","","",2026-12-23
+xn--qxa6a,google.xn--qxa6a,whois.eu,WhoisEu,undecided,,"","","",2026-12-23
+xn--qxa6a,zq7xabsent.xn--qxa6a,whois.eu,WhoisEu,undecided,,"","","",2026-12-23
+xn--rovu88b,nic.xn--rovu88b,whois.nic.xn--rovu88b,WhoisNicXn_rovu88b,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--rovu88b,zq7xabsent.xn--rovu88b,whois.nic.xn--rovu88b,WhoisNicXn_rovu88b,absence,false,"","","",2026-12-23
+xn--rvc1e0am3e,nic.xn--rvc1e0am3e,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--rvc1e0am3e,zq7xabsent.xn--rvc1e0am3e,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--s9brj9c,google.xn--s9brj9c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--s9brj9c,zq7xabsent.xn--s9brj9c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--ses554g,nic.xn--ses554g,whois.nic.xn--ses554g,,no_reply,true,,,,2026-12-23
+xn--ses554g,zq7xabsent.xn--ses554g,whois.nic.xn--ses554g,,no_reply,false,,,,2026-12-23
+xn--t60b56a,nic.xn--t60b56a,whois.nic.xn--t60b56a,WhoisNicXn_t60b56a,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--t60b56a,zq7xabsent.xn--t60b56a,whois.nic.xn--t60b56a,WhoisNicXn_t60b56a,absence,,"","","",2026-12-23
+xn--tckwe,nic.xn--tckwe,whois.nic.xn--tckwe,WhoisNicXnTckwe,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--tckwe,zq7xabsent.xn--tckwe,whois.nic.xn--tckwe,WhoisNicXnTckwe,absence,,"","","",2026-12-23
+xn--tiq49xqyj,nic.xn--tiq49xqyj,whois.nic.xn--tiq49xqyj,,no_reply,true,,,,2026-12-23
+xn--vermgensberater-ctb,nic.xn--vermgensberater-ctb,whois.nic.xn--vermgensberater-ctb,WhoisNicXn_vermgensberaterCtb,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--vermgensberater-ctb,zq7xabsent.xn--vermgensberater-ctb,whois.nic.xn--vermgensberater-ctb,WhoisNicXn_vermgensberaterCtb,absence,false,"","","",2026-12-23
+xn--vermgensberatung-pwb,nic.xn--vermgensberatung-pwb,whois.nic.xn--vermgensberatung-pwb,WhoisNicXn_vermgensberatungPwb,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--vermgensberatung-pwb,zq7xabsent.xn--vermgensberatung-pwb,whois.nic.xn--vermgensberatung-pwb,WhoisNicXn_vermgensberatungPwb,absence,false,"","","",2026-12-23
+xn--vuq861b,nic.xn--vuq861b,whois.teleinfo.cn,WhoisTeleinfoCn,record,true,domain created_on updated_on expires_on nameservers registrar,updated_on nameservers,"",2026-12-23
+xn--vuq861b,zq7xabsent.xn--vuq861b,whois.teleinfo.cn,WhoisTeleinfoCn,absence,false,"","","",2026-12-23
+xn--w4r85el8fhu5dnra,nic.xn--w4r85el8fhu5dnra,whois.nic.xn--w4r85el8fhu5dnra,WhoisNicXn_w4r85el8fhu5dnra,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--w4r85el8fhu5dnra,zq7xabsent.xn--w4r85el8fhu5dnra,whois.nic.xn--w4r85el8fhu5dnra,WhoisNicXn_w4r85el8fhu5dnra,absence,false,"","","",2026-12-23
+xn--w4rs40l,nic.xn--w4rs40l,whois.nic.xn--w4rs40l,WhoisNicXn_w4rs40l,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--w4rs40l,zq7xabsent.xn--w4rs40l,whois.nic.xn--w4rs40l,WhoisNicXn_w4rs40l,absence,false,"","","",2026-12-23
+xn--wgbl6a,google.xn--wgbl6a,whois.registry.qa,WhoisRegistryQa,absence,,"","","",2026-12-23
+xn--xhq521b,nic.xn--xhq521b,whois.ngtld.cn,WhoisNgtldCn,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--xhq521b,zq7xabsent.xn--xhq521b,whois.ngtld.cn,WhoisNgtldCn,absence,false,"","","",2026-12-23
+xn--xkc2dl3a5ee0h,google.xn--xkc2dl3a5ee0h,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--xkc2dl3a5ee0h,zq7xabsent.xn--xkc2dl3a5ee0h,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--y9a3aq,google.xn--y9a3aq,whois.amnic.net,WhoisAmnicNet,undecided,,"","","",2026-12-23
+xn--y9a3aq,zq7xabsent.xn--y9a3aq,whois.amnic.net,WhoisAmnicNet,undecided,,"","","",2026-12-23
+xn--yfro4i67o,nic.xn--yfro4i67o,whois.zh.sgnic.sg,WhoisZhSgnicSg,undecided,false,"","","",2026-12-23
+xn--yfro4i67o,zq7xabsent.xn--yfro4i67o,whois.zh.sgnic.sg,WhoisZhSgnicSg,undecided,false,"","","",2026-12-23
+xn--ygbi2ammx,google.xn--ygbi2ammx,whois.pnina.ps,,no_reply,,,,,2026-12-23
+xn--zfr164b,nic.xn--zfr164b,whois.nic.xn--zfr164b,WhoisNicXn_zfr164b,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xn--zfr164b,zq7xabsent.xn--zfr164b,whois.nic.xn--zfr164b,WhoisNicXn_zfr164b,absence,false,"","","",2026-12-23
+xxx,nic.xxx,whois.nic.xxx,WhoisNicXxx,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xyz,nic.xyz,whois.nic.xyz,WhoisNicXyz,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+xyz,zq7xabsent.xyz,whois.nic.xyz,WhoisNicXyz,absence,false,"","","",2026-12-23
+yachts,nic.yachts,whois.nic.yachts,WhoisNicYachts,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+yachts,zq7xabsent.yachts,whois.nic.yachts,WhoisNicYachts,absence,false,"","","",2026-12-23
+yahoo,nic.yahoo,whois.nic.yahoo,WhoisNicYahoo,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+yahoo,zq7xabsent.yahoo,whois.nic.yahoo,WhoisNicYahoo,absence,false,"","","",2026-12-23
+yandex,nic.yandex,whois.nic.yandex,WhoisNicYandex,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+yandex,zq7xabsent.yandex,whois.nic.yandex,WhoisNicYandex,absence,false,"","","",2026-12-23
+ye,google.com.ye,whois.y.net.ye,,no_reply,,,,,2026-12-23
+ye,google.ye,whois.y.net.ye,WhoisYNetYe,record,true,domain created_on updated_on expires_on nameservers registrar,created_on expires_on,"",2026-12-23
+ye,zq7xabsent.ye,whois.y.net.ye,WhoisYNetYe,absence,false,"","","",2026-12-23
+yoga,nic.yoga,whois.nic.yoga,WhoisNicYoga,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+yt,google.yt,whois.nic.yt,WhoisNicYt,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+yt,zq7xabsent.yt,whois.nic.yt,WhoisNicYt,absence,false,"","","",2026-12-23
+yun,nic.yun,whois.teleinfo.cn,WhoisTeleinfoCn,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+yun,zq7xabsent.yun,whois.teleinfo.cn,WhoisTeleinfoCn,absence,false,"","","",2026-12-23
+zero,nic.zero,whois.nic.zero,WhoisNicZero,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+zero,zq7xabsent.zero,whois.nic.zero,WhoisNicZero,absence,false,"","","",2026-12-23
+zm,google.co.zm,whois.zicta.zm,,no_reply,true,,,,2026-12-23
+zuerich,nic.zuerich,whois.nic.zuerich,WhoisNicZuerich,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+zuerich,zq7xabsent.zuerich,whois.nic.zuerich,WhoisNicZuerich,absence,false,"","","",2026-12-23

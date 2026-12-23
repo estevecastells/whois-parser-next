@@ -31,7 +31,7 @@ describe Whois::Parsers::WhoisNicTel, "status_available.expected" do
   end
   describe "#status" do
     it do
-      expect(subject.status).to eq(nil)
+      expect(subject.status).to eq(:available)
     end
   end
   describe "#available?" do

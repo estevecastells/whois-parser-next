@@ -52,7 +52,11 @@ describe Whois::Parsers::BaseIcannRegistry do
     "Domain not found.", "Not found: example.test", "No Data Found", "No matching record.",
     'No match for "EXAMPLE.TEST".', "This domain name has not been registered.",
     "The queried object does not exist: DOMAIN NOT FOUND", "The queried object does not exist: No Object Found",
-    ">>> Domain example.test is available for registration"
+    ">>> Domain example.test is available for registration", "%% NOT FOUND", "The domain has not been registered.",
+    "The queried object does not exist", "The queried object does not exist: example.test",
+    "The queried object does not exist: example.test (No matching record.)",
+    "The queried object does not exist: (Search Type) domain (Search Keyword) example.test",
+    "Domain Name: example.test\nDomain Status: free", "Available\n\n\nNo information was found matching that query."
   ].each do |text|
     it "reads #{text.inspect} as available only on a reliable host" do
       expect(parse("#{text}\n").status).to eq(:available)
