@@ -15,6 +15,9 @@
 # makes no request: get the replies with paced lookups, and keep them out of
 # the repository, since they can have personal data.
 #
+# With --previous, the output keeps the rows of an earlier CSV for the domains
+# without a new reply.
+#
 # The output has no reply text. The outcome of each row is one of:
 #
 #   record       the parser reports a registration, and so does the other source
@@ -153,6 +156,7 @@ if $PROGRAM_NAME == __FILE__
   OptionParser.new do |parser|
     parser.on('--hosts CSV') { |value| options[:hosts] = value }
     parser.on('--date DATE') { |value| options[:date] = value }
+    parser.on('--previous CSV') { |value| options[:previous] = value }
     parser.on('--output CSV') { |value| options[:output] = value }
   end.parse!
 
@@ -165,12 +169,18 @@ if $PROGRAM_NAME == __FILE__
   end
 
   rows = replies.values.map { |reply| LiveValidation.row(reply, hosts[reply['domain'].split('.').last.downcase].to_s, options.fetch(:date)) }
+  if options[:previous]
+    replied = rows.reject { |row| row[4] == 'no_reply' }.map { |row| row[1] }
+    kept = CSV.read(options[:previous], headers: true).reject { |row| replied.include?(row['domain']) }
+    rows.reject! { |row| kept.any? { |old| old['domain'] == row[1] } }
+    rows += kept.map { |row| row.fields.map { |value| { 'true' => true, 'false' => false }.fetch(value, value) } }
+  end
   csv = CSV.generate_line(LiveValidation::HEADERS) + rows.sort_by { |row| row[0, 2] }.map { |row| CSV.generate_line(row) }.join
   options[:output] ? File.write(options[:output], csv) : print(csv)
 
   tally = rows.map { |row| row[4] }.tally
   records = rows.select { |row| row[4] == 'record' }
   warn "#{rows.size} domains, #{rows.map(&:first).uniq.size} TLDs: #{tally.sort.map { |name, count| "#{name} #{count}" }.join(', ')}"
-  warn "#{records.count { |row| row[7].empty? }} of #{records.size} records match in every compared field"
+  warn "#{records.count { |row| row[7].to_s.empty? }} of #{records.size} records match in every compared field"
   exit 1 if tally['error'] || rows.any? { |row| row[4] == 'conflict' && row[5] == false }
 end

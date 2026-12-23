@@ -293,4 +293,24 @@ ruby scripts/build_icann_hosts.rb \
   docs/audits/data/live-whois-observations-2026-12-23.csv
 ```
 
-Add new files for a later date instead of changing these.
+Add new files for a later date instead of changing these. To get the pending
+replies from a machine with access to port 43, and add them to a new file:
+
+```shell
+ruby scripts/collect_live_whois.rb \
+  --hosts docs/audits/data/iana-whois-hosts-2026-12-23.csv \
+  --observations docs/audits/data/live-whois-observations-2026-12-23.csv \
+  --output tmp/whois-replies.ndjson
+ruby scripts/validate_live_whois.rb \
+  --hosts docs/audits/data/iana-whois-hosts-2026-12-23.csv \
+  --previous docs/audits/data/live-whois-observations-2026-12-23.csv \
+  --date YYYY-MM-DD \
+  --output docs/audits/data/live-whois-observations-YYYY-MM-DD.csv \
+  tmp/whois-replies.ndjson
+ruby scripts/build_icann_hosts.rb \
+  docs/audits/data/iana-whois-hosts-2026-12-23.csv \
+  docs/audits/data/live-whois-observations-YYYY-MM-DD.csv
+```
+
+Then point `spec/whois/parsers/iana_hosts_spec.rb` to the new file. The
+collector waits between queries to a host and stops when the host refuses them.
