@@ -2,6 +2,32 @@
 
 This project uses [Semantic Versioning 2.0.0](http://semver.org/).
 
+#### Unreleased
+
+- SAFETY: About 80 host parsers no longer answer registered or available to an
+  empty reply, a refusal, a rate limit, an error or a web page. They now need a
+  response with the shape of a record, or the text of the registry for a missing
+  domain. The status of any other text is `:unknown`.
+- SAFETY: `.tf`, `.rugby` and `.xn--80aswg` no longer report availability. On
+  2026-12-23 their servers answered "not found" for registered domains.
+- ADDED: Every WHOIS host published by IANA on 2026-12-23 (740 hosts, 822 TLDs)
+  has a parser. The 427 hosts without a file of their own use a shared parser of
+  the ICANN record, which reports availability only on the 270 hosts that
+  returned a real record in the audit.
+- ADDED: When a registry moves to the ICANN record on the same host, the
+  properties that the previous layout can't find are read from the record.
+- ADDED: More properties (domain, dates, registrar or nameservers) in the parsers
+  of about 60 ccTLD hosts, for the layouts that their servers use now.
+- CHANGED: Some properties that raised `Whois::AttributeNotSupported` in those
+  parsers now return a value, or `nil` when the reply doesn't have it.
+- FIXED: `whois.nic.bank` no longer overflows the stack with a reply that it
+  doesn't recognize, and `whois.ati.tn` returns all the nameservers.
+- TESTED: New specs check every host with 15 kinds of replies without a record,
+  read every fixture, and compare the list of hosts with the dated IANA data.
+  `scripts/validate_live_whois.rb` compares real replies with a second source.
+- EVIDENCE: The [2026-12-23 audit](docs/audits/iana-whois-coverage-2026-12-23.md)
+  got a real record from 555 of the 822 TLDs. It lists what could not be observed.
+
 #### Release 0.4.10 (2026-11-02)
 
 - SAFETY: A response no longer keeps a scanner looping forever. A reply cut

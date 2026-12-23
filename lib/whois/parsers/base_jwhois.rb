@@ -39,6 +39,11 @@ module Whois
         status == :registered
       end
 
+      # The contacts have their own date, in the sections below the domain.
+      property_supported :updated_on do
+        parse_time(content_for_scanner[/^domain:.*\n(?:(?!\[|domain:).+\n)*?changed:[ \t]*(\S.*)$/i, 1])
+      end
+
       property_supported :nameservers do
         content_for_scanner.scan(/^nameserver:\s*(\S+)\s*$/i).flatten.map do |name|
           Parser::Nameserver.new(name: name.downcase)

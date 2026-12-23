@@ -272,3 +272,25 @@ registry-domain requests. The 327 requests whose final labels were
 undelegated remain excluded from that denominator; they are not WHOIS
 availability results. Keep the pinned baseline CSV and the earlier snapshot
 unchanged.
+
+## IANA hosts and live observations, 2026-12-23
+
+[`iana-whois-hosts-2026-12-23.csv`](iana-whois-hosts-2026-12-23.csv) has the
+WHOIS host and the RDAP server that IANA published for each TLD, and
+[`live-whois-observations-2026-12-23.csv`](live-whois-observations-2026-12-23.csv)
+has the outcome of replaying real replies through the parsers. The
+[audit](../iana-whois-coverage-2026-12-23.md) explains the result and its limits.
+The replies are not in the repository. With replies saved as one JSON object for
+each line:
+
+```shell
+ruby scripts/validate_live_whois.rb \
+  --hosts docs/audits/data/iana-whois-hosts-2026-12-23.csv \
+  --date 2026-12-23 \
+  --output docs/audits/data/live-whois-observations-2026-12-23.csv replies.ndjson
+ruby scripts/build_icann_hosts.rb \
+  docs/audits/data/iana-whois-hosts-2026-12-23.csv \
+  docs/audits/data/live-whois-observations-2026-12-23.csv
+```
+
+Add new files for a later date instead of changing these.

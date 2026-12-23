@@ -37,7 +37,13 @@ module Whois
 
       # Reads the keys padded with dots of the current layout.
       tokenizer :scan_keyvalue do
-        super() && (@tmp["_section"] ? @ast[@tmp["_section"]] : @ast).transform_keys! { |key| key.sub(/\.+\z/, "") }
+        # A repeated key must reach the base tokenizer without its dots, to be
+        # added to the previous values.
+        if @input.scan(/([^\n:]+?)\.*[ \t]*:(.*?)(?:\n|\z)/)
+          key, value = @input[1].strip, @input[2].strip
+          target = @tmp["_section"] ? (@ast[@tmp["_section"]] ||= {}) : @ast
+          target[key] = target.key?(key) ? Array.wrap(target[key]) << value : value
+        end
       end
 
     end

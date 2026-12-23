@@ -27,6 +27,7 @@ module Whois
 
       property_matched :expires_on, /^Expiration date\.*:[ \t]*(\S.*)$/
 
+      property_matched :registrar, /^Current Registrar\.*:[ \t]*(\S.*)$/i
       property_matched :domain, /^Domain Name\.*:[ \t]*(\S+)/
 
       property_supported :status do
