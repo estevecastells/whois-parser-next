@@ -25,6 +25,8 @@ module Whois
     class WhoisKg < Base
       include RegistryResponseSafety
 
+      property_matched :domain, /^Domain[ \t]+(\S+\.\S+)/
+
       property_supported :status do
         if available?
           :available

@@ -19,9 +19,11 @@ module Whois
     #   The Example parser for the list of all available methods.
     #
     class WhoisNicTf < BaseNicFr
-      # AFNIC uses this compact marker for a missing .tf object.
+      # This server answers `%% NOT FOUND` for registered domains too, such as
+      # nic.tf or amazon.tf (observed on 2026-12-23), so its replies can't prove
+      # that a domain is available.
       property_supported :available? do
-        !!(content_for_scanner =~ /^(?:%% NOT FOUND|%% No entries found in the AFNIC Database\.)\s*$/i)
+        false
       end
     end
 

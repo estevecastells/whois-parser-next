@@ -8,6 +8,7 @@
 
 
 require_relative 'base'
+require_relative 'registration_shape'
 
 
 module Whois
@@ -23,6 +24,7 @@ module Whois
     #   The Example parser for the list of all available methods.
     #
     class WhoisNicName < Base
+      include RegistrationShape
 
       property_matched :domain, /^\s*Domain Name:[ \t]*(\S+)/i
 
@@ -63,6 +65,8 @@ module Whois
           Parser::Nameserver.new(:name => name.downcase)
         end
       end
+
+      icann_record_properties
 
     end
 

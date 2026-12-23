@@ -8,6 +8,7 @@
 
 
 require_relative 'base'
+require_relative 'registration_shape'
 
 
 module Whois
@@ -23,6 +24,7 @@ module Whois
     #   The Example parser for the list of all available methods.
     #
     class WhoisNicAt < Base
+      include RegistrationShape
 
       property_matched :created_on, /^registered:[ \t]+(.+)$/
       property_matched :registrar, /^registrar:[ \t]+(.+?)[ \t]*(?:\(.*\))?[ \t]*$/

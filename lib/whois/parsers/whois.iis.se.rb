@@ -9,6 +9,7 @@
 
 require_relative 'base'
 require_relative 'base_iisse'
+require_relative 'registration_shape'
 
 
 module Whois
@@ -20,6 +21,7 @@ module Whois
     #   The Example parser for the list of all available methods.
     #
     class WhoisIisSe < BaseIisse
+      include RegistrationShape
     end
 
   end

@@ -45,6 +45,8 @@ module Whois
       # @see http://www.nominet.org.uk/registrars/systems/data/regstatus/
       # @see http://www.nominet.org.uk/registrants/maintain/renew/status/
       #
+      property_matched :domain, /^[ \t]*Domain(?: Name)?[ \t]*:[ \t]*\n?[ \t]*([^\s:]+\.[^\s:]+)/i
+
       property_supported :status do
         body = content_for_scanner
         absence_markers = body.lines.count do |line|

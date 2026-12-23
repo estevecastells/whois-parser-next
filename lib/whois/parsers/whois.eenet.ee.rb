@@ -8,6 +8,7 @@
 
 
 require_relative 'base'
+require_relative 'registration_shape'
 
 
 module Whois
@@ -25,6 +26,9 @@ module Whois
     #             This parser only exists for BC.
     #
     class WhoisEenetEe < Base
+      include RegistrationShape
+
+      property_matched :domain, /^[ \t]*Domain(?: Name)?[ \t]*:[ \t]*\n?[ \t]*([^\s:]+\.[^\s:]+)/i
 
       property_supported :status do
         if available?

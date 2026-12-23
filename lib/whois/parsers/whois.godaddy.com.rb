@@ -8,6 +8,7 @@
 
 
 require_relative 'base_icann_compliant'
+require_relative 'registration_shape'
 
 
 module Whois
@@ -19,6 +20,7 @@ module Whois
     #   The Example parser for the list of all available methods.
     #
     class WhoisGodaddyCom < BaseIcannCompliant
+      include RegistrationShape
 
       # The server is contacted only in case of a registered domain.
       property_supported :available? do

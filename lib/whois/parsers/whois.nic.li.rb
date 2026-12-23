@@ -28,6 +28,8 @@ module Whois
     class WhoisNicLi < Base
       include RegistryResponseSafety
 
+      property_matched :domain, /^[ \t]*Domain(?: Name)?[ \t]*:[ \t]*\n?[ \t]*([^\s:]+\.[^\s:]+)/i
+
       property_supported :status do
         if available?
           :available

@@ -25,6 +25,8 @@ module Whois
         status == :registered
       end
 
+      icann_record_properties
+
       private
 
       def registered_evidence?

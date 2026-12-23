@@ -8,6 +8,7 @@
 
 
 require_relative 'base_shared3'
+require_relative 'registration_shape'
 
 
 module Whois
@@ -19,6 +20,7 @@ module Whois
     #   The Example parser for the list of all available methods.
     #
     class WhoisNicGd < BaseShared3
+      include RegistrationShape
 
       property_supported :available? do
         super() || content_for_scanner.match?(/^The queried object does not exist:\s*DOMAIN NOT FOUND\s*$/i)

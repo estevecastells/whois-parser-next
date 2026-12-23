@@ -8,6 +8,7 @@
 
 
 require_relative 'base'
+require_relative 'registration_shape'
 require 'whois/scanners/whois.audns.net.au.rb'
 
 
@@ -20,6 +21,7 @@ module Whois
     #   The Example parser for the list of all available methods.
     #
     class WhoisAudnsNetAu < Base
+      include RegistrationShape
       include Scanners::Scannable
 
       self.scanner = Scanners::WhoisAudnsNetAu

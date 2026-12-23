@@ -28,6 +28,8 @@ module Whois
     class WhoisNicSl < Base
       include RegistryResponseSafety
 
+      property_matched :domain, /^[ \t]*Domain(?: Name)?[ \t]*:[ \t]*\n?[ \t]*([^\s:]+\.[^\s:]+)/i
+
       property_supported :status do
         if available?
           :available
@@ -73,6 +75,8 @@ module Whois
           Parser::Nameserver.new(:name => name.downcase)
         end
       end
+
+      icann_record_properties
 
     end
 

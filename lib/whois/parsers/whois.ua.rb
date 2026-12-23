@@ -8,6 +8,7 @@
 
 
 require_relative 'base'
+require_relative 'registration_shape'
 
 
 module Whois
@@ -15,6 +16,7 @@ module Whois
 
     # Parser for the whois.ua server.
     class WhoisUa < Base
+      include RegistrationShape
 
       class Uaepp
         attr_reader :parent, :content

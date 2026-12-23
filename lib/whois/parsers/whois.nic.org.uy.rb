@@ -8,6 +8,7 @@
 
 
 require_relative 'base'
+require_relative 'registration_shape'
 
 
 module Whois
@@ -23,6 +24,7 @@ module Whois
     #   The Example parser for the list of all available methods.
     #
     class WhoisNicOrgUy < Base
+      include RegistrationShape
 
       property_supported :status do
         if content_for_scanner =~ /Estatus del dominio: (.+?)\n/

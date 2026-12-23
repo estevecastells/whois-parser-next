@@ -8,6 +8,7 @@
 
 
 require_relative 'base'
+require_relative 'registration_shape'
 require 'whois/scanners/iana'
 
 
@@ -16,10 +17,13 @@ module Whois
 
     # Parser for the whois.iana.org server.
     class WhoisIanaOrg < Base
+      include RegistrationShape
       include Scanners::Scannable
 
       self.scanner = Scanners::Iana
 
+
+      property_matched :domain, /^[ \t]*Domain(?: Name)?[ \t]*:[ \t]*\n?[ \t]*([^\s:]+\.[^\s:]+)/i
 
       property_supported :status do
         if available?

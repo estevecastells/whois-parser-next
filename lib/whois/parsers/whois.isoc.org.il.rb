@@ -28,6 +28,8 @@ module Whois
     class WhoisIsocOrgIl < Base
       include RegistryResponseSafety
 
+      property_matched :domain, /^[ \t]*Domain(?: Name)?[ \t]*:[ \t]*\n?[ \t]*([^\s:]+\.[^\s:]+)/i
+
       property_supported :status do
         names = content_for_scanner.scan(/^domain:[ \t]*(.+)$/i).flatten.map(&:strip)
         states = content_for_scanner.scan(/^status:[ \t]*(.+)$/i).flatten.map { |value| value.strip.downcase }

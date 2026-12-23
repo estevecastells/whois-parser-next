@@ -28,6 +28,8 @@ module Whois
     class WhoisNicSm < Base
       include RegistryResponseSafety
 
+      property_matched :domain, /^[ \t]*Domain(?: Name)?[ \t]*:[ \t]*\n?[ \t]*([^\s:]+\.[^\s:]+)/i
+
       property_supported :status do
         if content_for_scanner =~ /Status:\s+(.+?)\n/
           case ::Regexp.last_match(1).downcase

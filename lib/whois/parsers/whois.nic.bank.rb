@@ -3,16 +3,8 @@ require_relative 'base_icann_compliant'
 module Whois
   class Parsers
     class WhoisNicBank < BaseIcannCompliant
-      property_supported :status do
-        if no_data_found?
-          :available
-        else
-          super()
-        end
-      end
-
       property_supported :available? do
-        status == :available
+        no_data_found? || super()
       end
 
       property_supported :registered? do
