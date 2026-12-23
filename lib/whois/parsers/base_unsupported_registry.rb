@@ -7,6 +7,10 @@ module Whois
     # the requested TLD. It must never infer either availability or a
     # registration from that denial response.
     class BaseUnsupportedRegistry < Base
+      # The registry may start to answer with records at any time.
+      self.icann_record_verdict = true
+      IcannRecord::PROPERTIES.each_key { |property| property_supported(property) { nil } }
+
       property_supported :status do
         :unknown
       end

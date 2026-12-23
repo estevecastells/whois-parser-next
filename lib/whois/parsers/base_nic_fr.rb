@@ -18,6 +18,10 @@ module Whois
     # @abstract
     class BaseNicFr < Base
 
+      property_supported :domain do
+        content_for_scanner[/^domain:\s+(\S+)/, 1]
+      end
+
       property_supported :status do
         if available?
           :available
@@ -53,23 +57,20 @@ module Whois
 
 
       property_supported :created_on do
-        if content_for_scanner =~ /created:\s+(.+)\n/
-          d, m, y = ::Regexp.last_match(1).split("/")
-          parse_time("#{y}-#{m}-#{d}")
-        end
+        parse_time(content_for_scanner[/^created:\s+(.+)\n/, 1])
       end
 
       property_supported :updated_on do
-        if content_for_scanner =~ /last-update:\s+(.+)\n/
-          d, m, y = ::Regexp.last_match(1).split("/")
-          parse_time("#{y}-#{m}-#{d}")
-        end
+        parse_time(content_for_scanner[/^last-update:\s+(.+)\n/, 1])
       end
 
       property_supported :expires_on do
-        if content_for_scanner =~ /Expiry Date:\s+(.+)\n/
-          d, m, y = ::Regexp.last_match(1).split("/")
-          parse_time("#{y}-#{m}-#{d}")
+        parse_time(content_for_scanner[/^Expiry Date:\s+(.+)\n/, 1])
+      end
+
+      property_supported :registrar do
+        if (name = content_for_scanner[/^registrar:\s+(\S.*)\n/, 1])
+          Parser::Registrar.new(name: name, organization: name, url: content_for_scanner[/^website:\s+(\S+)/, 1])
         end
       end
 
@@ -139,7 +140,7 @@ module Whois
           end
         end
 
-        updated_on = values["changed"] ? Time.utc(*values["changed"].split(" ").first.split("/").reverse) : nil
+        updated_on = parse_time(values["changed"]&.split(" ")&.first)
 
         Parser::Contact.new({
           :type         => type,
