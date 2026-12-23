@@ -2,7 +2,7 @@
 
 This project uses [Semantic Versioning 2.0.0](http://semver.org/).
 
-#### Unreleased
+#### Release 0.4.11 (2026-12-23)
 
 - SAFETY: About 80 host parsers no longer answer registered or available to an
   empty reply, a refusal, a rate limit, an error or a web page. They now need a
