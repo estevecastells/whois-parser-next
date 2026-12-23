@@ -5,7 +5,7 @@ module Whois
   class Parsers
     class WhoisNicMr < BaseCocca2
       include CoccaEppStatus
-      CURRENT_COCCA_SUFFIX = "mr".freeze
+      CURRENT_COCCA_SUFFIX = "(?:mr|xn--mgbah1a3hjkrd)".freeze
 
       property_supported(:status) { current_cocca_status || :unknown }
       property_supported(:available?) { status == :available }

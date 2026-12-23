@@ -442,6 +442,7 @@ module Whois
       # Hosts whose text for a missing domain can be trusted.
       # See {BaseIcannRegistry.absence_reliable}.
       RELIABLE = %w[
+        whois.ande.gov.gn
         whois.bhregistry.bh
         whois.dmdomains.dm
         whois.gtld.zdns.cn
@@ -496,6 +497,7 @@ module Whois
         whois.nic.blackfriday
         whois.nic.blockbuster
         whois.nic.bloomberg
+        whois.nic.bm
         whois.nic.bms
         whois.nic.bnpparibas
         whois.nic.boats
@@ -782,6 +784,7 @@ module Whois
         whois.nic.xn--55qw42g
         whois.nic.xn--5su34j936bgsg
         whois.nic.xn--80asehdb
+        whois.nic.xn--80aswg
         whois.nic.xn--8y0a063a
         whois.nic.xn--9dbq2a
         whois.nic.xn--b4w605ferd

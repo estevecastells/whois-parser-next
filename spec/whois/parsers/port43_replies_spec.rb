@@ -46,6 +46,7 @@ describe Whois::Parsers, "port 43 replies" do
     "whois.nic.ooo" => "The queried object does not exist: DOMAIN NOT FOUND",
     "whois.nic.skin" => "The queried object does not exist: DOMAIN NOT FOUND",
     "whois.nic.sport" => "The queried object does not exist: no matching objects found",
+    "whois.nic.tf" => "%%\n%% NOT FOUND",
     "whois.nic.tel" => "The queried object does not exist: no matching objects found",
     "whois.nic.xin" => "Domain not found.",
     "whois.ngtld.cn" => "The queried object does not exist: absent.xn--55qx5d (No matching record.)"
@@ -136,6 +137,49 @@ describe Whois::Parsers, "port 43 replies" do
       - KISA/KRNIC WHOIS Service -
     WHOIS
     expect(verdict(parser)).to eq([:reserved, false, false])
+  end
+
+  it "reads a restricted name of .ir as reserved" do
+    parser = parse("whois.nic.ir", <<~WHOIS)
+      % This is the IRNIC Whois server v2.0.0.
+
+      % Information related to 'example.ir'
+
+      domain:\t\texample.ir
+      ascii:\t\texample.ir
+      remarks:\tThis domain is only available for registration under certain conditions
+      source:\t\tIRNIC
+    WHOIS
+    expect(verdict(parser)).to eq([:reserved, false, false])
+  end
+
+  it "reads the registrar, the nameservers and the last update of .mc" do
+    parser = parse("whois.nic.mc", <<~WHOIS)
+      >> Welcome to the NIC Monaco Whois server.
+      Domain             : EXAMPLE.MC
+      Status             : ACTIVE
+      Registrar          : Example Registrar
+
+      nserver            : ns1.example.test
+      nserver            : ns2.example.test
+
+      Created            : 2007-01-08T11:06:00Z
+      Expires on         : 2027-01-08
+      Last update        : 2026-01-08T00:10:01Z
+
+      Registrar          : Example Registrar
+      Registrar          : 1 Example Street
+      >>>> Last update of WHOIS Database : 2026-12-23T09:00:00Z <<<<
+    WHOIS
+    expect(verdict(parser)).to eq([:registered, true, false])
+    expect(parser.registrar.name).to eq("Example Registrar")
+    expect(parser.nameservers.map(&:name)).to eq(%w[ns1.example.test ns2.example.test])
+    expect(day[parser.updated_on]).to eq("2026-01-08")
+  end
+
+  it "reads the absence of the internationalized TLD of Mauritania" do
+    parser = parse("whois.nic.mr", "Domain Name: absent.xn--mgbah1a3hjkrd\nThe queried object does not exist: No Object Found\n")
+    expect(verdict(parser)).to eq([:available, false, true])
   end
 
   it "reads the dates and the registrar of .il" do

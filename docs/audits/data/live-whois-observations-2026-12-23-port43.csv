@@ -184,8 +184,9 @@ blog,nic.blog,whois.nic.blog,WhoisNicBlog,record,true,domain created_on updated_
 blog,zq7xabsent.blog,whois.nic.blog,WhoisNicBlog,absence,false,"","","",2026-12-23
 bloomberg,nic.bloomberg,whois.nic.bloomberg,WhoisNicBloomberg,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 bloomberg,zq7xabsent.bloomberg,whois.nic.bloomberg,WhoisNicBloomberg,absence,false,"","","",2026-12-23
-bm,google.bm,whois.nic.bm,WhoisNicBm,undecided,false,"","","",2026-12-23
-bm,zq7xabsent.bm,whois.nic.bm,WhoisNicBm,undecided,false,"","","",2026-12-23
+bm,google.bm,whois.nic.bm,WhoisNicBm,absence,false,"","","",2026-12-23
+bm,nic.bm,whois.nic.bm,WhoisNicBm,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+bm,zq7xabsent.bm,whois.nic.bm,WhoisNicBm,absence,false,"","","",2026-12-23
 bms,nic.bms,whois.nic.bms,WhoisNicBms,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 bms,zq7xabsent.bms,whois.nic.bms,WhoisNicBms,absence,false,"","","",2026-12-23
 bmw,nic.bmw,whois.nic.bmw,WhoisNicBmw,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
@@ -507,8 +508,9 @@ gl,google.gl,whois.nic.gl,WhoisNicGl,record,true,domain created_on updated_on ex
 gl,zq7xabsent.gl,whois.nic.gl,WhoisNicGl,absence,,"","","",2026-12-23
 gmx,nic.gmx,whois.nic.gmx,WhoisNicGmx,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 gmx,zq7xabsent.gmx,whois.nic.gmx,WhoisNicGmx,absence,false,"","","",2026-12-23
-gn,google.gn,whois.ande.gov.gn,WhoisAndeGovGn,undecided,,"","","",2026-12-23
-gn,zq7xabsent.gn,whois.ande.gov.gn,WhoisAndeGovGn,undecided,,"","","",2026-12-23
+gn,google.gn,whois.ande.gov.gn,WhoisAndeGovGn,absence,,"","","",2026-12-23
+gn,nic.gn,whois.ande.gov.gn,WhoisAndeGovGn,record,,domain,"","",2026-12-23
+gn,zq7xabsent.gn,whois.ande.gov.gn,WhoisAndeGovGn,absence,,"","","",2026-12-23
 godaddy,nic.godaddy,whois.nic.godaddy,WhoisNicGodaddy,refused,true,"","","",2026-12-23
 goodyear,nic.goodyear,whois.nic.goodyear,WhoisNicGoodyear,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 goodyear,zq7xabsent.goodyear,whois.nic.goodyear,WhoisNicGoodyear,absence,false,"","","",2026-12-23
@@ -753,6 +755,7 @@ mango,zq7xabsent.mango,whois.nic.mango,WhoisNicMango,absence,false,"","","",2026
 marriott,nic.marriott,whois.nic.marriott,WhoisNicMarriott,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 marriott,zq7xabsent.marriott,whois.nic.marriott,WhoisNicMarriott,absence,false,"","","",2026-12-23
 mc,google.mc,whois.nic.mc,WhoisNicMc,undecided,,"","","",2026-12-23
+mc,nic.mc,whois.nic.mc,WhoisNicMc,record,,domain,"","",2026-12-23
 mc,zq7xabsent.mc,whois.nic.mc,WhoisNicMc,absence,,"","","",2026-12-23
 mckinsey,nic.mckinsey,whois.nic.mckinsey,WhoisNicMckinsey,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 mckinsey,zq7xabsent.mckinsey,whois.nic.mckinsey,WhoisNicMckinsey,absence,false,"","","",2026-12-23
@@ -788,6 +791,7 @@ mn,google.mn,whois.nic.mn,WhoisNicMn,record,true,domain created_on updated_on ex
 mn,zq7xabsent.mn,whois.nic.mn,WhoisNicMn,absence,,"","","",2026-12-23
 mo,google.com.mo,whois.monic.mo,WhoisMonicMo,absence,,"","","",2026-12-23
 mo,google.mo,whois.monic.mo,WhoisMonicMo,absence,false,"","","",2026-12-23
+mo,nic.mo,whois.monic.mo,WhoisMonicMo,absence,,"","","",2026-12-23
 mobile,nic.mobile,whois.nic.mobile,WhoisNicMobile,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 mobile,zq7xabsent.mobile,whois.nic.mobile,WhoisNicMobile,absence,false,"","","",2026-12-23
 moe,nic.moe,whois.nic.moe,WhoisNicMoe,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
@@ -806,6 +810,7 @@ motorcycles,zq7xabsent.motorcycles,whois.nic.motorcycles,WhoisNicMotorcycles,abs
 mq,google.mq,whois.nic.mq,WhoisNicMq,record,true,domain created_on expires_on nameservers registrar,created_on expires_on registrar,"",2026-12-23
 mq,zq7xabsent.mq,whois.nic.mq,WhoisNicMq,absence,false,"","","",2026-12-23
 mr,google.mr,whois.nic.mr,WhoisNicMr,undecided,,"","","",2026-12-23
+mr,nic.mr,whois.nic.mr,WhoisNicMr,record,,domain,"","",2026-12-23
 mr,zq7xabsent.mr,whois.nic.mr,WhoisNicMr,absence,,"","","",2026-12-23
 ms,google.ms,whois.nic.ms,,no_reply,true,,,,2026-12-23
 msd,nic.msd,whois.nic.msd,,no_reply,true,,,,2026-12-23
@@ -1170,10 +1175,10 @@ temasek,nic.temasek,whois.nic.temasek,WhoisNicTemasek,record,true,domain created
 temasek,zq7xabsent.temasek,whois.nic.temasek,WhoisNicTemasek,absence,false,"","","",2026-12-23
 teva,nic.teva,whois.nic.teva,,no_reply,true,,,,2026-12-23
 tf,amazon.tf,whois.nic.tf,WhoisNicTf,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
-tf,facebook.tf,whois.nic.tf,WhoisNicTf,undecided,true,"","","",2026-12-23
-tf,google.tf,whois.nic.tf,WhoisNicTf,undecided,true,"","","",2026-12-23
-tf,nic.tf,whois.nic.tf,WhoisNicTf,undecided,true,"","","",2026-12-23
-tf,zq7xabsent.tf,whois.nic.tf,WhoisNicTf,undecided,false,"","","",2026-12-23
+tf,facebook.tf,whois.nic.tf,WhoisNicTf,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+tf,google.tf,whois.nic.tf,WhoisNicTf,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+tf,nic.tf,whois.nic.tf,WhoisNicTf,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
+tf,zq7xabsent.tf,whois.nic.tf,WhoisNicTf,absence,false,"","","",2026-12-23
 tg,google.tg,whois.nic.tg,WhoisNicTg,record,true,domain created_on expires_on nameservers,"",updated_on,2026-12-23
 tg,zq7xabsent.tg,whois.nic.tg,WhoisNicTg,absence,,"","","",2026-12-23
 th,google.co.th,whois.thnic.co.th,WhoisThnicCoTh,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
@@ -1333,9 +1338,11 @@ xn--42c2d9a,zq7xabsent.xn--42c2d9a,whois.nic.xn--42c2d9a,WhoisNicXn_42c2d9a,abse
 xn--45br5cyl,nic.xn--45br5cyl,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
 xn--45br5cyl,zq7xabsent.xn--45br5cyl,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
 xn--45brj9c,google.xn--45brj9c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--45brj9c,nic.xn--45brj9c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
 xn--45brj9c,zq7xabsent.xn--45brj9c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
 xn--45q11c,nic.xn--45q11c,whois.gtld.zdns.cn,WhoisGtldZdnsCn,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 xn--4dbrk0ce,google.xn--4dbrk0ce,whois.isoc.org.il,WhoisIsocOrgIl,absence,,"","","",2026-12-23
+xn--4dbrk0ce,nic.xn--4dbrk0ce,whois.isoc.org.il,WhoisIsocOrgIl,absence,,"","","",2026-12-23
 xn--4dbrk0ce,zq7xabsent.xn--4dbrk0ce,whois.isoc.org.il,WhoisIsocOrgIl,absence,,"","","",2026-12-23
 xn--4gbrim,nic.xn--4gbrim,whois.nic.xn--4gbrim,WhoisNicXn_4gbrim,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 xn--4gbrim,zq7xabsent.xn--4gbrim,whois.nic.xn--4gbrim,WhoisNicXn_4gbrim,absence,false,"","","",2026-12-23
@@ -1354,9 +1361,9 @@ xn--80asehdb,nic.xn--80asehdb,whois.nic.xn--80asehdb,WhoisNicXn_80asehdb,record,
 xn--80asehdb,zq7xabsent.xn--80asehdb,whois.nic.xn--80asehdb,WhoisNicXn_80asehdb,absence,false,"","","",2026-12-23
 xn--80aswg,nic.xn--80aswg,whois.nic.xn--80aswg,WhoisNicXn_80aswg,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 xn--80aswg,xn--80aesfpebagmfblc0a.xn--80aswg,whois.nic.xn--80aswg,,no_reply,false,,,,2026-12-23
-xn--80aswg,xn--80aswg.xn--80aswg,whois.nic.xn--80aswg,WhoisNicXn_80aswg,undecided,true,"","","",2026-12-23
+xn--80aswg,xn--80aswg.xn--80aswg,whois.nic.xn--80aswg,WhoisNicXn_80aswg,record,true,domain created_on updated_on expires_on registrar,"",nameservers,2026-12-23
 xn--80aswg,xn--d1acpjx3f.xn--80aswg,whois.nic.xn--80aswg,,no_reply,false,,,,2026-12-23
-xn--80aswg,zq7xabsent.xn--80aswg,whois.nic.xn--80aswg,WhoisNicXn_80aswg,undecided,false,"","","",2026-12-23
+xn--80aswg,zq7xabsent.xn--80aswg,whois.nic.xn--80aswg,WhoisNicXn_80aswg,absence,false,"","","",2026-12-23
 xn--8y0a063a,nic.xn--8y0a063a,whois.nic.xn--8y0a063a,WhoisNicXn_8y0a063a,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 xn--8y0a063a,zq7xabsent.xn--8y0a063a,whois.nic.xn--8y0a063a,WhoisNicXn_8y0a063a,absence,false,"","","",2026-12-23
 xn--90a3ac,nic.xn--90a3ac,whois.rnids.rs,WhoisRnidsRs,undecided,,"","","",2026-12-23
@@ -1364,6 +1371,7 @@ xn--90a3ac,zq7xabsent.xn--90a3ac,whois.rnids.rs,WhoisRnidsRs,undecided,,"","",""
 xn--90ae,xn--90ae.xn--90ae,whois.imena.bg,WhoisImenaBg,undecided,,"","","",2026-12-23
 xn--90ae,zq7xabsent.xn--90ae,whois.imena.bg,WhoisImenaBg,undecided,,"","","",2026-12-23
 xn--90ais,google.xn--90ais,whois.cctld.by,WhoisCctldBy,absence,,"","","",2026-12-23
+xn--90ais,nic.xn--90ais,whois.cctld.by,WhoisCctldBy,absence,,"","","",2026-12-23
 xn--9dbq2a,nic.xn--9dbq2a,whois.nic.xn--9dbq2a,WhoisNicXn_9dbq2a,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 xn--9dbq2a,zq7xabsent.xn--9dbq2a,whois.nic.xn--9dbq2a,WhoisNicXn_9dbq2a,absence,,"","","",2026-12-23
 xn--9et52u,nic.xn--9et52u,whois.gtld.zdns.cn,WhoisGtldZdnsCn,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
@@ -1386,7 +1394,9 @@ xn--czru2d,nic.xn--czru2d,whois.gtld.zdns.cn,WhoisGtldZdnsCn,record,true,domain 
 xn--d1acj3b,nic.xn--d1acj3b,whois.nic.xn--d1acj3b,WhoisNicXnD1acj3b,record,true,domain created_on expires_on nameservers registrar,domain,updated_on,2026-12-23
 xn--d1acj3b,zq7xabsent.xn--d1acj3b,whois.nic.xn--d1acj3b,WhoisNicXnD1acj3b,absence,false,"","","",2026-12-23
 xn--d1alf,google.xn--d1alf,whois.marnet.mk,WhoisMarnetMk,absence,,"","","",2026-12-23
+xn--d1alf,nic.xn--d1alf,whois.marnet.mk,WhoisMarnetMk,absence,,"","","",2026-12-23
 xn--e1a4c,google.xn--e1a4c,whois.eu,WhoisEu,undecided,,"","","",2026-12-23
+xn--e1a4c,nic.xn--e1a4c,whois.eu,WhoisEu,undecided,,"","","",2026-12-23
 xn--e1a4c,zq7xabsent.xn--e1a4c,whois.eu,WhoisEu,undecided,,"","","",2026-12-23
 xn--eckvdtc9d,nic.xn--eckvdtc9d,whois.nic.xn--eckvdtc9d,WhoisNicXn_eckvdtc9d,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 xn--eckvdtc9d,zq7xabsent.xn--eckvdtc9d,whois.nic.xn--eckvdtc9d,WhoisNicXn_eckvdtc9d,absence,false,"","","",2026-12-23
@@ -1403,6 +1413,7 @@ xn--fiqs8s,zq7xabsent.xn--fiqs8s,whois.cnnic.cn,WhoisCnnicCn,absence,,"","","",2
 xn--fiqz9s,google.xn--fiqz9s,whois.cnnic.cn,WhoisCnnicCn,record,true,domain created_on expires_on nameservers registrar,domain,updated_on,2026-12-23
 xn--fiqz9s,zq7xabsent.xn--fiqz9s,whois.cnnic.cn,WhoisCnnicCn,absence,,"","","",2026-12-23
 xn--fpcrj9c3d,google.xn--fpcrj9c3d,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--fpcrj9c3d,nic.xn--fpcrj9c3d,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
 xn--fpcrj9c3d,zq7xabsent.xn--fpcrj9c3d,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
 xn--fzys8d69uvgm,nic.xn--fzys8d69uvgm,whois.nic.xn--fzys8d69uvgm,WhoisNicXn_fzys8d69uvgm,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 xn--fzys8d69uvgm,zq7xabsent.xn--fzys8d69uvgm,whois.nic.xn--fzys8d69uvgm,WhoisNicXn_fzys8d69uvgm,absence,false,"","","",2026-12-23
@@ -1410,12 +1421,14 @@ xn--g2xx48c,nic.xn--g2xx48c,whois.nic.xn--g2xx48c,,no_reply,true,,,,2026-12-23
 xn--gckr3f0f,nic.xn--gckr3f0f,whois.nic.xn--gckr3f0f,WhoisNicXn_gckr3f0f,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 xn--gckr3f0f,zq7xabsent.xn--gckr3f0f,whois.nic.xn--gckr3f0f,WhoisNicXn_gckr3f0f,absence,false,"","","",2026-12-23
 xn--gecrj9c,google.xn--gecrj9c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--gecrj9c,nic.xn--gecrj9c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
 xn--gecrj9c,zq7xabsent.xn--gecrj9c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
 xn--gk3at1e,nic.xn--gk3at1e,whois.nic.xn--gk3at1e,WhoisNicXn_gk3at1e,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 xn--gk3at1e,zq7xabsent.xn--gk3at1e,whois.nic.xn--gk3at1e,WhoisNicXn_gk3at1e,absence,false,"","","",2026-12-23
 xn--h2breg3eve,nic.xn--h2breg3eve,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
 xn--h2breg3eve,zq7xabsent.xn--h2breg3eve,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
 xn--h2brj9c,google.xn--h2brj9c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--h2brj9c,nic.xn--h2brj9c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
 xn--h2brj9c,zq7xabsent.xn--h2brj9c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
 xn--h2brj9c8c,nic.xn--h2brj9c8c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
 xn--h2brj9c8c,zq7xabsent.xn--h2brj9c8c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
@@ -1427,7 +1440,8 @@ xn--io0a7i,zq7xabsent.xn--io0a7i,whois.ngtld.cn,WhoisNgtldCn,absence,false,"",""
 xn--j1aef,nic.xn--j1aef,whois.nic.xn--j1aef,WhoisNicXn_j1aef,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 xn--j1aef,zq7xabsent.xn--j1aef,whois.nic.xn--j1aef,WhoisNicXn_j1aef,absence,,"","","",2026-12-23
 xn--j1amh,google.xn--j1amh,whois.dotukr.com,WhoisDotukrCom,absence,,"","","",2026-12-23
-xn--j6w193g,google.xn--j6w193g,whois.hkirc.hk,WhoisHkircHk,undecided,true,"","","",2026-12-23
+xn--j1amh,nic.xn--j1amh,whois.dotukr.com,WhoisDotukrCom,absence,,"","","",2026-12-23
+xn--j6w193g,google.xn--j6w193g,whois.hkirc.hk,WhoisHkircHk,undecided,,"","","",2026-12-23
 xn--j6w193g,zq7xabsent.xn--j6w193g,whois.hkirc.hk,WhoisHkircHk,absence,,"","","",2026-12-23
 xn--jvr189m,nic.xn--jvr189m,whois.nic.xn--jvr189m,WhoisNicXn_jvr189m,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 xn--jvr189m,zq7xabsent.xn--jvr189m,whois.nic.xn--jvr189m,WhoisNicXn_jvr189m,absence,false,"","","",2026-12-23
@@ -1440,31 +1454,41 @@ xn--kput3i,nic.xn--kput3i,whois.nic.xn--kput3i,WhoisNicXn_kput3i,record,true,dom
 xn--kput3i,zq7xabsent.xn--kput3i,whois.nic.xn--kput3i,WhoisNicXn_kput3i,absence,false,"","","",2026-12-23
 xn--l1acc,google.xn--l1acc,whois.mn,,no_reply,,,,,2026-12-23
 xn--lgbbat1ad8j,google.xn--lgbbat1ad8j,whois.nic.dz,WhoisNicDz,absence,,"","","",2026-12-23
+xn--lgbbat1ad8j,nic.xn--lgbbat1ad8j,whois.nic.dz,WhoisNicDz,absence,,"","","",2026-12-23
 xn--mgb9awbf,google.xn--mgb9awbf,whois.registry.om,WhoisRegistryOm,absence,,"","","",2026-12-23
+xn--mgb9awbf,nic.xn--mgb9awbf,whois.registry.om,WhoisRegistryOm,absence,,"","","",2026-12-23
 xn--mgba3a4f16a,google.xn--mgba3a4f16a,whois.nic.ir,WhoisNicIr,absence,,"","","",2026-12-23
+xn--mgba3a4f16a,nic.xn--mgba3a4f16a,whois.nic.ir,WhoisNicIr,reserved,,"","","",2026-12-23
 xn--mgba7c0bbn0a,nic.xn--mgba7c0bbn0a,whois.nic.xn--mgba7c0bbn0a,WhoisNicXn_mgba7c0bbn0a,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 xn--mgbaam7a8h,google.xn--mgbaam7a8h,whois.aeda.net.ae,WhoisAedaNetAe,absence,,"","","",2026-12-23
+xn--mgbaam7a8h,nic.xn--mgbaam7a8h,whois.aeda.net.ae,WhoisAedaNetAe,absence,,"","","",2026-12-23
 xn--mgbab2bd,nic.xn--mgbab2bd,whois.nic.xn--mgbab2bd,WhoisNicXn_mgbab2bd,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 xn--mgbab2bd,zq7xabsent.xn--mgbab2bd,whois.nic.xn--mgbab2bd,WhoisNicXn_mgbab2bd,absence,false,"","","",2026-12-23
 xn--mgbah1a3hjkrd,google.xn--mgbah1a3hjkrd,whois.nic.mr,WhoisNicMr,undecided,,"","","",2026-12-23
-xn--mgbah1a3hjkrd,zq7xabsent.xn--mgbah1a3hjkrd,whois.nic.mr,WhoisNicMr,undecided,,"","","",2026-12-23
+xn--mgbah1a3hjkrd,nic.xn--mgbah1a3hjkrd,whois.nic.mr,WhoisNicMr,absence,,"","","",2026-12-23
+xn--mgbah1a3hjkrd,zq7xabsent.xn--mgbah1a3hjkrd,whois.nic.mr,WhoisNicMr,absence,,"","","",2026-12-23
 xn--mgbbh1a,nic.xn--mgbbh1a,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
 xn--mgbbh1a,zq7xabsent.xn--mgbbh1a,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
 xn--mgbbh1a71e,google.xn--mgbbh1a71e,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--mgbbh1a71e,nic.xn--mgbbh1a71e,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
 xn--mgbbh1a71e,zq7xabsent.xn--mgbbh1a71e,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
 xn--mgbca7dzdo,nic.xn--mgbca7dzdo,whois.nic.xn--mgbca7dzdo,WhoisNicXn_mgbca7dzdo,record,,domain,"","",2026-12-23
 xn--mgbca7dzdo,zq7xabsent.xn--mgbca7dzdo,whois.nic.xn--mgbca7dzdo,WhoisNicXn_mgbca7dzdo,absence,,"","","",2026-12-23
 xn--mgbcpq6gpa1a,nic.xn--mgbcpq6gpa1a,whois.bhregistry.bh,WhoisBhregistryBh,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 xn--mgbcpq6gpa1a,zq7xabsent.xn--mgbcpq6gpa1a,whois.bhregistry.bh,WhoisBhregistryBh,absence,false,"","","",2026-12-23
 xn--mgberp4a5d4ar,google.xn--mgberp4a5d4ar,whois.nic.net.sa,WhoisNicNetSa,absence,,"","","",2026-12-23
+xn--mgberp4a5d4ar,nic.xn--mgberp4a5d4ar,whois.nic.net.sa,WhoisNicNetSa,absence,,"","","",2026-12-23
 xn--mgberp4a5d4ar,zq7xabsent.xn--mgberp4a5d4ar,whois.nic.net.sa,WhoisNicNetSa,absence,,"","","",2026-12-23
 xn--mgbgu82a,google.xn--mgbgu82a,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--mgbgu82a,nic.xn--mgbgu82a,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
 xn--mgbgu82a,zq7xabsent.xn--mgbgu82a,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
 xn--mgbi4ecexp,nic.xn--mgbi4ecexp,whois.nic.xn--mgbi4ecexp,,no_reply,true,,,,2026-12-23
 xn--mgbtx2b,google.xn--mgbtx2b,whois.cmc.iq,,no_reply,,,,,2026-12-23
 xn--mgbx4cd0ab,google.xn--mgbx4cd0ab,whois.mynic.my,WhoisMynicMy,undecided,,"","","",2026-12-23
+xn--mgbx4cd0ab,nic.xn--mgbx4cd0ab,whois.mynic.my,WhoisMynicMy,undecided,,"","","",2026-12-23
 xn--mgbx4cd0ab,zq7xabsent.xn--mgbx4cd0ab,whois.mynic.my,WhoisMynicMy,undecided,,"","","",2026-12-23
 xn--mix891f,google.xn--mix891f,whois.monic.mo,WhoisMonicMo,absence,,"","","",2026-12-23
+xn--mix891f,nic.xn--mix891f,whois.monic.mo,WhoisMonicMo,absence,,"","","",2026-12-23
 xn--mk1bu44c,nic.xn--mk1bu44c,whois.nic.xn--mk1bu44c,WhoisNicXn_mk1bu44c,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 xn--mk1bu44c,zq7xabsent.xn--mk1bu44c,whois.nic.xn--mk1bu44c,WhoisNicXn_mk1bu44c,absence,,"","","",2026-12-23
 xn--mxtq1m,nic.xn--mxtq1m,whois.nic.xn--mxtq1m,WhoisNicXn_mxtq1m,record,true,domain created_on updated_on expires_on nameservers registrar,domain,"",2026-12-23
@@ -1482,19 +1506,23 @@ xn--o3cw4h,nic.xn--o3cw4h,whois.thnic.co.th,WhoisThnicCoTh,absence,false,"","","
 xn--o3cw4h,zq7xabsent.xn--o3cw4h,whois.thnic.co.th,WhoisThnicCoTh,absence,false,"","","",2026-12-23
 xn--ogbpf8fl,google.xn--ogbpf8fl,whois.tld.sy,,no_reply,,,,,2026-12-23
 xn--p1ai,google.xn--p1ai,whois.tcinet.ru,WhoisTcinetRu,absence,,"","","",2026-12-23
+xn--p1ai,nic.xn--p1ai,whois.tcinet.ru,WhoisTcinetRu,absence,,"","","",2026-12-23
 xn--pgbs0dh,google.xn--pgbs0dh,whois.ati.tn,WhoisAtiTn,undecided,,"","","",2026-12-23
+xn--pgbs0dh,nic.xn--pgbs0dh,whois.ati.tn,WhoisAtiTn,undecided,,"","","",2026-12-23
 xn--pgbs0dh,zq7xabsent.xn--pgbs0dh,whois.ati.tn,WhoisAtiTn,undecided,,"","","",2026-12-23
 xn--pssy2u,nic.xn--pssy2u,whois.nic.xn--pssy2u,WhoisNicXn_pssy2u,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 xn--pssy2u,zq7xabsent.xn--pssy2u,whois.nic.xn--pssy2u,WhoisNicXn_pssy2u,absence,,"","","",2026-12-23
 xn--q7ce6a,google.xn--q7ce6a,whois.nic.la,WhoisNicLa,record,,domain,"","",2026-12-23
 xn--q7ce6a,zq7xabsent.xn--q7ce6a,whois.nic.la,WhoisNicLa,absence,,"","","",2026-12-23
 xn--qxa6a,google.xn--qxa6a,whois.eu,WhoisEu,undecided,,"","","",2026-12-23
+xn--qxa6a,nic.xn--qxa6a,whois.eu,WhoisEu,undecided,,"","","",2026-12-23
 xn--qxa6a,zq7xabsent.xn--qxa6a,whois.eu,WhoisEu,undecided,,"","","",2026-12-23
 xn--rovu88b,nic.xn--rovu88b,whois.nic.xn--rovu88b,WhoisNicXn_rovu88b,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 xn--rovu88b,zq7xabsent.xn--rovu88b,whois.nic.xn--rovu88b,WhoisNicXn_rovu88b,absence,false,"","","",2026-12-23
 xn--rvc1e0am3e,nic.xn--rvc1e0am3e,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
 xn--rvc1e0am3e,zq7xabsent.xn--rvc1e0am3e,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
 xn--s9brj9c,google.xn--s9brj9c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--s9brj9c,nic.xn--s9brj9c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
 xn--s9brj9c,zq7xabsent.xn--s9brj9c,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
 xn--ses554g,nic.xn--ses554g,whois.nic.xn--ses554g,,no_reply,true,,,,2026-12-23
 xn--ses554g,zq7xabsent.xn--ses554g,whois.nic.xn--ses554g,,no_reply,false,,,,2026-12-23
@@ -1514,11 +1542,14 @@ xn--w4r85el8fhu5dnra,zq7xabsent.xn--w4r85el8fhu5dnra,whois.nic.xn--w4r85el8fhu5d
 xn--w4rs40l,nic.xn--w4rs40l,whois.nic.xn--w4rs40l,WhoisNicXn_w4rs40l,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 xn--w4rs40l,zq7xabsent.xn--w4rs40l,whois.nic.xn--w4rs40l,WhoisNicXn_w4rs40l,absence,false,"","","",2026-12-23
 xn--wgbl6a,google.xn--wgbl6a,whois.registry.qa,WhoisRegistryQa,absence,,"","","",2026-12-23
+xn--wgbl6a,nic.xn--wgbl6a,whois.registry.qa,WhoisRegistryQa,absence,,"","","",2026-12-23
 xn--xhq521b,nic.xn--xhq521b,whois.ngtld.cn,WhoisNgtldCn,record,true,domain created_on updated_on expires_on nameservers registrar,"","",2026-12-23
 xn--xhq521b,zq7xabsent.xn--xhq521b,whois.ngtld.cn,WhoisNgtldCn,absence,false,"","","",2026-12-23
 xn--xkc2dl3a5ee0h,google.xn--xkc2dl3a5ee0h,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
+xn--xkc2dl3a5ee0h,nic.xn--xkc2dl3a5ee0h,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
 xn--xkc2dl3a5ee0h,zq7xabsent.xn--xkc2dl3a5ee0h,whois.nixiregistry.in,WhoisNixiregistryIn,undecided,,"","","",2026-12-23
 xn--y9a3aq,google.xn--y9a3aq,whois.amnic.net,WhoisAmnicNet,undecided,,"","","",2026-12-23
+xn--y9a3aq,nic.xn--y9a3aq,whois.amnic.net,WhoisAmnicNet,undecided,,"","","",2026-12-23
 xn--y9a3aq,zq7xabsent.xn--y9a3aq,whois.amnic.net,WhoisAmnicNet,undecided,,"","","",2026-12-23
 xn--yfro4i67o,nic.xn--yfro4i67o,whois.zh.sgnic.sg,WhoisZhSgnicSg,undecided,false,"","","",2026-12-23
 xn--yfro4i67o,zq7xabsent.xn--yfro4i67o,whois.zh.sgnic.sg,WhoisZhSgnicSg,undecided,false,"","","",2026-12-23

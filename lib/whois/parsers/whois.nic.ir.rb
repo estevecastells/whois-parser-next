@@ -33,6 +33,8 @@ module Whois
       property_supported :status do
         if available?
           :available
+        elsif restricted?
+          :reserved
         elsif content_for_scanner.match?(/^domain:\s*\S+/i)
           :registered
         else
@@ -64,6 +66,14 @@ module Whois
         content_for_scanner.scan(/nserver:\s+(.+)\n/).flatten.map do |name|
           Parser::Nameserver.new(:name => name)
         end
+      end
+
+
+      private
+
+      # A name that isn't registered, and that not everybody can ask for.
+      def restricted?
+        content_for_scanner.match?(/^remarks:\s*This domain is only available for registration under certain conditions/i)
       end
 
     end
