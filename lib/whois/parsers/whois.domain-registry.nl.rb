@@ -8,6 +8,7 @@
 
 
 require_relative 'base'
+require_relative 'registration_shape'
 
 
 module Whois
@@ -23,6 +24,7 @@ module Whois
     #   The Example parser for the list of all available methods.
     #
     class WhoisDomainRegistryNl < Base
+      include RegistrationShape
 
       property_supported :domain do
         content_for_scanner.slice(/Domain name:\s+(.+?)\n/i, 1)
@@ -59,8 +61,10 @@ module Whois
           else
             Whois::Parser.bug!(ParserError, "Unknown status `#{::Regexp.last_match(1)}'.")
           end
-        else
+        elsif content_for_scanner.match?(/^\S+\.nl is free[ \t]*$/i)
           :available
+        else
+          :unknown
         end
       end
 

@@ -8,6 +8,7 @@
 
 
 require_relative 'base_verisign'
+require_relative 'registration_shape'
 
 
 module Whois
@@ -19,6 +20,7 @@ module Whois
     #   The Example parser for the list of all available methods.
     #
     class WhoisVerisignGrsCom < BaseVerisign
+      include RegistrationShape
 
       property_supported :expires_on do
         node("Registry Expiry Date") { |value| parse_time(value) }

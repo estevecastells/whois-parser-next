@@ -8,6 +8,7 @@
 
 
 require_relative 'base'
+require_relative 'registration_shape'
 require 'whois/scanners/whois.nc.rb'
 
 
@@ -20,6 +21,7 @@ module Whois
     #   The Example parser for the list of all available methods.
     #
     class WhoisNc < Base
+      include RegistrationShape
       include Scanners::Scannable
 
       self.scanner = Scanners::WhoisNc

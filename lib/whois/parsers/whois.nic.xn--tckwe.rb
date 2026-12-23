@@ -22,6 +22,8 @@ module Whois
         status == :registered
       end
 
+      icann_record_properties
+
       def response_unavailable?
         super || response_incomplete?
       end

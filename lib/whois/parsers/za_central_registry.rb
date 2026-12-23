@@ -8,6 +8,7 @@
 
 
 require_relative 'base_icann_compliant'
+require_relative 'registration_shape'
 
 
 module Whois
@@ -16,6 +17,7 @@ module Whois
     # Parser for the ZA Central Registry servers.
     #
     class ZaCentralRegistry < BaseIcannCompliant
+      include RegistrationShape
 
       property_supported :domain_id do
         node('Domain ID')
@@ -38,7 +40,7 @@ module Whois
       end
 
       property_supported :available? do
-        !node("Creation Date")
+        !node("Creation Date") && content_for_scanner.match?(/^Available[ \t]*$/)
       end
 
       # Checks whether the response has been throttled.

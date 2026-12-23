@@ -40,6 +40,8 @@ module Whois
         [:registered, :reserved].include?(status)
       end
 
+      icann_record_properties
+
       # A rate-limit or client-denial response has no domain record. Keep it
       # out of the parser's registered fallback.
       def response_throttled?

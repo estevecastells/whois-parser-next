@@ -8,6 +8,7 @@
 
 
 require_relative 'base'
+require_relative 'registration_shape'
 require 'whois/scanners/whois.denic.de.rb'
 
 
@@ -20,6 +21,7 @@ module Whois
     # @author Aaron Mueller <mail@aaron-mueller.de>
     #
     class WhoisDenicDe < Base
+      include RegistrationShape
       include Scanners::Scannable
 
       self.scanner = Scanners::WhoisDenicDe

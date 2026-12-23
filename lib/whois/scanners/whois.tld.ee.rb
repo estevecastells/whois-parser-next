@@ -8,6 +8,7 @@ module Whois
 
       self.tokenizers += [
           :scan_available,
+          :skip_notice,
           :skip_head,
           :scan_section,
           :skip_empty_line,
@@ -28,6 +29,16 @@ module Whois
           end
           @tmp.delete('_section')
         end
+      end
+
+      # The current response starts with the terms of use.
+      tokenizer :skip_notice do
+        @input.skip(/\ASearch results may not be used[^
+]*
+(?:[^
+]+
+)*
+*/)
       end
 
       tokenizer :skip_head do

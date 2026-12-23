@@ -8,6 +8,7 @@
 
 
 require_relative 'base'
+require_relative 'registration_shape'
 
 
 module Whois
@@ -23,6 +24,7 @@ module Whois
     #   The Example parser for the list of all available methods.
     #
     class WhoisKr < Base
+      include RegistrationShape
 
       property_matched :domain, /^Domain Name\s+:[ \t]*(\S+)/
       property_matched :registrar, /^Authorized Agency\s+:[ \t]*(.+?)[ \t]*(?:\(https?:.*\))?[ \t]*$/

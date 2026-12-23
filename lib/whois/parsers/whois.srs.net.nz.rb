@@ -121,6 +121,8 @@ module Whois
         end
       end
 
+      icann_record_properties
+
 
       # Checks whether the response has been throttled.
       #

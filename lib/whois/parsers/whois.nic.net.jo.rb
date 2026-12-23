@@ -36,6 +36,8 @@ module Whois
       rescue ArgumentError
         false
       end
+
+      icann_record_properties
     end
   end
 end

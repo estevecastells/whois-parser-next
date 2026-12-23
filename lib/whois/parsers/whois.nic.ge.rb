@@ -31,6 +31,8 @@ module Whois
         classify_status == :registered
       end
 
+      icann_record_properties
+
       private
 
       def classify_status

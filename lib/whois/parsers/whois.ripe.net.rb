@@ -8,6 +8,7 @@
 
 
 require_relative 'base'
+require_relative 'registration_shape'
 
 
 module Whois
@@ -25,6 +26,7 @@ module Whois
     # and examples.
     #
     class WhoisRipeNet < Base
+      include RegistrationShape
 
       property_supported :status do
         if available?

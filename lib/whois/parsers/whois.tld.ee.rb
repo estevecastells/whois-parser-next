@@ -7,6 +7,7 @@
 #++
 
 require_relative 'base'
+require_relative 'registration_shape'
 require 'whois/scanners/whois.tld.ee'
 
 module Whois
@@ -18,6 +19,7 @@ module Whois
     #   The Example parser for the list of all available methods.
     #
     class WhoisTldEe < Base
+      include RegistrationShape
       include Scanners::Scannable
 
       self.scanner = Scanners::WhoisTldEe

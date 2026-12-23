@@ -52,6 +52,8 @@ module Whois
 
       property_not_supported :nameservers
 
+      icann_record_properties
+
     end
 
   end

@@ -40,6 +40,13 @@ module Whois
       IDENTITY = /^[ \t]*Domain Name[ \t]*:[ \t]*(\S+)[ \t]*$/i
 
 
+      # Whether the text for a missing domain proves that it is available. Some
+      # servers send it for registered domains too, so a host is reliable only
+      # after a real reply with a registration record. The status is `:unknown`
+      # in the other hosts.
+      class_attribute :absence_reliable
+      self.absence_reliable = false
+
       property_not_supported :disclaimer
 
       property_supported :domain do
@@ -57,7 +64,7 @@ module Whois
           icann_record.sufficient? && !contradicted? ? :registered : :unknown
         elsif reserved?
           absence_markers.empty? ? :reserved : :unknown
-        elsif absence_markers.one?
+        elsif absence_markers.one? && absence_reliable
           :available
         else
           :unknown

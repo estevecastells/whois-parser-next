@@ -8,6 +8,7 @@
 
 
 require_relative 'base_cocca'
+require_relative 'registration_shape'
 
 
 module Whois
@@ -15,6 +16,7 @@ module Whois
 
     # Parser for the whois.netcom.cm server.
     class WhoisNetcomCm < BaseCocca
+      include RegistrationShape
 
       status_mapping.merge!({
           "suspended" => :registered,
@@ -47,6 +49,8 @@ module Whois
         end
         current.empty? ? super() : current
       end
+
+      icann_record_properties
 
     end
 

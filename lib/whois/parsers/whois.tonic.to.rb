@@ -32,8 +32,10 @@ module Whois
           :incomplete
         elsif available?
           :available
-        else
+        elsif delegated?
           :registered
+        else
+          :unknown
         end
       end
 
@@ -42,7 +44,7 @@ module Whois
       end
 
       property_supported :registered? do
-        !response_incomplete? && !available?
+        !available? && delegated?
       end
 
 
@@ -92,6 +94,15 @@ module Whois
         content_for_scanner.match?(
           /^(?:\s*(?:%|#)\s*)?(?:requests of this client are not permitted|access to the whois service is denied|whois service is unavailable)\b/i
         )
+      end
+
+
+      private
+
+      # The record is the list of the nameservers of the domain, one for each
+      # line, e.g. `go ns-1.example.com`.
+      def delegated?
+        content_for_scanner.match?(/^\S+[ \t]+(?:[a-z0-9-]+\.)+[a-z][a-z0-9-]+[ \t]*$/i)
       end
 
     end

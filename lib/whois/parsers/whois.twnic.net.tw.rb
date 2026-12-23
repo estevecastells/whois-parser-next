@@ -8,6 +8,7 @@
 
 
 require_relative 'base'
+require_relative 'registration_shape'
 
 
 module Whois
@@ -25,6 +26,7 @@ module Whois
     # and examples.
     #
     class WhoisTwnicNetTw < Base
+      include RegistrationShape
 
       property_matched :domain, /^\s*Domain Name:[ \t]*(\S+)/i
       property_matched :registrar, /^Registration Service Provider:[ \t]*(\S.*)$/

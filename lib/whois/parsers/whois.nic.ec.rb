@@ -32,7 +32,7 @@ module Whois
           super()
         elsif content_for_scanner.match?(/^The queried object does not exist:\s*No Object Found\s*$/i)
           :available
-        elsif registrar
+        elsif registrar || icann_record&.sufficient?
           :registered
         else
           Whois::Parser.bug!(ParserError, "Unable to parse .ec response status.")

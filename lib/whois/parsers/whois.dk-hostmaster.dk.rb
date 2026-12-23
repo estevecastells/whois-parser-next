@@ -8,6 +8,7 @@
 
 
 require_relative 'base'
+require_relative 'registration_shape'
 
 
 module Whois
@@ -26,6 +27,9 @@ module Whois
     # @author Mikkel Kristensen <mikkel@tdx.dk>
     #
     class WhoisDkHostmasterDk < Base
+      include RegistrationShape
+
+      property_matched :domain, /^[ \t]*Domain(?: Name)?[ \t]*:[ \t]*\n?[ \t]*([^\s:]+\.[^\s:]+)/i
 
       property_supported :status do
         if content_for_scanner =~ /Status:\s+(.+?)\n/

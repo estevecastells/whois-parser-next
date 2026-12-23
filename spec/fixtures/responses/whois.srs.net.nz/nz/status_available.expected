@@ -2,7 +2,7 @@
   %s == "u34jedzcq.co.nz"
 
 #domain_id
-  %s %ERROR{AttributeNotSupported}
+  %s == nil
 
 
 #status

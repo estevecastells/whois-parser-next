@@ -8,6 +8,7 @@
 
 
 require_relative 'base_shared3'
+require_relative 'registration_shape'
 
 
 module Whois
@@ -19,6 +20,7 @@ module Whois
     #   The Example parser for the list of all available methods.
     #
     class CcwhoisKsregistryNet < BaseShared3
+      include RegistrationShape
     end
 
   end

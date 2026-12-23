@@ -2,7 +2,7 @@
   %s == "imdb.cm"
 
 #domain_id
-  %s %ERROR{AttributeNotSupported}
+  %s == nil
 
 
 #status
